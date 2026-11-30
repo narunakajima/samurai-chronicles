@@ -430,17 +430,22 @@ def build_weekly_report() -> str:
         ane, bne = a["ne"] / a["n"], b["ne"] / b["n"]
         L.append(f"・非登録者の engaged（1本あたり）: {ane:.1f} 対 {bne:.1f}（{_delta(ane, bne)}）")
         L.append("_6本は小標本。数値の方向だけを見て、1回の差で施策を変えない。_")
-    # 3日値の警報（事故検知）: 直近3本の3日値が基準（その前の3日値の中央値）より極端に低い
-    base = [d3[r["episode"]] for r in d7[-18:-3] if r["episode"] in d3]
+    # 3日値の警報（事故検知）: 3日値がそろった最新3本を、その前15本の3日値の中央値と比べる。
+    # 7日値がまだ無い新しい回を拾うため、7日値の並びではなく3日値の並びで選ぶ（2026-11-30 セッションで修正）。
+    # 閾値（インプレッション30%未満・CTR半分未満）は過去72本で約7%が該当する水準。
+    # CTR はインプレッションが基準の1.5倍を超える回では薄まるのが普通なので、その回は CTR の警報を出さない（ep078・ep105 型の誤報を除く）。
+    d3s = sorted(d3.values(), key=lambda r: (r["start"], r["episode"]))
+    base = d3s[-18:-3]
     alerts = []
     if len(base) >= 5:
-        bi, bc = _median([r["impressions"] for r in base]), _median([r["ctr_pct"] for r in base])
-        for r in [d3[e] for e in [x["episode"] for x in d7[-3:]] if e in d3]:
+        bi, bc = _median([r["impressions"] for r in base]), _median([r["ctr_pct"] or 0 for r in base])
+        for r in d3s[-3:]:
             if bi and r["impressions"] < bi * 0.3:
                 alerts.append(f"{r['episode']}: 3日のインプレッション {r['impressions']}（基準中央値 {bi:.0f} の30%未満）→ 公開設定・関連動画・再生リストの未設定を疑う")
-            if bc and r["ctr_pct"] < bc * 0.5:
+            if bc and r["ctr_pct"] is not None and r["ctr_pct"] < bc * 0.5 and r["impressions"] <= bi * 1.5:
                 alerts.append(f"{r['episode']}: 3日のCTR {r['ctr_pct']}%（基準中央値 {bc:.2f}% の半分未満）→ サムネイル・タイトルの不備を疑う")
-    L.append("*3日値の警報*: " + ("なし" if not alerts else "\n" + "\n".join("・" + x for x in alerts)))
+    checked = "・".join(r["episode"] for r in d3s[-3:]) if len(base) >= 5 else ""
+    L.append(f"*3日値の警報*（{checked or '基準不足'}）: " + ("なし" if not alerts else "\n" + "\n".join("・" + x for x in alerts)))
     L.append("*学習版*: 監視のみ（代理指標が未整備のため今週は集計なし。方向判断はしない）")
     return "\n".join(L)
 
