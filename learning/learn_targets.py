@@ -40,7 +40,7 @@ def load_rec(ep_id: str) -> dict:
 def save_rec(ep_id: str, rec: dict):
     UPLOADS.mkdir(exist_ok=True)
     if rec.get("main_id") and rec.get("short_id"):
-        # Muse（クラウド）が関連動画を設定するための対応表。保存のたびに main_id / short_id / publish_at から作り直す
+        # Claude Duet（2026-12-01〜。旧: Muse）が関連動画を設定するための対応表。保存のたびに main_id / short_id / publish_at から作り直す
         rec["related_links"] = {
             "channel": "learning",
             "main_id": rec["main_id"],
