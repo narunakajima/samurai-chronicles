@@ -424,3 +424,7 @@
 {"ts": "2026-12-01T07:32:11+09:00", "kind": "call", "agent": "sc-historian", "session": "629a931f-21e2-40dd-83c9-53f87e7f997c"}
 {"ts": "2026-12-01T07:32:24+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep129", "step": "5-0", "result": "ok", "retries": 0, "note": "黒い法衣＋淡灰の頭布・顔なし・全年代同一。アンカーS07"}
 {"ts": "2026-12-01T07:59:46+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep129", "step": "5A/5B", "result": "ok", "retries": 0, "note": "TTS全シーン＋teaser/shorts、画像20＋shorts8＋face。黒帯6枚を切り取り"}
+{"ts": "2026-12-01T08:04:34+09:00", "kind": "applied", "agent": "sc-art-director", "episode": "ep129", "ids": ["SC2611-03"], "skipped": [], "reason": ""}
+{"ts": "2026-12-01T08:05:00+09:00", "kind": "call", "agent": "sc-art-director", "session": "629a931f-21e2-40dd-83c9-53f87e7f997c"}
+{"ts": "2026-12-01T08:05:20+09:00", "kind": "work", "agent": "sc-art-director", "episode": "ep129", "step": "5C", "result": "ok", "retries": 0, "note": "CRITICAL 3件（S12・S17・S06）を再生成で修正。要相談: S00_faceの顔の輪郭"}
+{"ts": "2026-12-01T08:05:20+09:00", "kind": "feedback", "agent": "sc-coordinator", "episode": "ep129", "source": "qa", "severity": "minor", "text": "STEP 5C: 進行担当が許容と仮判断したS12（黒い頭巾で顔が黒い穴・頭布の色が不一致）を、映像担当がCRITICALとして再生成。許容判断は方針（淡灰の頭布・影で見せる）との照合が不足"}
