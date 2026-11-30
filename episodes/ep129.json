@@ -1,0 +1,333 @@
+{
+  "episode_id": "ep129",
+  "episode_title": "The Woman Who Ruled a Clan Under a Man's Name: Ii Naotora",
+  "youtube_title": "One Signature, One Man's Name: Was Japan's Famous 'Female Lord' Really a Woman?",
+  "youtube_description": "Iinoya, 1568: behind a closed paper door, the head of the Ii clan signs a debt order with the name \"Naotora,\" a name that appears on almost nothing else from that lifetime. Japan remembers the signer as a woman who ruled a samurai clan under a man's name, yet the page itself never says. On this evidence, would you call her a \"female castle lord,\" or leave the question open?\n\n📰 Your reporter: Tokio Kamiya, a former Tokyo foreign correspondent. His grandfather's brass pocket watch carries him to one day of Japan's past at a time. He can watch and he can speak, but he can never change what happens. This time he files his dispatch from the Iinoya valley in Totomi Province, in November 1568. What happened before and after that day he reads from the record.\n\n🎌 Subscribe for new episodes 3 times a week:\nhttps://www.youtube.com/@Samurai-Chronicles-JP\n\n🌐 Official site: https://samurai-chronicles.com\n\n🇯🇵 A Japanese perspective on Japanese history — created by a Japanese history enthusiast.\n\n📚 References:\n1. Ii-ke Denki (Chronicle of the Ii Family), compiled at Ryotanji, c. 1730\n2. Oishi Yasushi, Ii-shi Survival 500 Years (Ii Clan: Five Hundred Years of Survival)\n3. Documents of Ryotanji (1565) and Hachimae Shrine (1568), Hamamatsu, Shizuoka Prefecture\n\n#IiNaotora #FemaleSamurai #SengokuPeriod #Totomi #JapaneseHistory #SamuraiChronicles",
+  "youtube_tags": [
+    "Ii Naotora",
+    "Jiro Naotora",
+    "female castle lord",
+    "female samurai",
+    "lady warlord",
+    "Ii clan",
+    "Ii Naomasa",
+    "Iinoya",
+    "Ryotanji",
+    "Sengoku period",
+    "Imagawa clan",
+    "Japanese history",
+    "Samurai Chronicles",
+    "Japan history documentary",
+    "Japanese history channel"
+  ],
+  "series_name": null,
+  "series_number": null,
+  "narrator": "tokio",
+  "tokio_scenes": [
+    1,
+    2,
+    7,
+    10,
+    13,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "tokio_talk": true,
+  "total_scenes": 20,
+  "shorts_highlight_scene": 11,
+  "teaser_narration": "Iinoya, 1568. Behind a paper screen, a brush is set down on a debt order, and a name dries on the page. Japan calls the signer a woman ruling under a man's name. But who held the brush?",
+  "shorts_narration": "1568. One signature, one name: Naotora. Japan remembers a woman who ruled a clan under a man's name. But the page does not say who held the brush. Man or woman? This is Ii Naotora.",
+  "shorts_hook_lines": [
+    "ONE SIGNATURE.",
+    "A WOMAN? OR A MAN?",
+    "WHO REALLY HELD THE BRUSH?"
+  ],
+  "shorts_face_image_prompt": "Extreme close-up in a dark Japanese room of a hooded head in profile, a plain white head-cloth over a black robe collar, the face almost entirely lost in deep shadow so that only a thin warm rim of lamp light traces the edge of the cloth and the line of a cheek, no eyes or mouth visible, a slender hand in a black sleeve holding a writing brush poised above a sheet of paper in the lower foreground, the paper bearing only illegible black ink strokes, the dark head filling the upper centre of the frame and silhouetted against a glowing paper sliding screen. Vertical portrait composition. Photorealistic live-action cinematic film still, real skin texture, natural film grain. No text, no writing anywhere.",
+  "thumbnail_prompt": "Tight cinematic composition in a dark hall of a provincial warrior house in 1568: in the foreground left, a slender hand in a plain black cotton sleeve holding a writing brush raised just above a sheet of white paper that bears one bold, looping, illegible black ink flourish, large and sharply lit, and behind it, filling the left two thirds of the frame, a sliding paper screen glowing warm gold on which a huge dark silhouette of a hooded head in profile is cast, a plain smooth dark shape with no face or features at all, the question of who sits behind it left entirely open. Beside the hand a stone inkwell and a red-ink seal box. The lower right third of the frame is deep empty shadow. High-contrast dramatic lighting, warm gold against deep blue shadow. No person's face is visible anywhere. Photorealistic live-action cinematic film still. No text in the image itself (the title text overlay is added separately), no writing anywhere.",
+  "image_era": null,
+  "scenes": [
+    {
+      "scene_id": 1,
+      "type": "hook",
+      "duration_seconds": 10,
+      "narration": "This is Tokio Kamiya, with a dispatch from Iinoya, 1568. Japan remembers the Ii clan's head as a woman ruling under a man's name. The name \"Naotora\" survives on one signature, drying behind this door. Who is holding the brush?",
+      "image_prompt": "Low-angle view from a dim wooden veranda of a provincial warrior-house hall in the Iinoya valley at a cold late-autumn dusk in 1568: a sliding paper door open a hand's width, and through the gap a low black lacquered writing desk lit by a single round paper-shaded floor lamp, a slender hand in a plain black cotton sleeve lifting a writing brush from a sheet of paper that bears only a few illegible wet black ink strokes, the rest of the person lost in darkness behind the paper screen. Cedar-covered hills fade into blue mist beyond the eaves. The right third of the frame is quiet shadowed wooden wall. The head of the Ii house is never shown from the front: only a black-robed sleeve, a hand, a shadow or a back, never a face. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, curtain or flag. No blood, no injured or dead people or animals in view.",
+      "ken_burns": "zoom_in",
+      "character_ref": null,
+      "tokio_expression": "neutral",
+      "tokio_place": "Iinoya 1568",
+      "zoom_anchor": {
+        "x": 0.3,
+        "y": 0.55
+      }
+    },
+    {
+      "scene_id": 2,
+      "type": "setup",
+      "duration_seconds": 60,
+      "narration": "I am a correspondent, or I was, until my grandfather's brass watch passed to me. It carries me to one day of Japan's past at a time. I may watch, I may speak, I may not change a thing. Today it sets me down in the Iinoya valley, in Totomi Province, on a cold day in November 1568. Inside this hall a signature is being made, and I will not see the hand. This will not end in a verdict. It is a journey through the evidence.",
+      "image_prompt": "Medium-wide view of a modest provincial warrior-house compound in a narrow green valley at cold dusk in 1568: a long low timber hall with a deep shingled roof and a wooden veranda, its sliding paper doors closed and softly lit from within, a plain wooden gate with a small guard hut, a gravel yard with two saddled horses held by grooms in dark short coats with shaved pates and topknots. Cedar-covered hills close in on both sides, low evening mist along the valley floor, thin cooking-fire smoke rising from a farmhouse far down the valley. The left third of the frame is empty gravel yard and quiet shadow. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, curtain or flag. No blood, no injured or dead people or animals in view.",
+      "ken_burns": "pan_right",
+      "character_ref": null,
+      "tokio_expression": "neutral",
+      "tokio_place": "Iinoya 1568",
+      "zoom_anchor": {
+        "x": 0.75,
+        "y": 0.55
+      }
+    },
+    {
+      "scene_id": 3,
+      "type": "setup",
+      "duration_seconds": 60,
+      "narration": "Ask anyone in Japan about Ii Naotora and a story arrives fast. A daughter of the Ii house loses her betrothed, takes Buddhist vows, and leads her clan under a man's name. A television drama and a video game have made her a household name, and \"female castle lord\" has become her label. I note the label and set it aside. Much of it rests on a family chronicle compiled around 1730, about 150 years after her death. First, I want to see what her own time left on paper.",
+      "image_prompt": "A dim room in a present-day Japanese history museum with a single glass display case lit from above, inside it an old folded chronicle book bound with thread with a blank plain cover lying open to pages of illegible brush calligraphy, a faint reflection of a dark television screen and a small game controller on the polished floor beside the case, softly out of focus; hush, warm spotlight against deep blue shadow, no visitors in view. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, curtain or flag. No blood, no injured or dead people or animals in view.",
+      "ken_burns": "zoom_in",
+      "character_ref": null,
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.55
+      }
+    },
+    {
+      "scene_id": 4,
+      "type": "setup",
+      "duration_seconds": 60,
+      "narration": "I open my notes, because this valley has a past. The Ii are small lords here, sworn to the great Imagawa house of Suruga to the east. In 1544, as I read it, two Ii men, Naomitsu and Naoyoshi, are killed on suspicion of treason against the Imagawa. Naomitsu's young son flees north to Shinano. The chronicle blames the whispers of a rival retainer. I treat that detail as the chronicle's version, not as fact.",
+      "image_prompt": "A dim audience hall of a small provincial warrior house in the 1540s at night: two empty cushions on the floor before a dais, an overturned black lacquered stand, a sliding door half open on a courtyard where a few mounted men in plain dark armour with shaved pates and topknots are riding out through a gate under torchlight, the faint figure of a small boy being carried on a groom's back toward the dark hills beyond the gate, seen only as a tiny shape in the distance. Low, tense, whispered mood. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, curtain or flag. No blood, no injured or dead people or animals in view.",
+      "ken_burns": "pan_left",
+      "character_ref": null,
+      "zoom_anchor": {
+        "x": 0.3,
+        "y": 0.6
+      }
+    },
+    {
+      "scene_id": 5,
+      "type": "setup",
+      "duration_seconds": 60,
+      "narration": "In 1560, the Ii head, Naomori, rides out with the Imagawa army and dies at Okehazama, beside the Imagawa lord himself. He leaves no son, only a daughter. In the chronicle, she was promised to the exiled boy, now a man named Naochika. At the end of 1562, Naochika is killed at Kakegawa, accused again of plotting against the Imagawa. His infant son, Toramatsu, is hidden away. I count the men of this house on my fingers, and I run out of men.",
+      "image_prompt": "A rain-lashed hill pasture in Owari in 1560, a dark storm over a muddy field, dozens of plain dark spear shafts and unmarked cloth banners laid and leaning in the mud, a single lacquered helmet on its side in the grass with its cord trailing, tiny distant armoured figures with shaved pates and topknots retreating through grey rain, a wet horse standing riderless beside a pine. Heavy grey sky, cold green and iron-blue palette, mournful, nothing graphic. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, curtain or flag. No blood, no injured or dead people or animals in view.",
+      "ken_burns": "zoom_out",
+      "character_ref": null,
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.65
+      }
+    },
+    {
+      "scene_id": 6,
+      "type": "rising_action",
+      "duration_seconds": 60,
+      "narration": "Now the paper. In September 1565, a donation document goes out to the temple Ryotanji, stamped with a black seal and issued in the name \"Jiro Hoshi.\" Jiro, as I understand it, is a name the heads of the Ii house carry. Hoshi means a Buddhist priest. So the name is an heir and a monk at once. The document survives, and as far as I know it is genuine. What it never tells me, anywhere on its face, is whether the hand behind it was a man's or a woman's.",
+      "image_prompt": "Close view on a low wooden desk in the quiet hall of a Zen temple in 1565: a single sheet of paper bearing a round black ink seal-stamp and several lines of illegible black brush strokes, a stone inkwell, a thick black ink-stick and a square wooden seal box; a black-sleeved hand resting beside the paper, the person otherwise not in view. Slanting autumn light through a paper screen, the dark wood of the temple floor behind, no lettering readable. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, curtain or flag. No blood, no injured or dead people or animals in view.",
+      "ken_burns": "zoom_in",
+      "character_ref": null,
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.6
+      }
+    },
+    {
+      "scene_id": 7,
+      "type": "rising_action",
+      "duration_seconds": 60,
+      "narration": "Here the family chronicle steps in. It says that after her betrothed fled, Naomori's daughter took vows, and that the abbot of Ryotanji, Nankei, gave her the name Jiro Hoshi. I think I can see what such a name does. A nun need not marry. An heir's name keeps the house's claim alive. Together, they let a woman hold the title without a husband taking it from her. That is my reading, not a record. The chronicle itself was written in 1730, so I hold it with care.",
+      "image_prompt": "Interior of a Zen temple hall in the Iinoya valley in 1565, an elderly abbot with a fully shaved head in a dark grey robe and brown surplice seen from the side, kneeling beside a seated figure who is only a slim dark hooded silhouette seen from behind in a plain black robe with a white head-cloth, her face turned away from the viewer toward a paper screen glowing with autumn light; a single incense stick burns in a bronze holder, thin pale incense smoke rising in one straight line. Quiet, serious mood. The left third of the frame is empty shadowed wood floor. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, curtain or flag. No blood, no injured or dead people or animals in view.",
+      "ken_burns": "pan_right",
+      "character_ref": null,
+      "tokio_expression": "thinking",
+      "tokio_place": "Iinoya 1568",
+      "zoom_anchor": {
+        "x": 0.7,
+        "y": 0.55
+      }
+    },
+    {
+      "scene_id": 8,
+      "type": "rising_action",
+      "duration_seconds": 60,
+      "narration": "Back in this valley, one more thing hangs over the day: debt. In 1566, the Imagawa lord Ujizane orders a general cancellation of debts across his lands. In Iinoya, as the record has it, the order is held off for about two years. I ask why, and no one has written it down. Moneylenders and temples would lose their loans, and farmers would gain. To hold the order off is to choose a side. To sign it, at the end, is to choose again.",
+      "image_prompt": "A rural money-lender's storehouse in a mountain valley in the 1560s: a heavy whitewashed earthen-walled storehouse with a thick wooden door, stacks of straw rice-bales and bundles of plain unmarked paper tallies tied with cord on a wooden table, a worried farmer in a patched brown cotton jacket and straw sandals holding a woven hat in both hands and standing at the threshold, a merchant in a dark kimono seated inside at an abacus with his back half turned. Soft grey morning light, muted browns and greens. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, curtain or flag. No blood, no injured or dead people or animals in view.",
+      "ken_burns": "zoom_in",
+      "character_ref": null,
+      "zoom_anchor": {
+        "x": 0.35,
+        "y": 0.6
+      }
+    },
+    {
+      "scene_id": 9,
+      "type": "rising_action",
+      "duration_seconds": 60,
+      "narration": "Outside the hall, the valley holds its breath. The household steward, Ono Michiyoshi, has been running the clan's affairs, and I hear his name spoken carefully. An Imagawa officer, Sekiguchi Ujihisa, has come up from the east and waits on the veranda in a dark travelling coat. The Imagawa house is crumbling, and word is the Takeda are preparing to move on Suruga. Everyone here can feel the ground shifting, though only I know what December will bring.",
+      "image_prompt": "Evening on the wooden veranda of a provincial warrior-house hall in 1568: a senior retainer of about fifty in a formal dark hemp overgarment with stiff wide shoulders, with a shaved crown and a small topknot, stands with arms folded at the far end looking toward the closed sliding doors, while a travelling officer in a dark road coat and a plain straw hat hung at his back sits waiting on the edge of the boards, both seen in three-quarter view from a distance with their faces in shadow, a paper lantern glowing by the steps. Cold blue dusk on the cedar hills beyond. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, curtain or flag. No blood, no injured or dead people or animals in view.",
+      "ken_burns": "pan_left",
+      "character_ref": null,
+      "zoom_anchor": {
+        "x": 0.4,
+        "y": 0.6
+      }
+    },
+    {
+      "scene_id": 10,
+      "type": "rising_action",
+      "duration_seconds": 60,
+      "narration": "An old farmer told me he hopes the order will finally lift his debts. He waits by the road with his rice sacks and a worried look. I ask him about the head of the house. \"I have never seen a face,\" he says. \"Only a black sleeve, and a voice behind the screen that never rises.\" I ask whether the head is a man or a woman. He looks at me as if I had asked about the weather. \"The head of the house,\" he says. That is all anyone here says.",
+      "image_prompt": "An elderly farmer in a patched indigo cotton jacket and straw sandals seated on a roadside stone beside a rice-bale cart, seen in profile with a deeply lined face and thin grey hair tied in a short topknot, looking toward a distant timber hall at the end of a muddy road, with faint lantern light in its paper doors and cedar hills beyond in blue evening mist. Gentle, human, sober mood. The right third of the frame is empty roadside grass and shadow. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, curtain or flag. No blood, no injured or dead people or animals in view.",
+      "ken_burns": "zoom_in",
+      "character_ref": null,
+      "tokio_expression": "surprised",
+      "tokio_place": "Iinoya 1568",
+      "zoom_anchor": {
+        "x": 0.3,
+        "y": 0.55
+      }
+    },
+    {
+      "scene_id": 11,
+      "type": "rising_action",
+      "duration_seconds": 60,
+      "narration": "I am kept at the edge of the veranda, so I see only a shadow on the paper screen and hear the brush. Sekiguchi has already signed. Now it is the clan's turn, and I note the name being written: \"Jiro Naotora,\" with a personal monogram beside it. The record says this document still survives, at a shrine near Hamamatsu. As far as I know, it is the only document from that lifetime that carries the name Naotora. Everywhere else, the name arrives later.",
+      "image_prompt": "Close-up of a sheet of paper on a black lacquered desk lit by a single paper-shaded floor lamp: a short column of illegible black brush strokes ending in a bold, looping, abstract black monogram-like flourish, beside it a smaller red-ink mark, an inkstone and a brush resting across it; behind the desk a sliding paper screen on which only the soft shadow of a hooded head in profile can be seen, face not visible, no features. Warm lamp glow against deep blue shadow. No letters readable anywhere. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, curtain or flag. No blood, no injured or dead people or animals in view.",
+      "ken_burns": "zoom_in",
+      "character_ref": null,
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.55
+      }
+    },
+    {
+      "scene_id": 12,
+      "type": "climax",
+      "duration_seconds": 60,
+      "narration": "The brush moves for about the length of a breath. I count the strokes without meaning to, a reporter's habit. On the screen, the shadow bows once toward the officer. Then the brush is set down, and I understand what I have just witnessed. Four and a half centuries from now, scholars will hold this one page, this one name, and almost nothing else from these years that says who was kneeling here. There is no face for me to describe, and no neat sentence to write.",
+      "image_prompt": "Interior of a lamplit hall seen from the veranda through a half-open paper screen: a dark silhouette of a hooded head and shoulders on the paper screen bowing slightly toward an out-of-focus officer kneeling at the edge of the lamplight, between them on the floor a sheet of paper with a wet black brush-written column, a writing brush set down on a stone rest, the lamp flame bending slightly in a draught. Intimate, tense, nearly monochrome, deep shadows. The hooded silhouette has no face or features. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, curtain or flag. No blood, no injured or dead people or animals in view.",
+      "ken_burns": "zoom_in",
+      "character_ref": null,
+      "zoom_anchor": {
+        "x": 0.55,
+        "y": 0.5
+      }
+    },
+    {
+      "scene_id": 13,
+      "type": "climax",
+      "duration_seconds": 60,
+      "narration": "Sekiguchi leaves with the paper before the ink is fully dry. The cancellation of debts will go ahead. I stand at the gate and watch the lamp in the hall go dark. In December, I know, Tokugawa Ieyasu will cross into Totomi and the Imagawa will be finished. I read that Ono Michiyoshi takes hold of the valley, and falls the following year. I cannot warn anyone. I may watch, I may speak, I may not change a thing.",
+      "image_prompt": "Wide view of a mountain-valley warrior-house gate at deep dusk in 1568: the dark timber hall with its last lamplight going out in the paper doors, a lone officer on horseback riding away down the road toward distant ridges, and on the far horizon a faint line of orange light beneath heavy clouds suggesting approaching armies; the gate's wooden posts in the foreground with a paper lantern guttering. Mournful blue and amber palette. The right third of the frame is empty dark sky and hills. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, curtain or flag. No blood, no injured or dead people or animals in view.",
+      "ken_burns": "zoom_out",
+      "character_ref": null,
+      "tokio_expression": "moved",
+      "tokio_place": "Iinoya 1568",
+      "zoom_anchor": {
+        "x": 0.3,
+        "y": 0.6
+      }
+    },
+    {
+      "scene_id": 14,
+      "type": "falling_action",
+      "duration_seconds": 60,
+      "narration": "I follow the record forward. In 1575, a boy of fifteen, Toramatsu, is presented to Ieyasu. He becomes Ii Naomasa, who will lead the Red Devils, and his line will hold Hikone until the shogunate ends. Who raised him? The chronicle says the head of this house did. In the summer of 1582, about two months after Honnoji, that head dies and is buried at Ryotanji. No portrait is known to survive.",
+      "image_prompt": "A bare hillside temple graveyard at Ryotanji in the Iinoya valley in late summer, rows of weathered grey stone grave markers and small stupas with plain unmarked faces covered in moss, a single unadorned grave marker in the foreground with a few fresh flowers and one thin stick of incense, a maple in early red beyond, soft overcast light, long quiet shadows, a distant lone figure in a dark cloak standing small among the stones, seen from behind. Hushed, respectful mood. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, curtain or flag. No blood, no injured or dead people or animals in view.",
+      "ken_burns": "pan_right",
+      "character_ref": null,
+      "zoom_anchor": {
+        "x": 0.55,
+        "y": 0.65
+      }
+    },
+    {
+      "scene_id": 15,
+      "type": "falling_action",
+      "duration_seconds": 60,
+      "narration": "Now the other tradition. Around 1730, a monk of Ryotanji compiled the Ii family chronicle. In it, Naomori's daughter becomes Jiro Hoshi, then Naotora, and the guardian of Toramatsu. This is where the woman comes from. I read it as an act of memory, made about 150 years after the death by the temple that kept the grave. It may preserve true things. It is also the chief thread tying \"Jiro Hoshi\" to \"Naotora,\" and both to a woman.",
+      "image_prompt": "A candle-lit scriptorium room in a Zen temple in the 1730s: an elderly shaved-headed monk in a grey robe seen from behind and slightly above, writing with a brush on a long scroll across a low desk stacked with old thread-bound ledgers and loose papers, the pages covered only in illegible blurred dark brush strokes, a black ink-stick and stone nearby, warm lamplight, shelves of scroll boxes with plain unmarked labels receding into shadow. Quiet, scholarly, reverent mood. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, curtain or flag. No blood, no injured or dead people or animals in view.",
+      "ken_burns": "pan_left",
+      "character_ref": null,
+      "zoom_anchor": {
+        "x": 0.4,
+        "y": 0.6
+      }
+    },
+    {
+      "scene_id": 16,
+      "type": "falling_action",
+      "duration_seconds": 60,
+      "narration": "In December 2016, a museum in Kyoto announced a rival reading. A manuscript copied in 1735 reportedly says Ujizane installed a son of Sekiguchi Ujihisa as \"Ii Jiro\" to govern this valley. If so, Naotora may have been a man, and not the same person as Jiro Hoshi. I hold this as I hold the chronicle, with care. The manuscript is also a late copy, written long after these events. Many historians remain doubtful. Two late books, two answers. Neither was here today.",
+      "image_prompt": "A quiet exhibition room of a small private museum with a single low display case holding an old stitched manuscript book open to two pages of illegible brush writing beside a plain gold-brown silk wrapping cloth, a few paper-wrapped documents with plain covers stacked beside it, warm spot lighting against dark wood panelling, nobody in the room, soft reflections on the glass. Calm, uncertain mood. The right third of the frame is empty dark wall. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, curtain or flag. No blood, no injured or dead people or animals in view.",
+      "ken_burns": "zoom_in",
+      "character_ref": null,
+      "tokio_expression": "thinking",
+      "tokio_place": "Iinoya 1568",
+      "zoom_anchor": {
+        "x": 0.3,
+        "y": 0.55
+      }
+    },
+    {
+      "scene_id": 17,
+      "type": "insight",
+      "duration_seconds": 60,
+      "narration": "Reporter's note. So why can't we tell? I think the answer is in the name. \"Jiro Hoshi\" is a clever name: heir and priest in one, made to protect a house that had run out of grown men. A name built to shield someone from outside eyes will, over four centuries, shield them from ours as well. The protection worked for the clan. I think it worked on the person too.",
+      "image_prompt": "A single black lacquered writing desk in an empty quiet temple room at dawn, an unrolled blank-looking sheet of paper on it with just a small black ink seal-stamp in the corner, a brush resting across an inkstone, behind the desk a closed paper screen on which the faint shadow of a hooded head is visible as a plain dark oval with no features, grey-gold dawn light spreading across the wooden floor. Still, contemplative mood. The left third of the frame is empty polished wood floor. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, curtain or flag. No blood, no injured or dead people or animals in view.",
+      "ken_burns": "zoom_in",
+      "character_ref": null,
+      "tokio_expression": "writing",
+      "tokio_place": "Present",
+      "zoom_anchor": {
+        "x": 0.7,
+        "y": 0.55
+      }
+    },
+    {
+      "scene_id": 18,
+      "type": "insight",
+      "duration_seconds": 60,
+      "narration": "Reporter's note. Second, notice what \"female castle lord\" really is. It is a label added in later centuries, by writers, by television, by games. I understand why it appeals: a woman in a world of swords makes a story people want. But the label also does something quiet. It makes the question look closed. When I read the page from 1568, the page does not say. I think respecting a person includes admitting how much of them we have invented.",
+      "image_prompt": "A present-day Japanese bookshop at evening: a wide wooden display table of colourful paperback books and game boxes with illustrated covers showing only the silhouettes of warrior figures in dramatic poses and no lettering, a large shop window with softly glowing blurred lights beyond it, a shopper seen from behind holding one book, warm light, shallow depth of field, shop signs blank and out of focus. Gentle, reflective mood. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, curtain or flag. No blood, no injured or dead people or animals in view.",
+      "ken_burns": "pan_left",
+      "character_ref": null,
+      "tokio_expression": "thinking",
+      "tokio_place": "Present",
+      "zoom_anchor": {
+        "x": 0.4,
+        "y": 0.6
+      }
+    },
+    {
+      "scene_id": 19,
+      "type": "insight",
+      "duration_seconds": 60,
+      "narration": "Reporter's note. Third, a long Japanese habit helps me read this. Families here have often kept a house going by passing on the name rather than the blood: by adoption, or by taking in a son-in-law who becomes the family's own. To a Japanese reader, the house comes first, and the name is a vessel. I think that is why a woman, or a man, behind the name \"Jiro\" would not have seemed strange. The house was what had to survive. The person was the part that could disappear.",
+      "image_prompt": "A present-day Japanese family home entrance at early evening: a wooden house nameplate board with a blank unmarked face beside a glowing paper-shaded porch lamp, a small household shrine shelf visible through the open door with a vase of white flowers and a dark framed portrait that is only out of focus shadow, an older woman and a younger man in everyday clothes seen from behind removing their shoes together at the doorstep, warm light spilling onto the stone step, blue dusk outside. Calm, domestic, reflective mood. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, curtain or flag. No blood, no injured or dead people or animals in view.",
+      "ken_burns": "pan_right",
+      "character_ref": null,
+      "tokio_expression": "writing",
+      "tokio_place": "Present",
+      "zoom_anchor": {
+        "x": 0.6,
+        "y": 0.6
+      }
+    },
+    {
+      "scene_id": 20,
+      "type": "outro",
+      "duration_seconds": 45,
+      "narration": "In a hall in Iinoya, a brush is set down and a name dries on a page. The name was chosen to protect a house. It did, and it left us unable to say who wrote it. I will not give you a verdict, because the evidence does not. Which would you trust more: a name, or a story about it? Subscribe, and the next dispatch will find you. The watch is ticking. Until the next report. Tokio Kamiya, reporting.",
+      "image_prompt": "A closing wide view of the Iinoya valley at deep blue dusk in late 1568: a long low timber hall with a deep shingled roof among cedars, one warm paper-lit window glowing, a thin band of orange light on the ridge and the first stars above, a shallow river winding through terraced rice-fields in the foreground, low mist, absolute stillness, no people in view. The right third of the frame is quiet dark sky. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, curtain or flag. No blood, no injured or dead people or animals in view.",
+      "ken_burns": "zoom_out",
+      "character_ref": null,
+      "tokio_expression": "neutral",
+      "tokio_place": "Present",
+      "zoom_anchor": {
+        "x": 0.25,
+        "y": 0.6
+      }
+    }
+  ]
+}

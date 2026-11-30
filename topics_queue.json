@@ -1355,14 +1355,15 @@
     },
     {
       "episode_id": "ep129",
-      "status": "pending",
+      "status": "in_production",
       "title": "The Woman Who Ruled a Clan Under a Man's Name: Ii Naotora",
       "era": "Sengoku",
       "priority": "B",
       "person": "ii_naotora",
       "angle": "overview",
       "notes": "未登場（ep034井伊直政は直政本人の回）。2016年の史料から男性説も出ているため「女城主」と断定せず論点として扱う（編集長推奨: この論争を謎の軸の一つに）。男の名で家督を継いだ選択を軸に。ep028巴御前・ep039立花誾千代と並ぶ。英語圏の根拠: 英語版Wikipedia、Samurai Warriors 4-II ほか。 → 2026-11-10: 補充提案(編集長マーカス採用。ユーザーが判断を委任)。",
-      "last_updated": "2026-11-10"
+      "last_updated": "2026-11-10",
+      "question": "Was the 'woman who ruled a samurai clan under a man's name' really a woman — and why can't we tell?（「女城主」井伊直虎は本当に女性だったのか。なぜ今も分からないのか。答え: 守るための名が本人まで隠した。決着はしない）"
     },
     {
       "episode_id": "ep130",
@@ -1519,6 +1520,6 @@
       "notes_2026-11-09": "2026-10 月次評価（管理担当）の提案3を、ユーザー承認（2026-11-09）のうえ登録。判定対象の8本と比較対象を上記のとおり事前固定。Reporting API の欠損（10/12以降の再認証待ち）で14日窓が復元できない回があり、判定は再認証後。"
     }
   ],
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-12-01",
   "total_topics": 135
 }
