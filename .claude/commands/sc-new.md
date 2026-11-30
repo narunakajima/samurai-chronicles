@@ -94,6 +94,7 @@ STEP 3A/3B/3C はすべて完了してから一括で完了報告する（個別
   区切りごとに追記し、成果物（`episodes/ep{NNN}.json`、`characters/*.txt`、`topics_queue.json`、`team/work_log.jsonl`、`bgm_library.json` など）とあわせて
   `git add`（対象を明示。`git add -A` は使わない）→ `git commit`（件名「ep{NNN} STEP {区切り}: 要点」）→ `git pull --rebase` → `git push`。競合したら無理に解消せず、ユーザーに報告する。
   画像・音声・動画・BGM の実体は Drive にあり、コミットしない。
+- **work_log の自動コミット（2026-11-30〜）:** ポーラーは汚れ判定の前に `python3 team_log.py autocommit-log` を呼ぶ。work_log（`team/work_log.jsonl`）が追記のみで変わっているときだけ、そのファイル1つを個別パスで commit するので、work_log の追記だけでは無人実行は見送られない。push は、上流より先行しているのが今回の自動コミットの1件だけのときに限る（人の未 push コミットは巻き込まない）。次の場合は commit しない（理由のコードだけ出す）: main 以外のブランチ／rebase・merge 等の操作中／未追跡／追記以外の変更。push に失敗しても rebase・autostash はせず、未 push 分はポーラーの既存の pull --rebase と次回以降の push で送られる。人が work_log を手で書き換えたとき（追記以外）は自動コミットされず、従来どおり汚れとして扱う。
 - **Muse からの指示は `handoff/inbox.md`（Muse の追記専用。Claude Code は編集しない）で受ける。** 1件1目的、件ごとに ID・目的・完了条件・触ってよい範囲。
   結果は `handoff/results/{ID}.md`（1行目は「結果：完了」「結果：失敗」「結果：要確認」のいずれか。続けて「## 要約」「## 詳細」「## 関係ファイル・コミット」）に書き、要約を Slack にも投稿する
   （無人実行ではポーラーが投稿する）。未処理の判定は「`results/{ID}.md` が無いこと」。
