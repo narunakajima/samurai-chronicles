@@ -60,7 +60,7 @@
       "tokio_expression": "neutral",
       "tokio_place": "Iinoya 1568",
       "zoom_anchor": {
-        "x": 0.3,
+        "x": 0.45,
         "y": 0.55
       }
     },
@@ -224,8 +224,8 @@
       "tokio_expression": "moved",
       "tokio_place": "Iinoya 1568",
       "zoom_anchor": {
-        "x": 0.3,
-        "y": 0.6
+        "x": 0.75,
+        "y": 0.55
       }
     },
     {
@@ -295,8 +295,8 @@
       "tokio_expression": "thinking",
       "tokio_place": "Present",
       "zoom_anchor": {
-        "x": 0.4,
-        "y": 0.6
+        "x": 0.65,
+        "y": 0.55
       }
     },
     {
