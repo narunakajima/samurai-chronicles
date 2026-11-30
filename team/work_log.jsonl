@@ -406,3 +406,10 @@
 {"ts": "2026-11-28T14:38:24+09:00", "kind": "work", "agent": "sc-community", "episode": "ep128", "step": "3.6", "result": "ok", "retries": 0, "note": "返信0件・見送り4件"}
 {"ts": "2026-11-28T14:38:24+09:00", "kind": "work", "agent": "sc-community", "episode": "ep128", "step": "3.7", "result": "ok", "retries": 0, "note": "返信1件・見送り0件"}
 {"ts": "2026-11-28T14:38:24+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep128", "step": "進行", "result": "ok", "retries": 0, "note": "制作からアップロード予約まで完了。同じリポジトリの無人実行の終了を待ってからアップロード"}
+{"ts": "2026-12-01T07:16:11+09:00", "kind": "applied", "agent": "sc-planner", "episode": "ep129", "ids": ["SC2611-04"], "skipped": [], "reason": ""}
+{"ts": "2026-12-01T07:16:30+09:00", "kind": "call", "agent": "sc-planner", "session": "629a931f-21e2-40dd-83c9-53f87e7f997c"}
+{"ts": "2026-12-01T07:16:42+09:00", "kind": "work", "agent": "sc-planner", "episode": "ep129", "step": "1.5", "result": "ok", "retries": 0, "note": "問い3案（推し: 案B 名の選択）"}
+{"ts": "2026-12-01T07:17:10+09:00", "kind": "call", "agent": "sc-community", "session": "629a931f-21e2-40dd-83c9-53f87e7f997c"}
+{"ts": "2026-12-01T07:17:24+09:00", "kind": "work", "agent": "sc-community", "episode": "ep129", "step": "1.5", "result": "ok", "retries": 0, "note": "初見判定 A>B>C"}
+{"ts": "2026-12-01T07:18:20+09:00", "kind": "call", "agent": "sc-manager", "session": "629a931f-21e2-40dd-83c9-53f87e7f997c"}
+{"ts": "2026-12-01T07:18:29+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep129", "step": "1.5", "result": "ok", "retries": 0, "note": "推奨: Aの問い（本当に女性か）＋Bの中身（名が本人を隠した）。入口はソフィー、筋はヘンリーを採用"}
