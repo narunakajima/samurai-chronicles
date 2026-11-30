@@ -421,3 +421,5 @@
 {"ts": "2026-12-01T07:28:43+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep129", "source": "qa", "severity": "major", "text": "STEP 3A ❌3件: S09/S16 関口氏経の読み Ujihisa→Ujitsune、S08 徳政令を領国全体と誤記（井伊谷徳政）、S14 直虎の死を夏・本能寺の約2か月後と誤記（1582年9月12日＝秋）"}
 {"ts": "2026-12-01T07:28:43+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep129", "step": "3B", "result": "ok", "retries": 0, "note": "THE HIDDEN LORD / Tokio合成"}
 {"ts": "2026-12-01T07:28:43+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep129", "step": "3C", "result": "retry", "retries": 0, "note": "Freesound空振り・不適合で新曲なし。ライブラリ3曲（ep086-intro/ep100-main/ep087-outro）、final_check GO"}
+{"ts": "2026-12-01T07:32:11+09:00", "kind": "call", "agent": "sc-historian", "session": "629a931f-21e2-40dd-83c9-53f87e7f997c"}
+{"ts": "2026-12-01T07:32:24+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep129", "step": "5-0", "result": "ok", "retries": 0, "note": "黒い法衣＋淡灰の頭布・顔なし・全年代同一。アンカーS07"}
