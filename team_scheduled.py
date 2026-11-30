@@ -11,6 +11,7 @@ samurai-chronicles / kagaku-life / lamp-whisper の3リポジトリで同じフ�
   python3 team_scheduled.py check       # 前提（claude・ドライブ・トークン）を確かめる
   python3 team_scheduled.py run [--force] [--dry-run]   # launchd が呼ぶ。--force は、評価日（第N月曜）が当日または過ぎていて前月分が未実施の評価だけ実行（評価日前は実行しない）
   python3 team_scheduled.py slack-test  # Slack への投稿を試す
+  python3 team_scheduled.py weekly      # 週次の代理指標（SC のみ）: レポート取得 → sc_proxy_metrics.py。run の中でも毎週月曜に実行される。失敗は Slack へ
 
 ログ: ~/Library/Logs/claude-team/{リポジトリ名}-{日時}-{コマンド}.log
 結果: 通知センターに通知し、Slack に報告を投稿し（Incoming Webhook。URL は下の SLACK_WEBHOOK_FILES）、
@@ -25,6 +26,7 @@ import socket
 import re
 import subprocess
 import sys
+import time
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -292,6 +294,71 @@ def due_evaluations(force: bool) -> list:
     return out
 
 
+def _run_step(argv: list, tries: int = 3, wait: int = 30) -> tuple:
+    """週次の取得ステップを実行する。Drive の CSV 読み取りで一時的に出る OSError 11（Resource deadlock avoided）などに備え、
+    間を置いて再試行する。(成功か, 最後の出力の末尾) を返す。"""
+    last = ""
+    for i in range(tries):
+        try:
+            res = run_cmd(argv, timeout=1800)
+            last = ((res.stdout or "") + (res.stderr or "")).strip()
+            if res.returncode == 0:
+                return True, last
+        except subprocess.TimeoutExpired:
+            last = "30分で打ち切り"
+        if i < tries - 1:
+            time.sleep(wait)
+    return False, last[-600:]
+
+
+def weekly_proxy_metrics() -> bool:
+    """週次の視聴者フィードバック 段階0（案件 2026-11-30-017）: レポート取得 → sc_proxy_metrics.py。
+    samurai-chronicles だけで動く。失敗・取得の遅れは Slack（Webhook の投稿先＝#cc-reports）へ知らせる。
+    取得に失敗しても、月次評価など他の処理は止めない。"""
+    if REPO != "samurai-chronicles":
+        return True
+    problems = []
+    py = sys.executable
+    ok, out = _run_step([py, "sc_yt_download_reports.py"])
+    if not ok and py != "/usr/bin/python3":  # Homebrew の python に Google 系ライブラリが無い場合の代替
+        ok, out = _run_step(["/usr/bin/python3", "sc_yt_download_reports.py"], tries=1)
+    if not ok:
+        problems.append(f"レポート取得（sc_yt_download_reports.py）に失敗:\n{out}")
+    # 取得の健全性: 日次レポートの最新日が遅れていないか（10月の取得停止を1週で検知するため）
+    try:
+        raw = Path.home() / "Library/CloudStorage/GoogleDrive-naru.nakajima@gmail.com/マイドライブ/samurai-chronicles/analytics/raw/channel_reach_basic_a1"
+        newest = max(p.stem for p in raw.glob("*.csv"))
+        lag = (now().date() - datetime.strptime(newest, "%Y-%m-%d").date()).days
+        if lag > 4:
+            problems.append(f"日次レポートの最新日が {newest}（{lag}日前）。取得が止まっている可能性があります")
+    except Exception as exc:  # noqa: BLE001
+        problems.append(f"日次レポートの最新日を確認できません: {exc}")
+    ok2, out2 = _run_step([py, "sc_proxy_metrics.py"])
+    if not ok2:
+        problems.append(f"代理指標の集計（sc_proxy_metrics.py）に失敗:\n{out2}")
+    else:
+        m = re.search(r"記録: (\d+)行", out2)
+        if m and int(m.group(1)) == 0:
+            problems.append("代理指標の集計が0行でした（窓がそろう公開回が無い、またはデータ欠損）")
+        run_cmd(["git", "add", "team/proxy_metrics.jsonl"])
+        if run_cmd(["git", "diff", "--cached", "--quiet", "--", "team/proxy_metrics.jsonl"]).returncode != 0:
+            run_cmd(["git", "commit", "-m", "team: 週次の代理指標を更新（自動）", "--", "team/proxy_metrics.jsonl"])
+            run_cmd(["git", "push"])
+    if problems:
+        msg = "\n".join(problems)
+        record({"repo": REPO, "result": "weekly_proxy_error", "message": msg[:500]})
+        notify(f"{REPO} 週次の代理指標", "取得または集計に失敗しました")
+        post_slack(f"⚠️ *{team_name()}｜週次の代理指標（段階0）* 取得・集計に問題がありました\n{msg}\n"
+                   "直したら iMac で `python3 team_scheduled.py weekly` を実行してください。")
+        return False
+    record({"repo": REPO, "result": "weekly_proxy_ok", "message": out2[-200:]})
+    return True
+
+
+def cmd_weekly(_args) -> None:
+    sys.exit(0 if weekly_proxy_metrics() else 1)
+
+
 def cmd_run(args) -> None:
     LOG_DIR.mkdir(parents=True, exist_ok=True)
     if socket.gethostname() != RUN_HOST and not args.any_host:
@@ -304,6 +371,11 @@ def cmd_run(args) -> None:
         notify(f"{REPO} 月次評価", msg)
         post_slack(f"⚠️ *{REPO} 月次評価*\n{msg}")
         sys.exit(1)
+    if not args.dry_run:
+        try:
+            weekly_proxy_metrics()  # 毎週月曜。失敗は内部で Slack に知らせ、月次評価は止めない
+        except Exception as exc:  # noqa: BLE001
+            post_slack(f"⚠️ *{REPO} 週次の代理指標* 想定外のエラー: {exc}")
     todo = due_evaluations(args.force)
     if not todo:
         print("今日は評価日ではないか、前月分はもう済んでいる")
@@ -415,6 +487,7 @@ def main() -> None:
     r.add_argument("--dry-run", action="store_true")
     r.add_argument("--any-host", action="store_true")
     r.set_defaults(func=cmd_run)
+    sub.add_parser("weekly").set_defaults(func=cmd_weekly)
     sub.add_parser("check").set_defaults(func=cmd_check)
     sub.add_parser("install").set_defaults(func=cmd_install)
     sub.add_parser("slack-test").set_defaults(func=cmd_slack_test)
