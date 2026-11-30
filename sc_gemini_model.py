@@ -96,6 +96,13 @@ def generate_content(client, contents, config=None):
     """client.models.generate_content のモデル不存在フォールバック付きラッパー。"""
     def _call(model):
         if config is None:
-            return client.models.generate_content(model=model, contents=contents)
-        return client.models.generate_content(model=model, contents=contents, config=config)
+            resp = client.models.generate_content(model=model, contents=contents)
+        else:
+            resp = client.models.generate_content(model=model, contents=contents, config=config)
+        try:  # H1 費用の自動記録（失敗しても挙動は変えない）
+            import sc_cost
+            sc_cost.record_call(model, getattr(resp, "usage_metadata", None))
+        except Exception:  # noqa: BLE001
+            pass
+        return resp
     return run_with_fallback(_call)

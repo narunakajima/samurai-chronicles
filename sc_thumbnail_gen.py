@@ -141,6 +141,11 @@ def main():
                 contents=full_prompt,
                 config=types.GenerateContentConfig(response_modalities=["IMAGE"]),
             )
+            try:  # H1 費用の自動記録
+                import sc_cost
+                sc_cost.record_call(MODEL, getattr(resp, "usage_metadata", None), step="thumbnail")
+            except Exception:  # noqa: BLE001
+                pass
             img = None
             for cand in (resp.candidates or []):
                 for part in (cand.content.parts or []):

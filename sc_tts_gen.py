@@ -273,6 +273,11 @@ def _tts_rest_call(narration_text: str, style: str, voice_name: str = VOICE_NAME
     )
     with urllib.request.urlopen(req, timeout=60) as resp:
         data = json.loads(resp.read())
+    try:  # H1 費用の自動記録
+        import sc_cost
+        sc_cost.record_call(TTS_MODEL, data.get("usageMetadata"), step="tts")
+    except Exception:  # noqa: BLE001
+        pass
     candidates = data.get("candidates") or []
     if not candidates:
         raise RuntimeError(f"レスポンスにcandidatesがありません: {data}")

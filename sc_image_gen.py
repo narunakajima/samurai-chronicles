@@ -270,6 +270,11 @@ def _generate_with_retry(client, contents, output_path: Path, max_retries: int =
                     response_modalities=["IMAGE"],
                 ),
             )
+            try:  # H1 費用の自動記録
+                import sc_cost
+                sc_cost.record_call(MODEL, getattr(response, "usage_metadata", None), step="image")
+            except Exception:  # noqa: BLE001
+                pass
             for part in response.candidates[0].content.parts:
                 if part.inline_data is not None:
                     output_path.write_bytes(part.inline_data.data)
