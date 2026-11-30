@@ -11,7 +11,7 @@ samurai-chronicles / kagaku-life / lamp-whisper の3リポジトリで同じフ�
   python3 team_scheduled.py check       # 前提（claude・ドライブ・トークン）を確かめる
   python3 team_scheduled.py run [--force] [--dry-run]   # launchd が呼ぶ。--force は、評価日（第N月曜）が当日または過ぎていて前月分が未実施の評価だけ実行（評価日前は実行しない）
   python3 team_scheduled.py slack-test  # Slack への投稿を試す
-  python3 team_scheduled.py weekly      # 週次の代理指標（SC のみ）: レポート取得 → sc_proxy_metrics.py。run の中でも毎週月曜に実行される。失敗は Slack へ
+  python3 team_scheduled.py weekly      # 週次の代理指標（SC のみ）: レポート取得 → sc_proxy_metrics.py。run の中でも毎週月曜に実行される。失敗は #cc-reports へ
 
 ログ: ~/Library/Logs/claude-team/{リポジトリ名}-{日時}-{コマンド}.log
 結果: 通知センターに通知し、Slack に報告を投稿し（Incoming Webhook。URL は下の SLACK_WEBHOOK_FILES）、
@@ -105,9 +105,9 @@ def slack_webhook() -> str:
     return ""
 
 
-def post_slack(text: str) -> bool:
-    """Slack に投稿する。URL が無い・失敗したときは False（自動実行は止めない）。"""
-    url = slack_webhook()
+def post_slack(text: str, url: str = "") -> bool:
+    """Slack に投稿する。URL が無い・失敗したときは False（自動実行は止めない）。url を省くと月次評価の投稿先。"""
+    url = url or slack_webhook()
     if not url:
         return False
     body = json.dumps({"text": text[:39000]}, ensure_ascii=False).encode("utf-8")
@@ -118,6 +118,20 @@ def post_slack(text: str) -> bool:
     except Exception as exc:
         print(f"Slack への投稿に失敗: {exc}", file=sys.stderr)
         return False
+
+
+def post_weekly_alert(text: str) -> bool:
+    """週次の代理指標の失敗通知は #cc-reports へ送る（2026-11-30、案件 2026-11-30-017。ユーザー決定）。
+    月次評価の投稿先は変えない。#cc-reports の URL が取れない・送れないときは、通知を失わないよう月次評価の投稿先へ送る。"""
+    try:
+        from sc_report import _slack_webhook as cc_reports_webhook  # アップロード失敗通知と同じ向き先
+        url = cc_reports_webhook()
+    except Exception as exc:  # noqa: BLE001
+        print(f"#cc-reports の Webhook を取得できません: {exc}", file=sys.stderr)
+        url = ""
+    if url and post_slack(text, url):
+        return True
+    return post_slack(text + "\n（#cc-reports に送れなかったため、こちらに投稿しました）")
 
 
 def section(markdown: str, title: str) -> str:
@@ -313,7 +327,7 @@ def _run_step(argv: list, tries: int = 3, wait: int = 30) -> tuple:
 
 def weekly_proxy_metrics() -> bool:
     """週次の視聴者フィードバック 段階0（案件 2026-11-30-017）: レポート取得 → sc_proxy_metrics.py。
-    samurai-chronicles だけで動く。失敗・取得の遅れは Slack（Webhook の投稿先＝#cc-reports）へ知らせる。
+    samurai-chronicles だけで動く。失敗・取得の遅れは #cc-reports へ知らせる（post_weekly_alert）。
     取得に失敗しても、月次評価など他の処理は止めない。"""
     if REPO != "samurai-chronicles":
         return True
@@ -348,8 +362,8 @@ def weekly_proxy_metrics() -> bool:
         msg = "\n".join(problems)
         record({"repo": REPO, "result": "weekly_proxy_error", "message": msg[:500]})
         notify(f"{REPO} 週次の代理指標", "取得または集計に失敗しました")
-        post_slack(f"⚠️ *{team_name()}｜週次の代理指標（段階0）* 取得・集計に問題がありました\n{msg}\n"
-                   "直したら iMac で `python3 team_scheduled.py weekly` を実行してください。")
+        post_weekly_alert(f"⚠️ *{team_name()}｜週次の代理指標（段階0）* 取得・集計に問題がありました\n{msg}\n"
+                          "直したら iMac で `python3 team_scheduled.py weekly` を実行してください。")
         return False
     record({"repo": REPO, "result": "weekly_proxy_ok", "message": out2[-200:]})
     return True
@@ -375,7 +389,7 @@ def cmd_run(args) -> None:
         try:
             weekly_proxy_metrics()  # 毎週月曜。失敗は内部で Slack に知らせ、月次評価は止めない
         except Exception as exc:  # noqa: BLE001
-            post_slack(f"⚠️ *{REPO} 週次の代理指標* 想定外のエラー: {exc}")
+            post_weekly_alert(f"⚠️ *{REPO} 週次の代理指標* 想定外のエラー: {exc}")
     todo = due_evaluations(args.force)
     if not todo:
         print("今日は評価日ではないか、前月分はもう済んでいる")
