@@ -2,15 +2,48 @@
   "_doc": "SC の API 単価表（H1 費用の自動記録）。単価はここだけを直す。sc_cost.py の record_call() が読む。単位は USD。",
   "_source": "https://ai.google.dev/gemini-api/docs/pricing（= aistudio.google.com/docs/pricing に転送）",
   "_fetched": "2026-11-30",
-  "_caveat": "取得時、ページ全文の一部が要約経由だった。Flash テキスト・画像・TTS の数値は未検証の可能性があるため、月次 reconcile（請求額との突き合わせ）で乖離を確認し、必要なら直す。",
-  "_usd_jpy": 155,
-  "_usd_jpy_note": "概算の参考値。請求額は reconcile で円実額を使う。",
+  "_caveat": "gemini-3.8-flash は LW 側で公式確認済みの値に差し替え済み（2026-11-30）。gemini-3.7-flash（仮置き）と Veo（sc-new 記載値）は未検証のまま。月次 reconcile（請求額との突き合わせ）で乖離を確認し、必要なら直す。",
+  "_usd_jpy": 159.5,
+  "_usd_jpy_note": "OANDA USD/JPY 2026-11-29 時点 159.46〜159.57（LW の rates.json v2 と同じ値に統一、2026-11-30）。概算の参考値。請求額は reconcile で円実額を使う。",
   "models": {
-    "gemini-nano-banana-2.1": {"kind": "image", "out_per_m": 30.00, "per_image_1k": 0.0336, "fetched": "2026-11-30"},
-    "gemini-3.1-flash-image": {"kind": "image", "out_per_m": 60.00, "per_image_1k": 0.067, "fetched": "2026-11-30"},
-    "gemini-3.8-flash-tts": {"kind": "tts", "in_per_m": 0.50, "out_per_m": 9.00, "fetched": "2026-11-30", "note": "2027-01-01 から 入力1.00・出力18.00 に改定予定。切替日に更新すること"},
-    "gemini-3.8-flash": {"kind": "text", "in_per_m": 0.50, "out_per_m": 3.00, "fetched": "2026-11-30", "note": "公式表に行が見つからず gemini-3-flash-preview の単価を仮置き（要確認）"},
-    "gemini-3.7-flash": {"kind": "text", "in_per_m": 0.50, "out_per_m": 3.00, "fetched": "2026-11-30", "note": "同上（仮置き・要確認）"},
-    "veo-3.1-fast-generate-preview": {"kind": "video", "per_call": 0.9, "fetched": "2026-11-30", "note": "sc-new 記載の約$0.9/本（公式表では未確認）。無人では実行不可"}
+    "gemini-nano-banana-2.1": {
+      "kind": "image",
+      "out_per_m": 30.0,
+      "per_image_1k": 0.0336,
+      "fetched": "2026-11-30"
+    },
+    "gemini-3.1-flash-image": {
+      "kind": "image",
+      "out_per_m": 60.0,
+      "per_image_1k": 0.067,
+      "fetched": "2026-11-30"
+    },
+    "gemini-3.8-flash-tts": {
+      "kind": "tts",
+      "in_per_m": 0.5,
+      "out_per_m": 9.0,
+      "fetched": "2026-11-30",
+      "note": "2027-01-01 から 入力1.00・出力18.00 に改定予定。切替日に更新すること"
+    },
+    "gemini-3.8-flash": {
+      "kind": "text",
+      "in_per_m": 0.75,
+      "out_per_m": 3.75,
+      "fetched": "2026-11-30",
+      "note": "公式表で確認済み（LW の data/rates.json v2 が 2026-11-30 に公式価格表で確認した値。Standard、2026-12-31まで）。2027-01-01 から入力1.50・出力7.50 に改定予定"
+    },
+    "gemini-3.7-flash": {
+      "kind": "text",
+      "in_per_m": 0.5,
+      "out_per_m": 3.0,
+      "fetched": "2026-11-30",
+      "note": "公式表に行が見つからず gemini-3-flash-preview の単価を仮置き（要確認）。LW 側にも行なし"
+    },
+    "veo-3.1-fast-generate-preview": {
+      "kind": "video",
+      "per_call": 0.9,
+      "fetched": "2026-11-30",
+      "note": "sc-new 記載の約$0.9/本（公式表では未確認）。無人では実行不可"
+    }
   }
 }
