@@ -437,7 +437,7 @@ def _run(episode_id: str, publish_at: Optional[str] = None, publish_now: bool = 
     ep["shorts_url"] = f"https://youtu.be/{shorts_id}"
     ep["scheduled_at"] = publish_at if publish_at else ""
     ep.pop("main_upload", None)  # 途中再開用の記録は、Shorts まで完了したので不要
-    # Claude Duet（2026-12-01〜。旧: Muse）が関連動画を設定するための対応表（どのショートにどの本編を付けるか）
+    # Muse（クラウド）が関連動画を設定するための対応表（どのショートにどの本編を付けるか）
     ep["related_links"] = {
         "channel": "SC",
         "main_id": main_id,
