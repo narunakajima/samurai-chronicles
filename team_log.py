@@ -495,154 +495,120 @@ def score_value(text: str):
 
 
 AUTOCOMMIT_PATH = "team/work_log.jsonl"
-AUTOCOMMIT_SUBJECT = "work_log: 自動記録（team_log.py autocommit-log）"
-
-
-def _git(root: Path, *a: str):
+def _git(repo: Path, *a: str):
     import subprocess
-    r = subprocess.run(["git", "-C", str(root), *a], capture_output=True, text=True)
-    return r.returncode, r.stdout, r.stderr
+    return subprocess.run(["git", "-C", str(repo), *a], capture_output=True, text=True)
 
 
-def autocommit_log(root: Path = ROOT, path: str = AUTOCOMMIT_PATH, branch: str = "main", push: bool = True) -> str:
-    """work_log の追記分だけを個別パスで commit して push する（ポーラーの汚れ判定の前に呼ぶ）。
-    見送る条件のときは理由を返して何もしない。push 失敗時は rebase も autostash もしない（次回に再 push）。
-    戻り値の先頭が "committed" / "pushed" / "skip:" / "error:"。"""
-    g = lambda *a: _git(root, *a)
-    gd = g("rev-parse", "--git-dir")[1].strip()
-    gdir = Path(gd) if Path(gd).is_absolute() else root / gd
-    for m in ("rebase-merge", "rebase-apply", "MERGE_HEAD", "CHERRY_PICK_HEAD", "REVERT_HEAD"):
-        if (gdir / m).exists():
-            return f"skip: {m} 中"
-    rc, cur, _ = g("rev-parse", "--abbrev-ref", "HEAD")
-    if rc != 0 or cur.strip() != branch:
-        return f"skip: ブランチが {branch} ではない（{cur.strip()}）"
-    # 未 push のコミットの確認（自分の自動コミット以外が混じっていたら push しない）
-    rc, up, _ = g("rev-parse", "--abbrev-ref", f"{branch}@{{upstream}}")
-    if rc != 0:
-        return "skip: upstream なし"
-    rc, subjects, _ = g("log", "--format=%s", f"{up.strip()}..HEAD")
-    ahead = [s for s in subjects.splitlines() if s]
-    if any(s != AUTOCOMMIT_SUBJECT for s in ahead):
-        return "skip: 人の未pushコミットあり"
-    committed = False
-    # 追記のみか確認（HEAD の内容が作業ツリーの内容の先頭と一致）
-    rc, diff, _ = g("diff", "--quiet", "HEAD", "--", path)
-    if rc == 1:
-        rc, head_txt, _ = g("show", f"HEAD:{path}")
-        if rc != 0:
-            return "skip: HEAD に work_log なし"
-        work_txt = (root / path).read_text(encoding="utf-8")
-        if not work_txt.startswith(head_txt) or work_txt == head_txt:
-            return "skip: 追記のみではない"
-        rc, _, err = g("commit", "--only", "-m", AUTOCOMMIT_SUBJECT, "--", path)
-        if rc != 0:
-            return f"error: commit 失敗 {err.strip()}"
-        committed = True
-    elif rc != 0:
-        return "error: git diff 失敗"
-    elif not ahead:
-        return "skip: 変更なし"
+def autocommit_log(repo: Path, rel: str = AUTOCOMMIT_PATH, push: bool = True) -> str:
+    """work_log.jsonl の追記分だけを個別パスで commit（と push）する。ポーラーの『未コミットの変更で見送り』を避けるため。
+    commit するのは rel だけ。他のファイルの変更・ステージ済みの内容には触れない。
+    追記のみの差分（削除行が0）のときだけ commit する。人が編集した形跡があれば commit せず 'skip' を返す。
+    戻り値: committed / pushed / clean / skip:<理由>"""
+    gd = _git(repo, "rev-parse", "--git-dir")
+    if gd.returncode != 0:
+        return "skip:not-a-repo"
+    gdir = Path(gd.stdout.strip())
+    gdir = gdir if gdir.is_absolute() else repo / gdir
+    for marker in ("rebase-merge", "rebase-apply", "MERGE_HEAD", "CHERRY_PICK_HEAD"):
+        if (gdir / marker).exists():
+            return "skip:git-operation-in-progress"
+    br = _git(repo, "symbolic-ref", "--short", "-q", "HEAD").stdout.strip()
+    if br != "main":
+        return "skip:not-main"
+    if _git(repo, "ls-files", "--error-unmatch", rel).returncode != 0:
+        return "skip:untracked"
+    st = _git(repo, "status", "--porcelain", "--untracked-files=no", "--", rel).stdout
+    if not st.strip():
+        return "clean"
+    if st[:2] not in (" M", "M ", "MM"):
+        return "skip:unexpected-status"
+    ns = _git(repo, "diff", "HEAD", "--numstat", "--", rel).stdout.split()
+    if len(ns) < 2 or not ns[1].isdigit() or int(ns[1]) != 0:
+        return "skip:not-append-only"
+    msg = f"data: work_log 自動コミット（{now_jst()}。追記分のみ・個別パス）"
+    cm = _git(repo, "commit", "-m", msg, "--only", "--", rel)
+    if cm.returncode != 0:
+        return "skip:commit-failed"
     if not push:
-        return "committed" if committed else "skip: push なし"
-    rc, _, err = g("push", "-q")
-    if rc != 0:
-        return f"error: push 失敗（rebase せず次回に再試行）{err.strip()[:200]}"
+        return "committed"
+    # push 失敗時に pull --rebase --autostash はしない（人の未コミット変更を巻き込むため）。
+    # 未 push 分は、ポーラーの汚れ判定後の既存の git pull --rebase と次回以降の push で送られる
+    # 人の未 push コミットを巻き込まないため、上流より先行しているのが今回の1件だけのときに限って push する
+    ahead = _git(repo, "rev-list", "--count", "@{u}..HEAD")
+    if ahead.returncode != 0 or ahead.stdout.strip() != "1":
+        return "committed"
+    if _git(repo, "push").returncode != 0:
+        return "committed"
     return "pushed"
 
 
-def cmd_autocommit_log(_args) -> None:
-    print(autocommit_log())
+def cmd_autocommit_log(args) -> None:
+    print(autocommit_log(Path(args.repo).resolve(), push=not args.no_push))
 
 
 def cmd_autocommit_selftest(_args) -> None:
-    import shutil
-    import subprocess
-    base = Path("/tmp/sc_autocommit_selftest")
-    if base.exists():
-        shutil.rmtree(base)
-    base.mkdir(parents=True)
-    ok_all = True
+    """一時リポジトリで autocommit_log の挙動を確かめる（実リポジトリには触れない）。"""
+    import tempfile
+    tmp = Path(tempfile.mkdtemp(prefix="lw_autocommit_selftest_"))
+    rel = AUTOCOMMIT_PATH
+    (tmp / "team").mkdir()
+    _git(tmp, "init", "-q", "-b", "main")
+    _git(tmp, "config", "user.email", "t@example.com")
+    _git(tmp, "config", "user.name", "t")
+    (tmp / rel).write_text('{"a":1}\n', encoding="utf-8")
+    (tmp / "other.txt").write_text("x\n", encoding="utf-8")
+    _git(tmp, "add", ".")
+    _git(tmp, "commit", "-q", "-m", "init")
+    ok = True
 
-    def sh(cwd, *a):
-        r = subprocess.run(["git", "-C", str(cwd), *a], capture_output=True, text=True)
-        return r.stdout.strip()
+    def check(name, got, want):
+        nonlocal ok
+        good = got == want
+        ok &= good
+        print(("OK  " if good else "NG  ") + f"{name}: {got}")
 
-    def setup(name):
-        d = base / name
-        d.mkdir()
-        remote, work = d / "remote.git", d / "work"
-        subprocess.run(["git", "init", "-q", "--bare", "-b", "main", str(remote)], check=True)
-        subprocess.run(["git", "clone", "-q", str(remote), str(work)], check=True, capture_output=True)
-        sh(work, "config", "user.email", "t@example.com")
-        sh(work, "config", "user.name", "t")
-        (work / "team").mkdir()
-        (work / "team/work_log.jsonl").write_text('{"a":1}\n', encoding="utf-8")
-        (work / "other.txt").write_text("x\n", encoding="utf-8")
-        sh(work, "add", "-A")
-        sh(work, "commit", "-qm", "init")
-        sh(work, "push", "-q", "-u", "origin", "main")
-        return remote, work
-
-    def check(label, got, want):
-        nonlocal ok_all
-        good = got.startswith(want)
-        ok_all &= good
-        print(("OK  " if good else "NG  ") + f"{label}: {got}")
-
-    def append(work):
-        with (work / "team/work_log.jsonl").open("a", encoding="utf-8") as f:
-            f.write('{"b":2}\n')
-
-    # 1 追記のみ → commit+push、他の変更ファイルは巻き込まない
-    remote, work = setup("append")
-    append(work)
-    (work / "other.txt").write_text("dirty\n", encoding="utf-8")
-    check("追記のみ", autocommit_log(work), "pushed")
-    check("  他ファイルは未コミットのまま", sh(work, "status", "--porcelain"), "M other.txt")
-    check("  リモートに届く", sh(remote, "log", "--format=%s", "-1"), AUTOCOMMIT_SUBJECT)
-    # 2 変更なし
-    remote, work = setup("clean")
-    check("変更なし", autocommit_log(work), "skip: 変更なし")
-    # 3 追記以外（書き換え）
-    remote, work = setup("rewrite")
-    (work / "team/work_log.jsonl").write_text('{"z":9}\n', encoding="utf-8")
-    check("書き換えは見送り", autocommit_log(work), "skip: 追記のみではない")
-    # 4 人の未pushコミット
-    remote, work = setup("human")
-    (work / "other.txt").write_text("human\n", encoding="utf-8")
-    sh(work, "commit", "-qam", "human commit")
-    append(work)
-    check("人の未pushコミット", autocommit_log(work), "skip: 人の未pushコミットあり")
-    check("  リモートは動かない", sh(remote, "log", "--format=%s", "-1"), "init")
-    # 5 main 以外
-    remote, work = setup("branch")
-    sh(work, "checkout", "-qb", "feature")
-    append(work)
-    check("main 以外", autocommit_log(work), "skip: ブランチが main ではない")
-    # 6 rebase/merge 中
-    remote, work = setup("merge")
-    append(work)
-    (work / ".git/MERGE_HEAD").write_text(sh(work, "rev-parse", "HEAD") + "\n")
-    check("merge 中", autocommit_log(work), "skip: MERGE_HEAD")
-    # 7 push 失敗（リモートが先に進んだ）→ rebase せず、コミットは残り、次回成功
-    remote, work = setup("pushfail")
-    other = base / "pushfail/other_clone"
-    subprocess.run(["git", "clone", "-q", str(remote), str(other)], check=True, capture_output=True)
-    sh(other, "config", "user.email", "t@example.com")
-    sh(other, "config", "user.name", "t")
-    (other / "other.txt").write_text("remote\n", encoding="utf-8")
-    sh(other, "commit", "-qam", "remote commit")
-    sh(other, "push", "-q")
-    append(work)
-    check("push 失敗", autocommit_log(work), "error: push 失敗")
-    check("  rebase していない（履歴は分岐のまま）", sh(work, "log", "--format=%s", "-1"), AUTOCOMMIT_SUBJECT)
-    check("  rebase 中ではない", "ok" if not (work / ".git/rebase-merge").exists() else "ng", "ok")
-    sh(work, "pull", "--rebase", "-q")
-    check("  人が解消後は次回 push できる", autocommit_log(work), "pushed")
-    shutil.rmtree(base)
-    print("自己テスト: " + ("全て成功" if ok_all else "失敗あり"))
-    sys.exit(0 if ok_all else 1)
+    check("変更なし", autocommit_log(tmp, push=False), "clean")
+    with open(tmp / rel, "a", encoding="utf-8") as f:
+        f.write('{"a":2}\n')
+    (tmp / "other.txt").write_text("changed\n", encoding="utf-8")
+    check("追記のみ（他ファイルも変更中）→commit", autocommit_log(tmp, push=False), "committed")
+    other = _git(tmp, "status", "--porcelain", "--untracked-files=no").stdout
+    check("他ファイルの変更は残る", other.strip(), "M other.txt")
+    check("work_log はコミット済み", _git(tmp, "status", "--porcelain", "--", rel).stdout.strip(), "")
+    (tmp / rel).write_text('{"edited":1}\n', encoding="utf-8")
+    check("書き換え（削除行あり）→見送り", autocommit_log(tmp, push=False), "skip:not-append-only")
+    _git(tmp, "checkout", "--", rel)
+    check("push 先なしでも例外にならず committed", (lambda: (open(tmp / rel, "a").write('{"a":3}\n'), autocommit_log(tmp))[1])(), "committed")
+    check("push 失敗後も他ファイルの変更が残る", _git(tmp, "status", "--porcelain", "--untracked-files=no").stdout.strip(), "M other.txt")
+    check("stash が作られない", _git(tmp, "stash", "list").stdout.strip(), "")
+    check("rebase 状態にならない", (tmp / ".git" / "rebase-merge").exists() or (tmp / ".git" / "rebase-apply").exists(), False)
+    # 上流あり（bare リポジトリ）の場合
+    bare = Path(tempfile.mkdtemp(prefix="lw_autocommit_selftest_bare_"))
+    _git(bare, "init", "-q", "--bare")
+    _git(tmp, "remote", "add", "origin", str(bare))
+    _git(tmp, "push", "-q", "-u", "origin", "main")
+    with open(tmp / rel, "a", encoding="utf-8") as f:
+        f.write('{"a":5}\n')
+    check("上流より先行が今回の1件だけ→pushed", autocommit_log(tmp), "pushed")
+    _git(tmp, "add", "other.txt")
+    _git(tmp, "commit", "-q", "-m", "human commit")   # 人の未 push コミット
+    remote_head = _git(bare, "rev-parse", "main").stdout.strip()
+    with open(tmp / rel, "a", encoding="utf-8") as f:
+        f.write('{"a":6}\n')
+    check("人の未 push コミットがあれば push しない", autocommit_log(tmp), "committed")
+    check("上流の HEAD が動かない", _git(bare, "rev-parse", "main").stdout.strip(), remote_head)
+    _git(tmp, "checkout", "-q", "-b", "feature")
+    with open(tmp / rel, "a", encoding="utf-8") as f:
+        f.write('{"a":7}\n')
+    check("main 以外では見送り", autocommit_log(tmp, push=False), "skip:not-main")
+    _git(tmp, "checkout", "-q", "main")
+    (tmp / ".git" / "rebase-merge").mkdir()
+    with open(tmp / rel, "a", encoding="utf-8") as f:
+        f.write('{"a":4}\n')
+    check("rebase 中は見送り", autocommit_log(tmp, push=False), "skip:git-operation-in-progress")
+    print("結果:", "全て OK" if ok else "失敗あり")
+    sys.exit(0 if ok else 1)
 
 
 def main() -> None:
@@ -730,11 +696,13 @@ def main() -> None:
     du = sub.add_parser("due", help="前月の月次評価が済んでいなければ知らせる")
     du.set_defaults(func=cmd_due)
 
-    ac2 = sub.add_parser("autocommit-log", help="work_log の追記分だけを commit・push する（ポーラー用。見送るときは理由を出すだけ）")
-    ac2.set_defaults(func=cmd_autocommit_log)
+    al_ = sub.add_parser("autocommit-log", help="work_log.jsonl の追記分だけを個別パスで commit・push する（ポーラーが呼ぶ）")
+    al_.add_argument("--repo", default=str(ROOT))
+    al_.add_argument("--no-push", action="store_true")
+    al_.set_defaults(func=cmd_autocommit_log)
 
-    ast = sub.add_parser("autocommit-selftest", help="autocommit-log の自己テスト（/tmp の一時リポジトリ）")
-    ast.set_defaults(func=cmd_autocommit_selftest)
+    as_ = sub.add_parser("autocommit-selftest", help="autocommit-log の自己テスト（一時リポジトリ。実リポジトリには触れない）")
+    as_.set_defaults(func=cmd_autocommit_selftest)
 
     h = sub.add_parser("hook", help="SubagentStop フック用")
     h.set_defaults(func=cmd_hook)
