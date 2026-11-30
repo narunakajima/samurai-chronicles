@@ -369,8 +369,103 @@ def weekly_proxy_metrics() -> bool:
     return True
 
 
+WEEKLY_STATE = Path(__file__).resolve().parent / "team" / "weekly_state.json"
+WEEKLY_STATE_DEFAULT = {
+    "stage": 1,
+    "stage1_start": "2026-11-30",
+    "observe_weeks": 4,
+    "active_change": None,  # 段階2以降: {"hypothesis","metric","judge_date","revert_if"}
+}
+
+
+def _median(xs: list) -> float:
+    xs = sorted(xs)
+    n = len(xs)
+    return 0.0 if not n else (xs[n // 2] if n % 2 else (xs[n // 2 - 1] + xs[n // 2]) / 2)
+
+
+def _bundle(rows: list) -> dict:
+    imp = [r["impressions"] for r in rows]
+    tot = sum(imp)
+    ctr = sum(r["ctr_pct"] * r["impressions"] for r in rows) / tot if tot else 0.0
+    ne = sum(r["engaged_views"] * (1 - (r.get("subscriber_engaged_ratio") or 0)) for r in rows)
+    return {"n": len(rows), "imp_med": _median(imp), "ctr": ctr, "ne": ne}
+
+
+def _delta(new: float, old: float) -> str:
+    return "n/a" if not old else f"{(new - old) / old * 100:+.0f}%"
+
+
+def build_weekly_report() -> str:
+    """週次フィードバックレポート（案件 2026-11-30-018）。7日値の束ね比較: 直近6本 対 その前12本（本編のみ）。"""
+    path = Path(__file__).resolve().parent / "team" / "proxy_metrics.jsonl"
+    rows = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+    state = dict(WEEKLY_STATE_DEFAULT)
+    if WEEKLY_STATE.exists():
+        state.update(json.loads(WEEKLY_STATE.read_text(encoding="utf-8")))
+    d7 = sorted((r for r in rows if r.get("window_days") == 7), key=lambda r: (r["start"], r["episode"]))
+    d3 = {r["episode"]: r for r in rows if r.get("window_days") == 3}
+    recent, prev = d7[-6:], d7[-18:-6]
+    L = [f"📊 *{team_name()}｜週次フィードバックレポート*（{now().strftime('%Y-%m-%d')}）"]
+    # 運用段階
+    if state["stage"] <= 1:
+        start = datetime.strptime(state["stage1_start"], "%Y-%m-%d").date()
+        wk = (now().date() - start).days // 7 + 1
+        L.append(f"*段階1（観察のみ・{min(wk, state['observe_weeks'])}/{state['observe_weeks']}週目）*: 変更なし（観察期間）")
+    else:
+        ch = state.get("active_change")
+        if ch:
+            L.append(f"*段階{state['stage']}｜走っている変更*\n・仮説: {ch.get('hypothesis')}\n・狙う指標: {ch.get('metric')}\n"
+                     f"・判定日: {ch.get('judge_date')}\n・戻す条件: {ch.get('revert_if')}")
+        else:
+            L.append(f"*段階{state['stage']}*: 走っている変更なし")
+    # 束ね比較
+    if len(recent) < 6 or len(prev) < 6:
+        L.append(f"7日値がそろった本編は {len(d7)} 本（比較には直近6本＋その前6本以上が必要。前は最大12本）。比較は保留。")
+    else:
+        a, b = _bundle(recent), _bundle(prev)
+        L.append(f"*本編 7日値の束ね比較*（直近{a['n']}本 {recent[0]['episode']}〜{recent[-1]['episode']} 対 その前{b['n']}本）")
+        L.append(f"・インプレッション中央値: {a['imp_med']:.0f} 対 {b['imp_med']:.0f}（{_delta(a['imp_med'], b['imp_med'])}）")
+        L.append(f"・CTR（クリック加重）: {a['ctr']:.2f}% 対 {b['ctr']:.2f}%（{_delta(a['ctr'], b['ctr'])}）")
+        ane, bne = a["ne"] / a["n"], b["ne"] / b["n"]
+        L.append(f"・非登録者の engaged（1本あたり）: {ane:.1f} 対 {bne:.1f}（{_delta(ane, bne)}）")
+        L.append("_6本は小標本。数値の方向だけを見て、1回の差で施策を変えない。_")
+    # 3日値の警報（事故検知）: 直近3本の3日値が基準（その前の3日値の中央値）より極端に低い
+    base = [d3[r["episode"]] for r in d7[-18:-3] if r["episode"] in d3]
+    alerts = []
+    if len(base) >= 5:
+        bi, bc = _median([r["impressions"] for r in base]), _median([r["ctr_pct"] for r in base])
+        for r in [d3[e] for e in [x["episode"] for x in d7[-3:]] if e in d3]:
+            if bi and r["impressions"] < bi * 0.3:
+                alerts.append(f"{r['episode']}: 3日のインプレッション {r['impressions']}（基準中央値 {bi:.0f} の30%未満）→ 公開設定・関連動画・再生リストの未設定を疑う")
+            if bc and r["ctr_pct"] < bc * 0.5:
+                alerts.append(f"{r['episode']}: 3日のCTR {r['ctr_pct']}%（基準中央値 {bc:.2f}% の半分未満）→ サムネイル・タイトルの不備を疑う")
+    L.append("*3日値の警報*: " + ("なし" if not alerts else "\n" + "\n".join("・" + x for x in alerts)))
+    L.append("*学習版*: 監視のみ（代理指標が未整備のため今週は集計なし。方向判断はしない）")
+    return "\n".join(L)
+
+
+def weekly_report() -> bool:
+    """週次レポートを #samurai-chronicles（既存の Webhook）へ毎週投稿する。失敗しても週次処理は止めない。
+    失敗の通知は #cc-reports（post_weekly_alert）。"""
+    if REPO != "samurai-chronicles":
+        return True
+    try:
+        text = build_weekly_report()
+        if post_slack(text):
+            record({"repo": REPO, "result": "weekly_report_ok", "message": text[:200]})
+            return True
+        raise RuntimeError("Slack への投稿に失敗（Webhook 未設定または送信エラー）")
+    except Exception as exc:  # noqa: BLE001
+        record({"repo": REPO, "result": "weekly_report_error", "message": str(exc)[:500]})
+        post_weekly_alert(f"⚠️ *{team_name()}｜週次フィードバックレポート* の投稿に失敗: {exc}")
+        return False
+
+
 def cmd_weekly(_args) -> None:
-    sys.exit(0 if weekly_proxy_metrics() else 1)
+    ok = weekly_proxy_metrics()
+    weekly_report()  # 取得に問題があっても、手元のデータでレポートを出す
+    sys.exit(0 if ok else 1)
 
 
 def cmd_run(args) -> None:
@@ -388,6 +483,7 @@ def cmd_run(args) -> None:
     if not args.dry_run:
         try:
             weekly_proxy_metrics()  # 毎週月曜。失敗は内部で Slack に知らせ、月次評価は止めない
+            weekly_report()  # 週次レポートを #samurai-chronicles へ（失敗しても止めない）
         except Exception as exc:  # noqa: BLE001
             post_weekly_alert(f"⚠️ *{REPO} 週次の代理指標* 想定外のエラー: {exc}")
     todo = due_evaluations(args.force)
