@@ -442,3 +442,6 @@
 {"ts": "2026-12-01T09:58:39+09:00", "kind": "feedback", "agent": "sc-learn-writer", "episode": "ep129", "source": "qa", "severity": "minor", "text": "『家の記録』の『家』が TTS で『かおく／かね／かけい』と読まれ、3回作り直しても残った。『いえの記録』とかな書きにし display_map に登録して再ビルド"}
 {"ts": "2026-12-01T10:04:22+09:00", "kind": "feedback", "agent": "sc-learn-writer", "episode": "ep129", "source": "qa", "severity": "minor", "text": "S02『今日、時計が僕を降ろした』の『時計が』がTTSで『ときが』と読まれた（自動の読みチェックは通過）。『とけいが』とかな書きにし display_map に登録して再ビルド"}
 {"ts": "2026-12-01T15:14:49+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep129", "step": "学習版確認", "result": "ok", "retries": 0, "note": "Muse経由 OK、upload=yes"}
+{"ts": "2026-12-01T15:18:13+09:00", "kind": "call", "agent": "sc-community", "session": "629a931f-21e2-40dd-83c9-53f87e7f997c"}
+{"ts": "2026-12-01T15:18:27+09:00", "kind": "work", "agent": "sc-community", "episode": "ep129", "step": "3.6", "result": "ok", "retries": 0, "note": "返信1件・見送り4件"}
+{"ts": "2026-12-01T15:19:19+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep129", "step": "進行", "result": "ok", "retries": 0, "note": "S12の判定ミス（アイリスが修正）以外は手順どおり。SC2611-05/06適用"}
