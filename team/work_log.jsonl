@@ -435,3 +435,4 @@
 {"ts": "2026-12-01T08:09:45+09:00", "kind": "call", "agent": "sc-art-director", "session": "629a931f-21e2-40dd-83c9-53f87e7f997c"}
 {"ts": "2026-12-01T08:20:59+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep129", "step": "冒頭動画受領", "result": "ok", "retries": 0, "note": "Muse 08:06納品、ルート→ep129へ移動、各10秒・顔なしを確認"}
 {"ts": "2026-12-01T09:08:15+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep129", "step": "進行", "result": "retry", "retries": 0, "note": "本編まで完了。S12を許容と誤判断（映像担当が修正）、Freesound空振りでBGMはライブラリのみ。SC2611-06: 編集長を問いゲート・統合確認で呼んだ"}
+{"ts": "2026-12-01T09:26:38+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep129", "step": "本編確認", "result": "ok", "retries": 0, "note": "Muse経由: OK、続けてアップロードまで（upload=yesなし）→学習版を開始"}
