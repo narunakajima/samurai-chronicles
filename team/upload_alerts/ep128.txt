@@ -1,0 +1,5 @@
+2026-11-28 14:36:01
+⚠️ *SC アップロード ep128*: 失敗 0 件・警告 1 件
+*警告（処理は続行）*
+• プレイリスト補完追加に失敗（yoshida_shoin / ep113 / 56uNucCd-kA。非公開なら次回に持ち越し）: <HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=snippet&alt=json returned "Video not found.". Details: "[{'message': 'Video not found.', 'domain': 'youtube.playlistItem', 'reason': 'videoNotFound'}]">
+

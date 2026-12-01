@@ -338,5 +338,16 @@
   "opening_video": {
     "main": "ep129_opening_main.mp4",
     "shorts": "ep129_opening_shorts.mp4"
+  },
+  "scheduled_at": "2026-12-08 03:00",
+  "youtube_url": "https://youtu.be/9FkxTXxsKjE",
+  "shorts_url": "https://youtu.be/kOkzMGl0ER8",
+  "related_links": {
+    "channel": "SC",
+    "main_id": "9FkxTXxsKjE",
+    "main_publish_at": "2026-12-08 03:00",
+    "short_id": "kOkzMGl0ER8",
+    "short_publish_at": "2026-12-08 03:00",
+    "attach_main_id_to_short": "9FkxTXxsKjE"
   }
 }
