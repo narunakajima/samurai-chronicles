@@ -441,3 +441,4 @@
 {"ts": "2026-12-01T09:32:39+09:00", "kind": "work", "agent": "sc-learn-writer", "episode": "ep129", "step": "1", "result": "ok", "retries": 0, "note": "台本・display_map44件・promo"}
 {"ts": "2026-12-01T09:58:39+09:00", "kind": "feedback", "agent": "sc-learn-writer", "episode": "ep129", "source": "qa", "severity": "minor", "text": "『家の記録』の『家』が TTS で『かおく／かね／かけい』と読まれ、3回作り直しても残った。『いえの記録』とかな書きにし display_map に登録して再ビルド"}
 {"ts": "2026-12-01T10:04:22+09:00", "kind": "feedback", "agent": "sc-learn-writer", "episode": "ep129", "source": "qa", "severity": "minor", "text": "S02『今日、時計が僕を降ろした』の『時計が』がTTSで『ときが』と読まれた（自動の読みチェックは通過）。『とけいが』とかな書きにし display_map に登録して再ビルド"}
+{"ts": "2026-12-01T15:14:49+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep129", "step": "学習版確認", "result": "ok", "retries": 0, "note": "Muse経由 OK、upload=yes"}
