@@ -487,3 +487,4 @@
 {"ts": "2026-12-02T18:10:24+09:00", "kind": "applied", "agent": "sc-learn-writer", "episode": "ep130", "ids": ["SC2611-09"], "skipped": [], "reason": ""}
 {"ts": "2026-12-02T18:10:37+09:00", "kind": "call", "agent": "sc-learn-writer", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
 {"ts": "2026-12-02T18:10:43+09:00", "kind": "work", "agent": "sc-learn-writer", "episode": "ep130", "step": "3.6", "result": "retry", "retries": 0, "note": "ショートの答えを27語→9語（S12 idx5）に差し替え"}
+{"ts": "2026-12-02T19:06:04+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep130", "step": "学習版確認", "result": "ok", "retries": 0, "note": "Muse経由 B / upload=yes（video_sha 一致）。公開OKを記録し /sc-upload へ"}
