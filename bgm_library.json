@@ -837,7 +837,8 @@
       "ep096",
       "ep105",
       "ep112",
-      "ep120"
+      "ep120",
+      "ep130"
     ]
   },
   {
@@ -868,7 +869,8 @@
       "ep092",
       "ep094",
       "ep106",
-      "ep119"
+      "ep119",
+      "ep130"
     ]
   },
   {
@@ -1380,6 +1382,20 @@
     ],
     "used_in": [
       "ep128"
+    ]
+  },
+  {
+    "id": "ep130-BGM-main",
+    "path": "BGM/ep130-BGM-main.mp3",
+    "duration": 0,
+    "license": "CC BY",
+    "credit": "🎵 Music: Scorpio vs Orion – The Battle by LilMati (freesound.org) — CC BY 4.0",
+    "tags": [
+      "orchestral",
+      "cinematic"
+    ],
+    "used_in": [
+      "ep130"
     ]
   }
 ]

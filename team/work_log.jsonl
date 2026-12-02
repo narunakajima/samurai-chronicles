@@ -463,3 +463,10 @@
 {"ts": "2026-12-02T10:28:54+09:00", "kind": "call", "agent": "sc-historian", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
 {"ts": "2026-12-02T10:29:04+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep130", "step": "5-0", "result": "ok", "retries": 0, "note": "実朝=細身色白・薄ひげ・立烏帽子・直衣（束帯はS16のみ）、陳和卿=60代・宋風頭巾。アンカー S03/S06"}
 {"ts": "2026-12-02T10:46:46+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep130", "source": "qa", "severity": "minor", "text": "S08 の character_ref を配列 ['sanetomo','chin_wakei'] で書いたため sc_image_gen.py が TypeError で停止。character_ref は文字列1つ（主役）にし、2人目は image_prompt で描写する（進行が 'sanetomo' に修正）"}
+{"ts": "2026-12-02T11:08:51+09:00", "kind": "applied", "agent": "sc-art-director", "episode": "ep130", "ids": ["SC2611-03"], "skipped": [], "reason": ""}
+{"ts": "2026-12-02T11:09:17+09:00", "kind": "call", "agent": "sc-art-director", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
+{"ts": "2026-12-02T11:09:33+09:00", "kind": "work", "agent": "sc-art-director", "episode": "ep130", "step": "5C", "result": "ok", "retries": 0, "note": "CRITICAL 6件（S05・S00_face 烏帽子円錐、S13 帆、S11 月代・船位置、S01・S12 船が波の中）を修正"}
+{"ts": "2026-12-02T11:09:33+09:00", "kind": "feedback", "agent": "sc-coordinator", "episode": "ep130", "source": "qa", "severity": "minor", "text": "5C の一次確認で、S05 の烏帽子の円錐形、S11 本編の月代、S01・S11・S12 の船が波の中にある食い違いを見落とし、映像担当の横断チェックで CRITICAL として作り直しになった。S01 は冒頭動画を Muse に渡した後の作り直しで、冒頭動画と絵がずれた"}
+{"ts": "2026-12-02T11:11:03+09:00", "kind": "call", "agent": "sc-manager", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
+{"ts": "2026-12-02T11:11:15+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep130", "step": "5C", "result": "ok", "retries": 0, "note": "統合確認 進行可。冒頭動画は本編A（そのまま）、ショートB（新S01で作り直し、間に合わなければC）"}
+{"ts": "2026-12-02T11:11:15+09:00", "kind": "feedback", "agent": "sc-coordinator", "episode": "ep130", "source": "manager", "severity": "minor", "text": "冒頭動画の Muse 依頼を STEP 5C で S01 が確定する前に出したため、作り直し前の S01（船が波の中）を素材にした縦動画が、ナレーション『will not move』と食い違った（ep130・ショート冒頭動画）"}
