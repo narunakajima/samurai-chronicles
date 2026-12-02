@@ -445,3 +445,8 @@
 {"ts": "2026-12-01T15:18:13+09:00", "kind": "call", "agent": "sc-community", "session": "629a931f-21e2-40dd-83c9-53f87e7f997c"}
 {"ts": "2026-12-01T15:18:27+09:00", "kind": "work", "agent": "sc-community", "episode": "ep129", "step": "3.6", "result": "ok", "retries": 0, "note": "返信1件・見送り4件"}
 {"ts": "2026-12-01T15:19:19+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep129", "step": "進行", "result": "ok", "retries": 0, "note": "S12の判定ミス（アイリスが修正）以外は手順どおり。SC2611-05/06適用"}
+{"ts": "2026-12-02T10:09:42+09:00", "kind": "applied", "agent": "sc-planner", "episode": "ep130", "ids": [], "skipped": ["SC2611-04"], "reason": "STEP 1 の補充候補向けの改善アクションで、今回は STEP 1.5（トピック確定済み）のため対象外。英語圏の根拠は各案の『なぜ新しい視聴者が見つけるか』に参考として記載"}
+{"ts": "2026-12-02T10:10:04+09:00", "kind": "call", "agent": "sc-planner", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
+{"ts": "2026-12-02T10:10:09+09:00", "kind": "work", "agent": "sc-planner", "episode": "ep130", "step": "1.5", "result": "ok", "retries": 0, "note": "問い3案作成（推し案A: 船は逃げるためか）"}
+{"ts": "2026-12-02T10:10:53+09:00", "kind": "call", "agent": "sc-community", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
+{"ts": "2026-12-02T10:11:01+09:00", "kind": "work", "agent": "sc-community", "episode": "ep130", "step": "1.5", "result": "ok", "retries": 0, "note": "初見判定 A5/B3.5/C3、順位A>B>C"}
