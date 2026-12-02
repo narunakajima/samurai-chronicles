@@ -462,3 +462,4 @@
 {"ts": "2026-12-02T10:25:47+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep130", "step": "3C", "result": "ok", "retries": 0, "note": "intro=ep078-intro(lib) / main=Freesound 507307 Scorpio vs Orion(CC BY 4.0) / outro=ep079-outro(lib)。final_check 採用。Freesoundは空振り多くボーカル1・ピアノ1・効果音1を除外"}
 {"ts": "2026-12-02T10:28:54+09:00", "kind": "call", "agent": "sc-historian", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
 {"ts": "2026-12-02T10:29:04+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep130", "step": "5-0", "result": "ok", "retries": 0, "note": "実朝=細身色白・薄ひげ・立烏帽子・直衣（束帯はS16のみ）、陳和卿=60代・宋風頭巾。アンカー S03/S06"}
+{"ts": "2026-12-02T10:46:46+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep130", "source": "qa", "severity": "minor", "text": "S08 の character_ref を配列 ['sanetomo','chin_wakei'] で書いたため sc_image_gen.py が TypeError で停止。character_ref は文字列1つ（主役）にし、2人目は image_prompt で描写する（進行が 'sanetomo' に修正）"}
