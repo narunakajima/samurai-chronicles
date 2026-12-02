@@ -479,3 +479,4 @@
 {"ts": "2026-12-02T16:27:19+09:00", "kind": "call", "agent": "sc-manager", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
 {"ts": "2026-12-02T16:27:28+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep130", "step": "6", "result": "ok", "retries": 0, "note": "冒頭動画 Muse独自版2本不採用（ガレオン船・船が波中・ショートに字幕焼込み）。アイリス素材で再依頼"}
 {"ts": "2026-12-02T16:27:28+09:00", "kind": "feedback", "agent": "sc-art-director", "episode": "ep130", "source": "user", "severity": "major", "text": "冒頭動画2本とも、ロープを引っ張っているのではなく前に差し出しているように見える。冒頭動画を作り直してほしい（原因: 第1版のスタート画像・プロンプトで人夫を船に向けて腕を前に出させた。編集長の担当付け）"}
+{"ts": "2026-12-02T17:14:11+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep130", "step": "6", "result": "retry", "retries": 0, "note": "完成動画の確認1回目はC（冒頭動画の綱の向き）。冒頭動画を作り直して2回目でA（最終動画OK）"}
