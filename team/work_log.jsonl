@@ -460,3 +460,5 @@
 {"ts": "2026-12-02T10:24:15+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep130", "source": "qa", "severity": "minor", "text": "STEP 3A ❌: 陳和卿の英語表記 'Chen Hequing' は誤り→'Chen Heqing'（S04・S06・S08・S09・参考文献・タグ）。要修正: S02『吾妻鏡』を北条が書いたとした／S05 逃避像を広めたのを小説家のみとした／S09 'Late in 1216' は西暦換算で年がずれる／S17 実朝が他人の歌を集めたと読める"}
 {"ts": "2026-12-02T10:25:47+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep130", "step": "3B", "result": "ok", "retries": 0, "note": "サムネイル IT NEVER FLOATED（1回目で採用）＋Tokio合成"}
 {"ts": "2026-12-02T10:25:47+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep130", "step": "3C", "result": "ok", "retries": 0, "note": "intro=ep078-intro(lib) / main=Freesound 507307 Scorpio vs Orion(CC BY 4.0) / outro=ep079-outro(lib)。final_check 採用。Freesoundは空振り多くボーカル1・ピアノ1・効果音1を除外"}
+{"ts": "2026-12-02T10:28:54+09:00", "kind": "call", "agent": "sc-historian", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
+{"ts": "2026-12-02T10:29:04+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep130", "step": "5-0", "result": "ok", "retries": 0, "note": "実朝=細身色白・薄ひげ・立烏帽子・直衣（束帯はS16のみ）、陳和卿=60代・宋風頭巾。アンカー S03/S06"}
