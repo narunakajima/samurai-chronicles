@@ -472,3 +472,4 @@
 {"ts": "2026-12-02T11:11:15+09:00", "kind": "feedback", "agent": "sc-coordinator", "episode": "ep130", "source": "manager", "severity": "minor", "text": "冒頭動画の Muse 依頼を STEP 5C で S01 が確定する前に出したため、作り直し前の S01（船が波の中）を素材にした縦動画が、ナレーション『will not move』と食い違った（ep130・ショート冒頭動画）"}
 {"ts": "2026-12-02T11:13:50+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep130", "step": "5D", "result": "ok", "retries": 0, "note": "sc_zoom_anchor 4シーン＋Tokioシーン9つを手で記入。Present 4シーンは右に統一（S20 起点を中央に）"}
 {"ts": "2026-12-02T11:42:52+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep130", "step": "6 動画・字幕生成", "result": "ok", "retries": 0, "note": ""}
+{"ts": "2026-12-02T16:18:15+09:00", "kind": "feedback", "agent": "sc-coordinator", "episode": "ep130", "source": "user", "severity": "major", "text": "（Muse経由・完成動画の確認で C）冒頭動画2本とも、ロープを引っ張っているのではなく前に差し出しているように見える。冒頭動画を作り直してほしい"}
