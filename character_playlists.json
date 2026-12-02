@@ -1296,5 +1296,25 @@
         "video_id": "KFhE18X1xVM"
       }
     ]
+  },
+  "chin_wakei": {
+    "display_name": "Chin Wakei",
+    "playlist_id": null,
+    "episodes": [
+      {
+        "episode_id": "ep130",
+        "video_id": "RQutUNgx5tw"
+      }
+    ]
+  },
+  "sanetomo": {
+    "display_name": "Sanetomo",
+    "playlist_id": null,
+    "episodes": [
+      {
+        "episode_id": "ep130",
+        "video_id": "RQutUNgx5tw"
+      }
+    ]
   }
 }

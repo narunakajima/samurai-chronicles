@@ -1367,14 +1367,14 @@
     },
     {
       "episode_id": "ep130",
-      "status": "in_production",
+      "status": "published",
       "title": "The Shogun Who Ordered a Ship to Escape Japan — It Never Floated: Minamoto no Sanetomo",
       "era": "Kamakura",
       "priority": "B",
       "person": "minamoto_no_sanetomo",
       "angle": "death",
       "notes": "未登場。ep069（北条政子）の暗殺の記述は数文。宋へ渡る巨船（1217年・浮かばなかった）と歌人の将軍に重心を置き、1219年の暗殺は締めに留める。ep069と史実の記述をそろえる。image_era: kamakura。英語圏の根拠: 英語版Wikipedia、百人一首第93番の英訳。 → 2026-11-10: 補充提案(編集長マーカス採用。ユーザーが判断を委任)。",
-      "last_updated": "2026-11-10",
+      "last_updated": "2026-12-02",
       "question": "1217年、鎌倉の将軍・源実朝が造らせた巨大な唐船は、由比ヶ浜で海に浮かばず砂の上で朽ちた。定番では『政治に絶望した詩人の逃避』。だが『吾妻鏡』が書く目的は『前世の自分が住んでいた宋の寺（医王山）へ参る』ことだった。将軍はなぜそれを信じ、止められても船を造らせたのか。"
     },
     {

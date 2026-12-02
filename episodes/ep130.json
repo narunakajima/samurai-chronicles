@@ -310,5 +310,16 @@
     "intro": "BGM/ep078-BGM-intro.mp3",
     "main": "BGM/ep130-BGM-main.mp3",
     "outro": "BGM/ep079-BGM-outro.mp3"
+  },
+  "scheduled_at": "2026-12-10 03:00",
+  "youtube_url": "https://youtu.be/RQutUNgx5tw",
+  "shorts_url": "https://youtu.be/ffdAseJ7soI",
+  "related_links": {
+    "channel": "SC",
+    "main_id": "RQutUNgx5tw",
+    "main_publish_at": "2026-12-10 03:00",
+    "short_id": "ffdAseJ7soI",
+    "short_publish_at": "2026-12-10 03:00",
+    "attach_main_id_to_short": "RQutUNgx5tw"
   }
 }
