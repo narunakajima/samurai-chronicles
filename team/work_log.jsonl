@@ -473,3 +473,9 @@
 {"ts": "2026-12-02T11:13:50+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep130", "step": "5D", "result": "ok", "retries": 0, "note": "sc_zoom_anchor 4シーン＋Tokioシーン9つを手で記入。Present 4シーンは右に統一（S20 起点を中央に）"}
 {"ts": "2026-12-02T11:42:52+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep130", "step": "6 動画・字幕生成", "result": "ok", "retries": 0, "note": ""}
 {"ts": "2026-12-02T16:18:15+09:00", "kind": "feedback", "agent": "sc-coordinator", "episode": "ep130", "source": "user", "severity": "major", "text": "（Muse経由・完成動画の確認で C）冒頭動画2本とも、ロープを引っ張っているのではなく前に差し出しているように見える。冒頭動画を作り直してほしい"}
+{"ts": "2026-12-02T16:24:57+09:00", "kind": "applied", "agent": "sc-art-director", "episode": "ep130", "ids": ["SC2611-03"], "skipped": [], "reason": ""}
+{"ts": "2026-12-02T16:25:27+09:00", "kind": "call", "agent": "sc-art-director", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
+{"ts": "2026-12-02T16:25:37+09:00", "kind": "work", "agent": "sc-art-director", "episode": "ep130", "step": "冒頭動画再設計", "result": "ok", "retries": 0, "note": "ユーザー指摘C（綱を差し出しているように見える）を受けスタート画像2枚・プロンプト2本を再設計。本編1回・ショート2回で採用"}
+{"ts": "2026-12-02T16:27:19+09:00", "kind": "call", "agent": "sc-manager", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
+{"ts": "2026-12-02T16:27:28+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep130", "step": "6", "result": "ok", "retries": 0, "note": "冒頭動画 Muse独自版2本不採用（ガレオン船・船が波中・ショートに字幕焼込み）。アイリス素材で再依頼"}
+{"ts": "2026-12-02T16:27:28+09:00", "kind": "feedback", "agent": "sc-art-director", "episode": "ep130", "source": "user", "severity": "major", "text": "冒頭動画2本とも、ロープを引っ張っているのではなく前に差し出しているように見える。冒頭動画を作り直してほしい（原因: 第1版のスタート画像・プロンプトで人夫を船に向けて腕を前に出させた。編集長の担当付け）"}
