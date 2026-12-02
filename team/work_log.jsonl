@@ -484,3 +484,6 @@
 {"ts": "2026-12-02T17:20:30+09:00", "kind": "call", "agent": "sc-learn-writer", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
 {"ts": "2026-12-02T17:20:37+09:00", "kind": "work", "agent": "sc-learn-writer", "episode": "ep130", "step": "1", "result": "ok", "retries": 0, "note": "台本・promo 作成。文数20シーン一致、display_map 31件"}
 {"ts": "2026-12-02T18:10:04+09:00", "kind": "feedback", "agent": "sc-learn-writer", "episode": "ep130", "source": "qa", "severity": "minor", "text": "学習版ショートの答えの英文が27語と長く、「もう一度」の場面で字幕の枠が Tokio の顔を完全に隠した（尺も51.1秒）。答えを短い英文に差し替え"}
+{"ts": "2026-12-02T18:10:24+09:00", "kind": "applied", "agent": "sc-learn-writer", "episode": "ep130", "ids": ["SC2611-09"], "skipped": [], "reason": ""}
+{"ts": "2026-12-02T18:10:37+09:00", "kind": "call", "agent": "sc-learn-writer", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
+{"ts": "2026-12-02T18:10:43+09:00", "kind": "work", "agent": "sc-learn-writer", "episode": "ep130", "step": "3.6", "result": "retry", "retries": 0, "note": "ショートの答えを27語→9語（S12 idx5）に差し替え"}
