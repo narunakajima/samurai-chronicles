@@ -1,3 +1,17 @@
 {
- "approved": true
+ "approved": true,
+ "main_id": "nsLgzB-Cuss",
+ "thumb_set": true,
+ "short_id": "Ob_EUFcIra8",
+ "publish_at": "2026-12-10 07:00",
+ "now": false,
+ "related_video_set": false,
+ "related_links": {
+  "channel": "learning",
+  "main_id": "nsLgzB-Cuss",
+  "main_publish_at": "2026-12-10 07:00",
+  "short_id": "Ob_EUFcIra8",
+  "short_publish_at": "2026-12-10 07:00",
+  "attach_main_id_to_short": "nsLgzB-Cuss"
+ }
 }
