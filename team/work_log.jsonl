@@ -450,3 +450,5 @@
 {"ts": "2026-12-02T10:10:09+09:00", "kind": "work", "agent": "sc-planner", "episode": "ep130", "step": "1.5", "result": "ok", "retries": 0, "note": "問い3案作成（推し案A: 船は逃げるためか）"}
 {"ts": "2026-12-02T10:10:53+09:00", "kind": "call", "agent": "sc-community", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
 {"ts": "2026-12-02T10:11:01+09:00", "kind": "work", "agent": "sc-community", "episode": "ep130", "step": "1.5", "result": "ok", "retries": 0, "note": "初見判定 A5/B3.5/C3、順位A>B>C"}
+{"ts": "2026-12-02T10:12:15+09:00", "kind": "call", "agent": "sc-manager", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
+{"ts": "2026-12-02T10:12:23+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep130", "step": "1.5", "result": "ok", "retries": 0, "note": "案A推奨（浮かばない唐船×吾妻鏡の前世参詣で通説の逃避をずらす。冒頭画が強く、帰属で誠実さと両立）。次点B。歌はソフィー案で締めのみ。タイトルはEscape断定せずPast Life型"}
