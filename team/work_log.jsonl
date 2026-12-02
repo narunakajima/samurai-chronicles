@@ -455,3 +455,8 @@
 {"ts": "2026-12-02T10:17:01+09:00", "kind": "applied", "agent": "sc-writer", "episode": "ep130", "ids": ["SC2611-01", "SC2611-02"], "skipped": [], "reason": ""}
 {"ts": "2026-12-02T10:17:20+09:00", "kind": "call", "agent": "sc-writer", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
 {"ts": "2026-12-02T10:17:37+09:00", "kind": "work", "agent": "sc-writer", "episode": "ep130", "step": "2A エピソード内容の生成", "result": "ok", "retries": 0, "note": ""}
+{"ts": "2026-12-02T10:23:33+09:00", "kind": "call", "agent": "sc-historian", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
+{"ts": "2026-12-02T10:23:56+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep130", "step": "3A", "result": "ok", "retries": 0, "note": "❌1(陳和卿ピンイン)・要修正4・許容10を処理"}
+{"ts": "2026-12-02T10:24:15+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep130", "source": "qa", "severity": "minor", "text": "STEP 3A ❌: 陳和卿の英語表記 'Chen Hequing' は誤り→'Chen Heqing'（S04・S06・S08・S09・参考文献・タグ）。要修正: S02『吾妻鏡』を北条が書いたとした／S05 逃避像を広めたのを小説家のみとした／S09 'Late in 1216' は西暦換算で年がずれる／S17 実朝が他人の歌を集めたと読める"}
+{"ts": "2026-12-02T10:25:47+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep130", "step": "3B", "result": "ok", "retries": 0, "note": "サムネイル IT NEVER FLOATED（1回目で採用）＋Tokio合成"}
+{"ts": "2026-12-02T10:25:47+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep130", "step": "3C", "result": "ok", "retries": 0, "note": "intro=ep078-intro(lib) / main=Freesound 507307 Scorpio vs Orion(CC BY 4.0) / outro=ep079-outro(lib)。final_check 採用。Freesoundは空振り多くボーカル1・ピアノ1・効果音1を除外"}
