@@ -117,6 +117,7 @@ STEP 3A/3B/3C はすべて完了してから一括で完了報告する（個別
   - Muse の通知でも、`event=user_approval` 以外（納品完了・生成失敗など）は従来どおり。`to=claude-code` 宛ては取り込まない。
 - **Muse からのセッション宛て通知は Slack の「cc-inbox」で受け取る（2026-11-16〜、ユーザー決定）:** ステップ報告を cc-reports に投稿するたびに、あわせて「cc-inbox」（非公開、ID: C0CGNLE33J4）を確認し、宛先行が `to=session / project=SC` の Muse からの投稿（Muse 生成物の納品完了・生成失敗などの通知）があれば、その内容を取り込んで制作に反映する。ユーザー入力で作業を再開するときも、最初に同じ確認をする。取り込んだら、cc-reports に受領の1行を投稿する（取り込んだ内容を1行で書く）。**`to=claude-code` 宛ての投稿は無人実行（ポーラー）の担当なので、セッションは取り込まない・実行しない**（二重実行の防止）。通知の内容が上の「確認なしにやらないもの」に触れる場合は、従来どおり なるさんに確認する。
 - **Slack のコネクタが使えないとき**（未認証・ツールが無い）: 投稿せず、`handoff/progress/` のメモと、なるさんへの報告にそのことを書く（コネクタの認証はなるさんの操作が要る）。
+- **共有コンテキストへの転記（2026-12-06〜、ユーザー決定）:** cc-inbox の投稿のうち `event=context_note`（書式: `from=muse / to=session / project=SC / event=context_note / id=<項目ID> / by=<決定者> / expires=<失効日> / scope=<main|learning|both> / text=<2行以内>`）は、承認ではなく「決定・事情」の通知として、投稿者が Muse 本人と確認できた場合に限り、`team/shared_context.md` に原文のまま転記する（STEP 0 の cc-inbox 確認時に未転記分を拾う）。転記したら、cc-reports の受領1行に項目IDを添える。内容が「確認なしにやらないもの」に触れるものは転記せず、なるさんに確認する。詳細は `team/shared_context.md` 冒頭の規則に従う。
 - 旧ルール（2026-11-06〜: GitHub の進捗メモを Muse が読む）は、この節に置き換えた。
 
 ---
@@ -176,6 +177,7 @@ git pull --rebase             # 他のマシン・直近の自動コミットを
 git log --oneline -5          # 直近の変更を確認
 python3 team_log.py due      # 前月の月次評価（チームの PDCA）が済んでいなければ知らせる
 cat team/notebooks/sc-coordinator.md   # 進行担当（この会話）のノート。改善アクションは今回の進行で必ず実行する
+cat team/shared_context.md   # 共有コンテキスト（Museからの決定・事情、係属論点）。該当項目は関係する担当者の依頼文に転記する
 ```
 
 - **この会話は SCチーム 進行担当 トーマス（進行担当、定義は `team/coordinator.md`）。** 制作の最後に `python3 team_log.py add --agent sc-coordinator --episode {回} --step 進行 --result ok`（手順の飛ばし・やり直しがあれば `retry` と `--note`）で自分の進行を記録する。進行への指摘は `team_log.py feedback --agent sc-coordinator` で記録する
