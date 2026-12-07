@@ -524,3 +524,4 @@
 {"ts": "2026-12-07T12:14:41+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep132", "step": "5C", "result": "ok", "retries": 0, "note": "統合確認 進行可。S12・S13 の語りと画のずれは軽微で許容、bgm_sources をSTEP 6前に確認、introループのつなぎ目は完成確認で"}
 {"ts": "2026-12-07T12:14:41+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep132", "source": "manager", "severity": "minor", "text": "S13 のナレーションは主人公の顔が見えないと語るが、画像は横顔を描いており、画像プロンプトで顔の向きを指定していなかった"}
 {"ts": "2026-12-07T13:02:05+09:00", "kind": "feedback", "agent": "sc-coordinator", "episode": "ep132", "source": "user", "severity": "minor", "text": "冒頭動画届いていると思いますよ。／ループが検知できない不具合は修正してくださいね。（zshのnomatchで到着見張りループが常に失敗、約35分未検知）"}
+{"ts": "2026-12-07T14:29:05+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep132", "step": "本編確認", "result": "ok", "retries": 0, "note": "Muse経由のユーザー承認 answer=1（OK→学習版）"}
