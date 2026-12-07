@@ -493,3 +493,4 @@
 {"ts": "2026-12-02T19:09:39+09:00", "kind": "call", "agent": "sc-community", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
 {"ts": "2026-12-02T19:09:43+09:00", "kind": "work", "agent": "sc-community", "episode": "ep130", "step": "3.7", "result": "ok", "retries": 0, "note": "学習版 返信0件・見送り1件（乃木の評価をめぐる価値判断）"}
 {"ts": "2026-12-02T19:10:12+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep130", "step": "進行", "result": "retry", "retries": 0, "note": "完成動画の確認でC（冒頭動画の綱の向き）→作り直し。Muse独自版との二重依頼が発生。学習版ショートは答えを差し替えて作り直し。冒頭動画の依頼をSTEP 5C前に出した件は記録済み"}
+{"ts": "2026-12-07T11:26:42+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep132", "step": "shared_context", "result": "ok", "retries": 0, "note": "STEP0で読んだ。D-2612-01のみ・今回の進行に関わる項目なし（使わなかった回）"}
