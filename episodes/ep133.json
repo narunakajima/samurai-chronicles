@@ -314,5 +314,9 @@
     "intro": "BGM/ep113-BGM-intro.mp3",
     "main": "BGM/ep122-BGM-main.mp3",
     "outro": "BGM/ep087-BGM-outro.mp3"
+  },
+  "opening_video": {
+    "main": "ep133_opening_main.mp4",
+    "shorts": "ep133_opening_shorts.mp4"
   }
 }
