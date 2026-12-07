@@ -494,3 +494,15 @@
 {"ts": "2026-12-02T19:09:43+09:00", "kind": "work", "agent": "sc-community", "episode": "ep130", "step": "3.7", "result": "ok", "retries": 0, "note": "学習版 返信0件・見送り1件（乃木の評価をめぐる価値判断）"}
 {"ts": "2026-12-02T19:10:12+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep130", "step": "進行", "result": "retry", "retries": 0, "note": "完成動画の確認でC（冒頭動画の綱の向き）→作り直し。Muse独自版との二重依頼が発生。学習版ショートは答えを差し替えて作り直し。冒頭動画の依頼をSTEP 5C前に出した件は記録済み"}
 {"ts": "2026-12-07T11:26:42+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep132", "step": "shared_context", "result": "ok", "retries": 0, "note": "STEP0で読んだ。D-2612-01のみ・今回の進行に関わる項目なし（使わなかった回）"}
+{"ts": "2026-12-07T11:28:35+09:00", "kind": "applied", "agent": "sc-planner", "episode": "ep136", "ids": ["SC2611-04"], "skipped": [], "reason": ""}
+{"ts": "2026-12-07T11:29:09+09:00", "kind": "applied", "agent": "sc-planner", "episode": "ep132", "ids": [], "skipped": ["SC2611-04"], "reason": "STEP 1 のトピック補充向けの改善アクションで、今回は STEP 1.5 の問いゲートのため対象外（判定は補充から作った回で行うので、適用に数えない）。各案の『なぜ新しい視聴者が見つけるか』には英語圏の根拠を書いた"}
+{"ts": "2026-12-07T11:29:13+09:00", "kind": "call", "agent": "sc-planner", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
+{"ts": "2026-12-07T11:29:27+09:00", "kind": "work", "agent": "sc-planner", "episode": "ep136", "step": "1", "result": "ok", "retries": 0, "note": "トピック補充5件（ep136宗助国/ep137政宗/ep138秀吉刀狩/ep139河上彦斎/ep140信康事件）"}
+{"ts": "2026-12-07T11:29:29+09:00", "kind": "call", "agent": "sc-planner", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
+{"ts": "2026-12-07T11:29:51+09:00", "kind": "work", "agent": "sc-planner", "episode": "ep132", "step": "1.5", "result": "ok", "retries": 0, "note": "問い3案（A西南戦争・B会津残留・C晩年）。推しA"}
+{"ts": "2026-12-07T11:30:11+09:00", "kind": "call", "agent": "sc-community", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
+{"ts": "2026-12-07T11:30:25+09:00", "kind": "work", "agent": "sc-community", "episode": "ep132", "step": "1.5", "result": "ok", "retries": 0, "note": "初見判定 A>C>B"}
+{"ts": "2026-12-07T11:30:59+09:00", "kind": "call", "agent": "sc-manager", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
+{"ts": "2026-12-07T11:31:11+09:00", "kind": "call", "agent": "sc-manager", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
+{"ts": "2026-12-07T11:31:20+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep136", "step": "1", "result": "ok", "retries": 0, "note": "ep136-139採用・ep140不採用（ep016と重複）。並びはep136→137→139→138"}
+{"ts": "2026-12-07T11:31:31+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep132", "step": "1.5", "result": "ok", "retries": 0, "note": "推奨A（西南戦争で警視隊として従軍）。次点B（従軍が確認できなければ）。ヘンリー・ソフィーとも首位A"}
