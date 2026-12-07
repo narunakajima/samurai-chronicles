@@ -525,3 +525,6 @@
 {"ts": "2026-12-07T12:14:41+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep132", "source": "manager", "severity": "minor", "text": "S13 のナレーションは主人公の顔が見えないと語るが、画像は横顔を描いており、画像プロンプトで顔の向きを指定していなかった"}
 {"ts": "2026-12-07T13:02:05+09:00", "kind": "feedback", "agent": "sc-coordinator", "episode": "ep132", "source": "user", "severity": "minor", "text": "冒頭動画届いていると思いますよ。／ループが検知できない不具合は修正してくださいね。（zshのnomatchで到着見張りループが常に失敗、約35分未検知）"}
 {"ts": "2026-12-07T14:29:05+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep132", "step": "本編確認", "result": "ok", "retries": 0, "note": "Muse経由のユーザー承認 answer=1（OK→学習版）"}
+{"ts": "2026-12-07T14:34:26+09:00", "kind": "applied", "agent": "sc-learn-writer", "episode": "ep132", "ids": ["SC2611-08", "SC2611-09"], "skipped": [], "reason": ""}
+{"ts": "2026-12-07T14:34:49+09:00", "kind": "call", "agent": "sc-learn-writer", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
+{"ts": "2026-12-07T14:34:56+09:00", "kind": "work", "agent": "sc-learn-writer", "episode": "ep132", "step": "1", "result": "ok", "retries": 0, "note": ""}
