@@ -531,3 +531,8 @@
 {"ts": "2026-12-07T17:11:54+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep132", "step": "学習版確認", "result": "ok", "retries": 0, "note": "Muse経由で学習版OK・upload=yes（video_sha一致）"}
 {"ts": "2026-12-07T17:15:25+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep132", "step": "進行", "result": "retry", "retries": 0, "note": "冒頭動画の到着見張りループ不具合で約35分遅延（sc_wait_opening.py で修正）。アップロードは正常完了"}
 {"ts": "2026-12-07T17:15:31+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep132", "step": "shared_context", "result": "ok", "retries": 0, "note": "D-2612-01 を読んだ。今回の制作で該当する判断なし（使わなかった回）"}
+{"ts": "2026-12-08T07:42:02+09:00", "kind": "applied", "agent": "sc-planner", "episode": "ep133", "ids": [], "skipped": ["SC2611-04"], "reason": "STEP 1 のトピック補充向けの改善アクションで、今回は STEP 1.5 の問いゲートのため対象外（ep130・ep132 と同じ扱い）。英語圏の根拠は question file ②と各案の『なぜ新しい視聴者が見つけるか』に参考として記載"}
+{"ts": "2026-12-08T07:42:23+09:00", "kind": "call", "agent": "sc-planner", "session": "46d9125a-5f43-41de-bf92-15a55fa11893"}
+{"ts": "2026-12-08T07:42:26+09:00", "kind": "work", "agent": "sc-planner", "episode": "ep133", "step": "1.5", "result": "ok", "retries": 0, "note": "3案作成（推し案A）"}
+{"ts": "2026-12-08T07:43:01+09:00", "kind": "call", "agent": "sc-community", "session": "46d9125a-5f43-41de-bf92-15a55fa11893"}
+{"ts": "2026-12-08T07:43:12+09:00", "kind": "work", "agent": "sc-community", "episode": "ep133", "step": "1.5", "result": "ok", "retries": 0, "note": "初見判定 A>C>B"}
