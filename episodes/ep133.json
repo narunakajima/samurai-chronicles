@@ -60,7 +60,11 @@
       "character_ref": "basho",
       "tokio_expression": "neutral",
       "tokio_place": "Fukagawa 1689",
-      "shorts_image_prompt": "Vertical 9:16 composition, low camera just above the water on the Sumida river at Fukagawa at dawn in the spring of 1689. In the LOWER FOREGROUND, two travellers in faded black-brown monk-style robes, wide round sedge hats, wooden walking staffs and straw sandals: the poet Matsuo Basho (forty-five, slender, slightly stooped, long gaunt weathered face) and his pupil Sora (about forty, compact and upright, a squarish calm face, a larger bundle on his back), seen in three-quarter back view, step from a plain wooden landing stage into a narrow low wooden boat, Basho in front with his staff, his face turned toward the open river, Sora behind him with his bundle. Both monks' heads are completely shaved smooth with bare scalps and no hair at all, NOT the sakayaki shaved-forehead topknot of the samurai and townsmen around them. A boatman stands at the stern with a long pole. Thick white mist rolls across the water; drooping willow branches trail in the ripples; a few friends in dark kimono bow small and blurred on the landing behind. Beyond them in the upper third a pale far bank and a few low tiled roofs fade into mist under a huge luminous gold-grey sky. A quiet cold blue shadow with warm light at the horizon. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, sail, curtain or flag. No blood, no injured or dead people or animals in view."
+      "shorts_image_prompt": "Vertical 9:16 composition, low camera just above the water on the Sumida river at Fukagawa at dawn in the spring of 1689. In the LOWER FOREGROUND, two travellers in faded black-brown monk-style robes, wide round sedge hats, wooden walking staffs and straw sandals: the poet Matsuo Basho (forty-five, slender, slightly stooped, long gaunt weathered face) and his pupil Sora (about forty, compact and upright, a squarish calm face, a larger bundle on his back), seen in three-quarter back view, step from a plain wooden landing stage into a narrow low wooden boat, Basho in front with his staff, his face turned toward the open river, Sora behind him with his bundle. Both monks' heads are completely shaved smooth with bare scalps and no hair at all, NOT the sakayaki shaved-forehead topknot of the samurai and townsmen around them. A boatman stands at the stern with a long pole. Thick white mist rolls across the water; drooping willow branches trail in the ripples; a few friends in dark kimono bow small and blurred on the landing behind. Beyond them in the upper third a pale far bank and a few low tiled roofs fade into mist under a huge luminous gold-grey sky. A quiet cold blue shadow with warm light at the horizon. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, sail, curtain or flag. No blood, no injured or dead people or animals in view.",
+      "zoom_anchor": {
+        "x": 0.32,
+        "y": 0.28
+      }
     },
     {
       "scene_id": 2,
@@ -71,7 +75,11 @@
       "ken_burns": "pan_right",
       "character_ref": null,
       "tokio_expression": "neutral",
-      "tokio_place": "Fukagawa 1689"
+      "tokio_place": "Fukagawa 1689",
+      "zoom_anchor": {
+        "x": 0.62,
+        "y": 0.45
+      }
     },
     {
       "scene_id": 3,
@@ -98,7 +106,10 @@
       "narration": "Third thread: the legs. The theory points at his speed, about two thousand four hundred kilometres in about a hundred and fifty days, and calls it too much for a poet. I count differently. By the figures I can find, that averages roughly sixteen kilometres a day, with long halts: about two weeks around Kurobane, about ten days at Obanazawa. By one reckoning a brisk traveller of the age might manage forty a day. A Mie University scholar who worked through Sora's diary finds his walking days at most about a third longer than an ordinary man's, hard but not superhuman. This thread breaks in my hands.",
       "image_prompt": "A wide high road across the Nasu plain in early summer 1689 in bright hazy light: a broad dirt highway running into the distance through tall green grass with distant blue mountains, a few ordinary travellers on it at an easy walking pace (a farmer leading a loaded packhorse, a woman with a basket on her back, a pedlar with a carrying pole), and small in the middle distance two travellers in faded black-brown monk-style robes, wide round sedge hats, wooden walking staffs and straw sandals: the poet Matsuo Basho (forty-five, slender, slightly stooped, long gaunt weathered face) and his pupil Sora (about forty, compact and upright, a squarish calm face, a larger bundle on his back), walking side by side at a slow, unhurried pace, seen from behind. Both monks' heads are completely shaved smooth with bare scalps and no hair at all, NOT the sakayaki shaved-forehead topknot of the samurai and townsmen around them. The open road and sky take the RIGHT half of the frame; the travellers fill the centre-left. A relaxed, unhurried feeling, long shadows, no one running. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, sail, curtain or flag. No blood, no injured or dead people or animals in view.",
       "ken_burns": "pan_right",
-      "character_ref": "basho"
+      "character_ref": "basho",
+      "zoom_anchor": {
+        "multi_person": true
+      }
     },
     {
       "scene_id": 6,
@@ -107,7 +118,10 @@
       "narration": "Fourth thread: who pays. The record shows the pair lodging with pupils and admirers along the road, among them a retainer in Kurobane, and merchants and poets in the north, each glad to host a famous master. The theory wonders whether someone else paid. I find no sign of it. And Sora keeps a diary, day by day, which will matter. In 1710 he joins a shogunate inspection party bound for Kyushu, and the theory likes that. But it is twenty-one years after this road. Timing is not a mission.",
       "image_prompt": "Interior of a modest but well-kept samurai residence's guest room in Kurobane in the spring of 1689, warm late-afternoon light falling through half-open paper shoji screens onto woven tatami, a low lacquer tray with simple food between the men. In the CENTRE of the frame Sora (about forty, compact and upright, a squarish calm face with fuller cheeks and thick straight dark eyebrows, younger-looking and sturdier than Basho), in a faded dark grey-black monk-style robe, kneels writing in a small bound notebook with a brush, his face lowered and attentive; beside him Basho (forty-five, slender, long gaunt weathered face with deep lines, looking older than his years), in a faded black-brown monk-style robe, sits with a cup of tea, relaxed and looking toward the garden. Both monks' heads are completely shaved smooth with bare scalps and no hair at all, NOT the sakayaki shaved-forehead topknot of the samurai and townsmen around them. Their sedge hats, staffs and bundles lie by the entrance in the foreground. Across from them their host, a middle-aged local retainer in kimono and hakama with a samurai topknot, sits smiling and pouring tea. The pages of the notebook show no legible writing. A quiet, welcome, ordinary guest room. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, sail, curtain or flag. No blood, no injured or dead people or animals in view.",
       "ken_burns": "zoom_in",
-      "character_ref": "sora"
+      "character_ref": "sora",
+      "zoom_anchor": {
+        "multi_person": true
+      }
     },
     {
       "scene_id": 7,
@@ -118,7 +132,11 @@
       "ken_burns": "pan_right",
       "character_ref": null,
       "tokio_expression": "surprised",
-      "tokio_place": "Fukagawa 1689"
+      "tokio_place": "Fukagawa 1689",
+      "zoom_anchor": {
+        "x": 0.3,
+        "y": 0.35
+      }
     },
     {
       "scene_id": 8,
@@ -127,7 +145,10 @@
       "narration": "Now the fifth thread, the strongest, and I follow the record north. In Nikko, in the spring of 1689, the pair visit the shrine of the first Tokugawa shogun. Here the theory turns to Sendai. By one account the shogunate had ordered the Sendai domain to pay for repairs to that very shrine, a heavy expense, and might have wanted to know how Sendai was coping. I cannot confirm the date of that order, so I treat it as a theory. Sendai lies ahead, and the poet walks toward it.",
       "image_prompt": "A lofty avenue of tall, straight cedar trees, planted only a few decades earlier, at Nikko in the spring of 1689 in cool green shadow with shafts of pale light and drifting mist, a broad stone-paved approach with stone steps climbing toward a lacquered gate half hidden in the trees at the end of the avenue. Small ordinary pilgrims walk up the steps in straw hats, and in the lower LEFT foreground two travellers in faded black-brown monk-style robes, wide round sedge hats, wooden walking staffs and straw sandals: the poet Matsuo Basho (forty-five, slender, slightly stooped, long gaunt weathered face) and his pupil Sora (about forty, compact and upright, a squarish calm face, a larger bundle on his back), seen from behind, stand side by side looking up at the cedars. Both monks' heads are completely shaved smooth with bare scalps and no hair at all, NOT the sakayaki shaved-forehead topknot of the samurai and townsmen around them. The tall trunks and the climbing stone steps fill the centre and right of the frame. A hushed, solemn mood, no one running. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, sail, curtain or flag. No blood, no injured or dead people or animals in view.",
       "ken_burns": "zoom_in",
-      "character_ref": "basho"
+      "character_ref": "basho",
+      "zoom_anchor": {
+        "multi_person": true
+      }
     },
     {
       "scene_id": 9,
@@ -136,7 +157,10 @@
       "narration": "Sora's diary, the record I trust most, tells me where they go next: Sendai, where they stay a few days, then the temple at Matsushima and the busy rice port of Ishinomaki. The theory reads each as scouting: a domain's chief city, a great temple, a harbour. I see places that fill any traveller's list. But I admit the theory holds better here. Nothing in the diary rules it out, and nothing proves it. This is the strongest thread so far, and I will not pretend it is weaker.",
       "image_prompt": "The busy rice port of Ishinomaki on a river mouth in 1689 in bright hazy afternoon light: a wide wooden quay lined with long low warehouses with white plastered walls and tiled roofs, dozens of flat-bottomed cargo boats moored side by side with bundled straw rice bales stacked high on their decks, dock labourers in indigo short kimono carrying bales on shoulder poles, thin cooking-fire smoke from a small warehouse kitchen. On a plain stone ledge at the lower LEFT edge of the quay, two travellers in faded black-brown monk-style robes, wide round sedge hats, wooden walking staffs and straw sandals: the poet Matsuo Basho (forty-five, slender, slightly stooped, long gaunt weathered face) and his pupil Sora (about forty, compact and upright, a squarish calm face, a larger bundle on his back), seen from behind, stand watching the boats. Both monks' heads are completely shaved smooth with bare scalps and no hair at all, NOT the sakayaki shaved-forehead topknot of the samurai and townsmen around them. Two guards in kimono, hakama and haori with samurai topknots stand at a quay office in the distance. All sails are furled, none show any pattern. The harbour fills the centre and right of the frame. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, sail, curtain or flag. No blood, no injured or dead people or animals in view.",
       "ken_burns": "pan_right",
-      "character_ref": "basho"
+      "character_ref": "basho",
+      "zoom_anchor": {
+        "multi_person": true
+      }
     },
     {
       "scene_id": 10,
@@ -145,7 +169,11 @@
       "narration": "In the book, Matsushima is the place Basho has longed to see, a bay of some two hundred and sixty pine-covered islands. In Sora's diary they arrive, cross the water by boat, spend one night, and leave the next morning. The theory finds that odd, a short stay at the goal of the journey after halts of days elsewhere. I find it odd too. Perhaps the boat and the temple were enough. Perhaps something else. I do not know, and I will not guess further than that.",
       "image_prompt": "A wide bay of Matsushima in the late afternoon of 1689: hundreds of small rocky islands crowned with twisted dark green pines scattered across calm silver-gold water, soft haze, long low light, a few fishing boats far away. In the LOWER LEFT foreground, a small wooden passenger boat with a boatman at a single oar carries two travellers. The boatman is a middle-aged Edo-period commoner with the standard sakayaki shaved crown and a small folded chonmage topknot, wearing a short indigo cotton work jacket. The two travellers wear faded black-brown monk-style robes, wide round sedge hats, wooden walking staffs and straw sandals: the poet Matsuo Basho (forty-five, slender, slightly stooped, long gaunt weathered face) and his pupil Sora (about forty, compact and upright, a squarish calm face, a larger bundle of plain cloth wrapped in a furoshiki and tied with straw rope on his back, a period travel bundle, NOT a backpack or modern bag), seen from behind, seated side by side and looking out across the islands. Both monks' heads are completely shaved smooth with bare scalps and no hair at all, NOT the sakayaki shaved-forehead topknot of the samurai and townsmen around them. The islands and open water fill the centre and right of the frame, and a huge glowing sky opens above. A feeling of awe and quiet. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, sail, curtain or flag. No blood, no injured or dead people or animals in view.",
       "ken_burns": "zoom_out",
-      "character_ref": "basho"
+      "character_ref": "basho",
+      "zoom_anchor": {
+        "x": 0.6,
+        "y": 0.46
+      }
     },
     {
       "scene_id": 11,
@@ -154,7 +182,11 @@
       "narration": "Here is the silence at the centre of the theory. In the book, Basho writes that Matsushima leaves him speechless; he cannot compose, he lies awake, and the only poem he sets down for that night is Sora's. No verse of Basho's own is given for Matsushima. The theory calls that a cover. Perhaps. But I read that the famous line, Matsushima, ah, Matsushima, is not his, and is thought to be a later comic verse. I read the passage twice, and I do not pretend to see more than it says.",
       "image_prompt": "Night at a small inn room on the upper floor above the water at Matsushima in 1689: one low paper lantern glowing on a tatami floor, the wooden shutters wide open to a huge pale moon above a dark bay of pine-covered islands, silver moonlight on the water. In the CENTRE-LEFT two bareheaded travellers indoors: Basho (forty-five, slender, long gaunt weathered face with deep lines, looking older than his years) sits very still on the tatami in a faded black-brown monk-style robe, looking out at the moonlit islands with a stunned, silent expression, an unused brush lying across a closed writing box beside him; behind him, in the shadow, Sora (about forty, compact, a squarish calm face with fuller cheeks and thick straight dark eyebrows, younger-looking than Basho) sits writing quietly in a small notebook by the lantern, his face lowered. Both monks' heads are completely shaved smooth with bare scalps and no hair at all, NOT the sakayaki shaved-forehead topknot of the samurai and townsmen around them. Their sedge hats and staffs hang from a wall peg. The right third of the frame is open moonlit bay and sky. Hushed, still, moving. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, sail, curtain or flag. No blood, no injured or dead people or animals in view.",
       "ken_burns": "zoom_in",
-      "character_ref": "basho"
+      "character_ref": "basho",
+      "zoom_anchor": {
+        "x": 0.42,
+        "y": 0.44
+      }
     },
     {
       "scene_id": 12,
@@ -165,7 +197,11 @@
       "ken_burns": "zoom_out",
       "character_ref": null,
       "tokio_expression": "moved",
-      "tokio_place": "Fukagawa 1689"
+      "tokio_place": "Fukagawa 1689",
+      "zoom_anchor": {
+        "x": 0.6,
+        "y": 0.7
+      }
     },
     {
       "scene_id": 13,
@@ -183,7 +219,11 @@
       "narration": "I follow the record to the end of the road. Sora falls ill and leaves Basho at the Yamanaka hot spring, and in early autumn Basho arrives at Ogaki, where friends gather to welcome him, after about a hundred and fifty days. He spends years polishing the book. He dies in 1694, and it is printed in 1702. Whatever else he did on that road, what he handed to the world was a book of poems and prose, and every reader since has searched it for something else.",
       "image_prompt": "Evening at a canal quay in the castle town of Ogaki in early autumn 1689 in amber dusk light: stone steps down to calm water with two moored wooden boats, a row of low tiled townhouses with warm paper lanterns lit, a willow leaning over the water. On the stone steps in the CENTRE-LEFT stands the poet Matsuo Basho alone (forty-five, slender, slightly stooped, long gaunt weathered face with deep lines, looking older than his years, tired but content) in a faded black-brown monk-style robe with his sedge hat in his hand, his staff in the other, looking at a small group of friends in dark kimono and hakama, one with a samurai topknot, who bow and smile and hold out a lantern to welcome him. His head is completely shaved smooth like a Buddhist monk's, a bare scalp with no hair at all, NOT the sakayaki shaved-forehead topknot of the samurai and townsmen around him. The quay and water fill the right half of the frame. A mood of arrival, relief and warmth. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, sail, curtain or flag. No blood, no injured or dead people or animals in view.",
       "ken_burns": "pan_right",
-      "character_ref": "basho"
+      "character_ref": "basho",
+      "zoom_anchor": {
+        "x": 0.35,
+        "y": 0.29
+      }
     },
     {
       "scene_id": 15,
@@ -194,7 +234,11 @@
       "ken_burns": "zoom_in",
       "character_ref": null,
       "tokio_expression": "thinking",
-      "tokio_place": "Fukagawa 1689"
+      "tokio_place": "Fukagawa 1689",
+      "zoom_anchor": {
+        "x": 0.42,
+        "y": 0.5
+      }
     },
     {
       "scene_id": 16,
@@ -214,7 +258,11 @@
       "ken_burns": "pan_right",
       "character_ref": null,
       "tokio_expression": "writing",
-      "tokio_place": "Present"
+      "tokio_place": "Present",
+      "zoom_anchor": {
+        "x": 0.45,
+        "y": 0.5
+      }
     },
     {
       "scene_id": 18,
@@ -225,7 +273,11 @@
       "ken_burns": "zoom_in",
       "character_ref": null,
       "tokio_expression": "thinking",
-      "tokio_place": "Present"
+      "tokio_place": "Present",
+      "zoom_anchor": {
+        "x": 0.62,
+        "y": 0.5
+      }
     },
     {
       "scene_id": 19,
@@ -236,7 +288,11 @@
       "ken_burns": "pan_left",
       "character_ref": null,
       "tokio_expression": "writing",
-      "tokio_place": "Present"
+      "tokio_place": "Present",
+      "zoom_anchor": {
+        "x": 0.32,
+        "y": 0.45
+      }
     },
     {
       "scene_id": 20,
@@ -247,7 +303,11 @@
       "ken_burns": "zoom_out",
       "character_ref": null,
       "tokio_expression": "neutral",
-      "tokio_place": "Present"
+      "tokio_place": "Present",
+      "zoom_anchor": {
+        "x": 0.7,
+        "y": 0.6
+      }
     }
   ],
   "bgm_sources": {
