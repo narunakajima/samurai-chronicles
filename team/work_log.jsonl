@@ -549,3 +549,5 @@
 {"ts": "2026-12-08T07:56:22+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep133", "source": "qa", "severity": "minor", "text": "STEP 3A ❌ S05: 出典のない『最長1日約60km』を断定した"}
 {"ts": "2026-12-08T07:56:22+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep133", "source": "qa", "severity": "minor", "text": "STEP 3A ❌ S14: 旧暦8月下旬の大垣到着を late summer と書いた（正しくは秋）"}
 {"ts": "2026-12-08T07:56:22+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep133", "source": "qa", "severity": "minor", "text": "STEP 3A ❌ 説明欄の参考文献で吉丸雄哉の読みを Takeo と誤記（正しくは Katsuya）"}
+{"ts": "2026-12-08T08:01:06+09:00", "kind": "call", "agent": "sc-historian", "session": "46d9125a-5f43-41de-bf92-15a55fa11893"}
+{"ts": "2026-12-08T08:01:14+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep133", "step": "5-0", "result": "ok", "retries": 0, "note": "僧形・剃髪で確定（許六の行脚図等）。sc_image_gen.py にQA例外2行"}
