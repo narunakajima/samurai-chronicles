@@ -1391,13 +1391,14 @@
     },
     {
       "episode_id": "ep133",
-      "status": "pending",
+      "status": "in_production",
       "title": "Was Japan's Greatest Poet Secretly a Shogunate Spy? Matsuo Basho's Narrow Road",
       "era": "Edo",
       "priority": "B",
       "person": "matsuo_basho",
       "angle": "thematic",
-      "notes": "未登場（ep121 に名前のみ）。忍者・間諜系の目安枠。結論は『隠密説に直接の証拠はない。伊賀の出身・旅程の速さ・仙台藩領での行動などの状況証拠と、その反論』を根拠の強さで比べる形にする（ep123 と同型）。『1日に何十キロも歩いた＝忍者』という俗説は、反論とセットで扱う。説を事実のように語らない。主眼は『なぜこの説が生まれたか』と『おくのほそ道』の旅そのもの。英語圏の根拠: 英語版Wikipedia（Matsuo Bashō / The Narrow Road to the Deep North）、学校教育の俳句。 → 2026-11-25: 補充提案（ヘンリー）を編集長マーカスが採用（制作途中の判断は編集長、2026-11-23ルール）。"
+      "notes": "未登場（ep121 に名前のみ）。忍者・間諜系の目安枠。結論は『隠密説に直接の証拠はない。伊賀の出身・旅程の速さ・仙台藩領での行動などの状況証拠と、その反論』を根拠の強さで比べる形にする（ep123 と同型）。『1日に何十キロも歩いた＝忍者』という俗説は、反論とセットで扱う。説を事実のように語らない。主眼は『なぜこの説が生まれたか』と『おくのほそ道』の旅そのもの。英語圏の根拠: 英語版Wikipedia（Matsuo Bashō / The Narrow Road to the Deep North）、学校教育の俳句。 → 2026-11-25: 補充提案（ヘンリー）を編集長マーカスが採用（制作途中の判断は編集長、2026-11-23ルール）。",
+      "question": "Was Basho's 1689 journey really a spy mission for the shogunate? Test the circumstantial evidence, weakest to strongest, against the travel records — and show where the legend came from."
     },
     {
       "episode_id": "ep134",
@@ -1567,6 +1568,6 @@
       "notes_2026-11-09": "2026-10 月次評価（管理担当）の提案3を、ユーザー承認（2026-11-09）のうえ登録。判定対象の8本と比較対象を上記のとおり事前固定。Reporting API の欠損（10/12以降の再認証待ち）で14日窓が復元できない回があり、判定は再認証後。"
     }
   ],
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "total_topics": 139
 }
