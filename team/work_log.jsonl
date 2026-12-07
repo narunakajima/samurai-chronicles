@@ -536,3 +536,5 @@
 {"ts": "2026-12-08T07:42:26+09:00", "kind": "work", "agent": "sc-planner", "episode": "ep133", "step": "1.5", "result": "ok", "retries": 0, "note": "3案作成（推し案A）"}
 {"ts": "2026-12-08T07:43:01+09:00", "kind": "call", "agent": "sc-community", "session": "46d9125a-5f43-41de-bf92-15a55fa11893"}
 {"ts": "2026-12-08T07:43:12+09:00", "kind": "work", "agent": "sc-community", "episode": "ep133", "step": "1.5", "result": "ok", "retries": 0, "note": "初見判定 A>C>B"}
+{"ts": "2026-12-08T07:43:56+09:00", "kind": "call", "agent": "sc-manager", "session": "46d9125a-5f43-41de-bf92-15a55fa11893"}
+{"ts": "2026-12-08T07:44:02+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep133", "step": "1.5", "result": "ok", "retries": 0, "note": "案A推奨（証拠を旅の順＝弱い順に、Bの松島をクライマックス、Cの出どころで締め）。ヘンリー・ソフィーとも一致"}
