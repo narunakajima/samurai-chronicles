@@ -506,3 +506,6 @@
 {"ts": "2026-12-07T11:31:11+09:00", "kind": "call", "agent": "sc-manager", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
 {"ts": "2026-12-07T11:31:20+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep136", "step": "1", "result": "ok", "retries": 0, "note": "ep136-139採用・ep140不採用（ep016と重複）。並びはep136→137→139→138"}
 {"ts": "2026-12-07T11:31:31+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep132", "step": "1.5", "result": "ok", "retries": 0, "note": "推奨A（西南戦争で警視隊として従軍）。次点B（従軍が確認できなければ）。ヘンリー・ソフィーとも首位A"}
+{"ts": "2026-12-07T11:36:23+09:00", "kind": "applied", "agent": "sc-writer", "episode": "ep132", "ids": ["SC2611-01", "SC2611-02"], "skipped": [], "reason": ""}
+{"ts": "2026-12-07T11:36:48+09:00", "kind": "call", "agent": "sc-writer", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
+{"ts": "2026-12-07T11:37:00+09:00", "kind": "work", "agent": "sc-writer", "episode": "ep132", "step": "2A", "result": "ok", "retries": 0, "note": ""}
