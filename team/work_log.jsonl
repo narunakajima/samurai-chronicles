@@ -514,3 +514,5 @@
 {"ts": "2026-12-07T11:43:59+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep132", "source": "qa", "severity": "minor", "text": "3A ❌3件: S05『Nine years later』→警視庁入りは1874年で6年以内／S09 結婚年を1874年に（画像は1871年だった）／参考文献1の書誌（永倉の回想は小樽新聞連載）"}
 {"ts": "2026-12-07T11:44:32+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep132", "step": "3B", "result": "ok", "retries": 0, "note": "サムネイル THE REBEL IN UNIFORM・Tokio合成(glow)"}
 {"ts": "2026-12-07T11:44:32+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep132", "step": "3C", "result": "ok", "retries": 0, "note": "BGM 序盤ep082/中盤Freesound586255/終盤ep090。最終チェック承認"}
+{"ts": "2026-12-07T11:50:21+09:00", "kind": "call", "agent": "sc-historian", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
+{"ts": "2026-12-07T11:50:29+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep132", "step": "5-0", "result": "ok", "retries": 0, "note": "総髪(1863-74.3)/散切り警官(1874-77)/晩年短髪白。image_era=meiji、幕末6シーンは--era edo"}
