@@ -2,7 +2,9 @@ Saito Hajime (a.k.a. Fujita Goro): lean, wiry male swordsman, born 1844 in Edo. 
 Long narrow face, narrow watchful eyes with a calm, unreadable gaze, firm thin mouth, a quiet and reserved bearing; the stillness of a man who says little. Wiry rather than bulky. Depict him plainly: NOT the stylised anime swordsman (no long fringe, no exaggerated stance, no signature thrust pose); no left-handed gimmicks.
 Kyoto years (1863-1867): Shinsengumi dress, dark kimono and hakama, pale asagi light-blue haori with a white mountain-stripe pattern along the hem, long and short sword at the hip.
 Aizu 1868: dark travelling clothes, straw hat or rain cape.
-Tonami/Shimokita 1870-71: padded dark winter clothing; marriage 1871: plain dark formal kimono, haori and hakama.
-Tokyo 1874 and Bungo 1877: Tokyo police uniform, dark navy Western-style high-collared tunic, trousers and flat-topped cap, a Japanese sword still carried at the hip, in the Satsuma-rebellion police detachments.
-1890s: plain dark museum-guard jacket and trousers (about 50). 1915: elderly, about 71, seen only in silhouette.
+Tonami domain (Gonohe) 1870-73: padded dark winter clothing; marriage March 1874 (about 30): plain dark formal kimono, haori and hakama.
+Tokyo 1874: Tokyo police uniform, dark navy Western-style high-collared tunic, trousers and flat-topped cap, a short wooden baton at the belt and NO sword (ordinary constables were not issued swords until 1882). Bungo 1877 (Satsuma-rebellion police detachment, half-platoon leader, wounded in the right side on 12 July 1877): the same uniform with a rifle and a Japanese sword at the hip.
+1892-1899: plain dark museum-guard jacket at the Tokyo education museum and trousers (about 50). 1915: elderly, about 71, seen only in silhouette.
 HAIR AND FACIAL HAIR: PROVISIONAL, TO BE DECIDED PER PERIOD AT STEP 5-0 BY THE HISTORIAN (Kyoto/Aizu period: whether the pate is shaved or the hair is unshaved; 1877: cropped Western-style or topknot-era hair; facial hair). Prompts do not specify it; each prompt names the year instead.
+
+PHOTOGRAPHS: a family photograph of 1897 (about 53, with his wife Tokio and two sons) was found and reported in 2016; an unclear late-life photograph also exists; a Satsuma-rebellion group photo claimed to show him is disputed. Use these at STEP 5-0.
