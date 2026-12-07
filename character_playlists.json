@@ -1316,5 +1316,15 @@
         "video_id": "RQutUNgx5tw"
       }
     ]
+  },
+  "saito_hajime": {
+    "display_name": "Saito Hajime",
+    "playlist_id": null,
+    "episodes": [
+      {
+        "episode_id": "ep132",
+        "video_id": "7YUvh_QLO7E"
+      }
+    ]
   }
 }

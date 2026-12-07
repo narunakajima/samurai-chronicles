@@ -331,5 +331,16 @@
   "opening_video": {
     "main": "ep132_opening_main.mp4",
     "shorts": "ep132_opening_shorts.mp4"
+  },
+  "scheduled_at": "2026-12-12 03:00",
+  "youtube_url": "https://youtu.be/7YUvh_QLO7E",
+  "shorts_url": "https://youtu.be/5bhUcUGF5JA",
+  "related_links": {
+    "channel": "SC",
+    "main_id": "7YUvh_QLO7E",
+    "main_publish_at": "2026-12-12 03:00",
+    "short_id": "5bhUcUGF5JA",
+    "short_publish_at": "2026-12-12 03:00",
+    "attach_main_id_to_short": "7YUvh_QLO7E"
   }
 }
