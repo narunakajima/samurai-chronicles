@@ -516,3 +516,7 @@
 {"ts": "2026-12-07T11:44:32+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep132", "step": "3C", "result": "ok", "retries": 0, "note": "BGM 序盤ep082/中盤Freesound586255/終盤ep090。最終チェック承認"}
 {"ts": "2026-12-07T11:50:21+09:00", "kind": "call", "agent": "sc-historian", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
 {"ts": "2026-12-07T11:50:29+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep132", "step": "5-0", "result": "ok", "retries": 0, "note": "総髪(1863-74.3)/散切り警官(1874-77)/晩年短髪白。image_era=meiji、幕末6シーンは--era edo"}
+{"ts": "2026-12-07T12:12:43+09:00", "kind": "applied", "agent": "sc-art-director", "episode": "ep132", "ids": ["SC2611-03"], "skipped": [], "reason": ""}
+{"ts": "2026-12-07T12:12:59+09:00", "kind": "call", "agent": "sc-art-director", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
+{"ts": "2026-12-07T12:13:16+09:00", "kind": "work", "agent": "sc-art-director", "episode": "ep132", "step": "5C", "result": "ok", "retries": 0, "note": "CRITICAL 1件（S15ひげ）を再生成で解消"}
+{"ts": "2026-12-07T12:13:16+09:00", "kind": "feedback", "agent": "sc-coordinator", "episode": "ep132", "source": "qa", "severity": "minor", "text": "5C 映像担当がS15を作り直し: 晩年の看守に白い無精ひげ・口ひげ跡（設定はひげなし）。晩年はno stubbleまで書く"}
