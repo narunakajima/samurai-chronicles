@@ -542,3 +542,10 @@
 {"ts": "2026-12-08T07:49:51+09:00", "kind": "call", "agent": "sc-writer", "session": "46d9125a-5f43-41de-bf92-15a55fa11893"}
 {"ts": "2026-12-08T07:50:02+09:00", "kind": "work", "agent": "sc-writer", "episode": "ep133", "step": "2A", "result": "ok", "retries": 0, "note": ""}
 {"ts": "2026-12-08T07:50:56+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep133", "step": "3B", "result": "ok", "retries": 0, "note": "サムネイル A POET OR A SPY?（1回目で合格）"}
+{"ts": "2026-12-08T07:53:53+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep133", "step": "3C", "result": "retry", "retries": 0, "note": "Freesound新規は取り尽くし気味（intro=ボーカル混入・outro=アンビエントで除外、mainは65秒で見送り）。3曲ともライブラリ曲: ep113-intro/ep122-main/ep087-outro"}
+{"ts": "2026-12-08T07:56:12+09:00", "kind": "call", "agent": "sc-historian", "session": "46d9125a-5f43-41de-bf92-15a55fa11893"}
+{"ts": "2026-12-08T07:56:18+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep133", "step": "3A", "result": "ok", "retries": 0, "note": "❌4件・⚠️要修正5件を自動修正、視聴者獲得QA2件"}
+{"ts": "2026-12-08T07:56:22+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep133", "source": "qa", "severity": "minor", "text": "STEP 3A ❌ S03: 松尾家の身分を出典（吉丸氏）と逆に書いた（lower farmer-warrior ranks→農民）"}
+{"ts": "2026-12-08T07:56:22+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep133", "source": "qa", "severity": "minor", "text": "STEP 3A ❌ S05: 出典のない『最長1日約60km』を断定した"}
+{"ts": "2026-12-08T07:56:22+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep133", "source": "qa", "severity": "minor", "text": "STEP 3A ❌ S14: 旧暦8月下旬の大垣到着を late summer と書いた（正しくは秋）"}
+{"ts": "2026-12-08T07:56:22+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep133", "source": "qa", "severity": "minor", "text": "STEP 3A ❌ 説明欄の参考文献で吉丸雄哉の読みを Takeo と誤記（正しくは Katsuya）"}
