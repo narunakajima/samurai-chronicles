@@ -529,3 +529,5 @@
 {"ts": "2026-12-07T14:34:49+09:00", "kind": "call", "agent": "sc-learn-writer", "session": "68dd07a1-7f38-43ec-b18d-d68e03031fc1"}
 {"ts": "2026-12-07T14:34:56+09:00", "kind": "work", "agent": "sc-learn-writer", "episode": "ep132", "step": "1", "result": "ok", "retries": 0, "note": ""}
 {"ts": "2026-12-07T17:11:54+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep132", "step": "学習版確認", "result": "ok", "retries": 0, "note": "Muse経由で学習版OK・upload=yes（video_sha一致）"}
+{"ts": "2026-12-07T17:15:25+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep132", "step": "進行", "result": "retry", "retries": 0, "note": "冒頭動画の到着見張りループ不具合で約35分遅延（sc_wait_opening.py で修正）。アップロードは正常完了"}
+{"ts": "2026-12-07T17:15:31+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep132", "step": "shared_context", "result": "ok", "retries": 0, "note": "D-2612-01 を読んだ。今回の制作で該当する判断なし（使わなかった回）"}
