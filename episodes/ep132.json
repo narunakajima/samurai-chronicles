@@ -86,7 +86,11 @@
       "narration": "I start with the record. Saito Hajime is born in Edo, in 1844 by most accounts. A family tradition says he fled the city after a fight with a bannerman, but that is a tradition, not a court record, so I hold it loosely. By 1863 he is in Kyoto among the swordsmen of the corps soon called the Shinsengumi, the shogunate's armed patrol. He is about nineteen. In a few years he commands one of its units and teaches swordsmanship to the others. Ikedaya and the street fights I leave aside; the channel has told them, and the man I came for is not in them.",
       "image_prompt": "A narrow Kyoto lane at night in 1864 lined with dark two-storey wooden townhouses with lattice fronts and deep eaves, damp paving stones reflecting the pale light of a low moon and a single paper lantern hanging at a doorway. In the centre stands a lean young swordsman of about twenty (Saito Hajime, 1864), tall and wiry, in three-quarter view, a long narrow face with high cheekbones, a long straight nose, thick dark eyebrows over keen deep-set eyes and a firm thin mouth, clean-shaven; his forehead and crown are NOT shaved, unlike the other men of the time: his full head of black hair is combed straight back from the forehead with no fringe and no loose strands over the face, oiled and tied at the back of the crown in a short neat tail (sohatsu); he wears a dark kimono and hakama under a pale light-blue haori with a white mountain-stripe pattern along the hem, swords at his hip, one hand resting on the hilt, his narrow watchful eyes turned toward the far end of the lane, a thin mist at his feet. Cold blue moonlight with a small warm lantern glow. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, sail, curtain or flag. No blood, no injured or dead people or animals in view.",
       "ken_burns": "zoom_in",
-      "character_ref": "saito_hajime"
+      "character_ref": "saito_hajime",
+      "zoom_anchor": {
+        "x": 0.51,
+        "y": 0.35
+      }
     },
     {
       "scene_id": 4,
@@ -95,7 +99,11 @@
       "narration": "Now the strangest year, 1867, as the record gives it. A rival leader named Ito Kashitaro breaks away from the Shinsengumi, and Saito goes with him. A few months later Saito comes back. Soon afterwards, Ito is killed on a Kyoto street at night. Was Saito a spy sent in by Kondo and Hijikata? That is the usual telling, and it rests mostly on a memoir by Nagakura Shinpachi, written long afterwards. I cannot see into his head. On the Bungo slope a bugle sounds, once, and the police line shifts its feet.",
       "image_prompt": "A long Kyoto street at night in 1867 under a clear cold sky, wet paving shining in the light of two paper lanterns. Two small separate groups of swordsmen in dark kimono and hakama walk away from each other down the street into the dark, one to the left and one to the right, seen from behind. In the middle foreground a single lean man (Saito Hajime, about twenty-three, 1867), taller than the others, his forehead and crown are NOT shaved, unlike the other men of the time: his full head of black hair is combed straight back from the forehead with no fringe and no loose strands over the face, oiled and tied at the back of the crown in a short neat tail (sohatsu) (the other swordsmen have the usual shaved pate and topknot), stands still at the crossroads where the groups part, in three-quarter back view, head turned slightly as if undecided, hand resting at his sword hilt. Low drifting night mist, deep blue shadows, warm lantern glow on the stones. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, sail, curtain or flag. No blood, no injured or dead people or animals in view.",
       "ken_burns": "pan_left",
-      "character_ref": "saito_hajime"
+      "character_ref": "saito_hajime",
+      "zoom_anchor": {
+        "x": 0.52,
+        "y": 0.32
+      }
     },
     {
       "scene_id": 5,
@@ -104,7 +112,11 @@
       "narration": "In January 1868 the Shinsengumi fights at Toba-Fushimi, and the shogun's side loses. The imperial court brands the shogun's men rebels, and the Shinsengumi are driven east and then north, ending at Aizu. Saito goes with them. He is about twenty-four. Within six years the government that hunted him will put him in its uniform. I look down the slope at the dark coats and think about the road that leads from that winter to this hillside.",
       "image_prompt": "A bare winter road at dusk in 1868, a long ragged file of tired men in dark kimono, hakama and straw rain capes, some with muskets slung and swords at their hips, trudging away toward the lower right, heads down. Far behind them on the horizon rises one thick plume of black smoke from burnt-out timber buildings of a town. In the left foreground one lean man (Saito Hajime, about twenty-four, 1868), tall and lean, a long narrow face with high cheekbones, a long straight nose, thick dark eyebrows over keen deep-set eyes and a firm thin mouth, clean-shaven in profile, his forehead and crown are NOT shaved, unlike the other men of the time: his full head of black hair is combed straight back from the forehead with no fringe and no loose strands over the face, oiled and tied at the back of the crown in a short neat tail (sohatsu), in dark travelling clothes and a straw rain cape, walks with his head turned back over his shoulder toward the distant smoke, hand on his sword hilt. Grey winter sky with a band of cold orange light low on the horizon, frozen ruts in the road. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, sail, curtain or flag. No blood, no injured or dead people or animals in view.",
       "ken_burns": "pan_right",
-      "character_ref": "saito_hajime"
+      "character_ref": "saito_hajime",
+      "zoom_anchor": {
+        "x": 0.35,
+        "y": 0.35
+      }
     },
     {
       "scene_id": 6,
@@ -113,7 +125,11 @@
       "narration": "Now Aizu, autumn 1868, from the record. Hijikata Toshizo, wounded earlier in the year, is heading north to join the old shogunate's last fleet, and most of what is left of the Shinsengumi goes with him. Saito does not. The accounts say he stays at Aizu with a handful of men and keeps fighting outside the castle town as it is besieged. No survivor gives me his reasons. I note only what he chose: not the sea, not the fleet, but the domain that had sheltered them. Here in Bungo, I count the men beside me, and many speak with Aizu voices.",
       "image_prompt": "A mountain road forking in autumn 1868 among blazing red maples. On the LEFT fork a column of riders and marching men in dark clothing, small and seen from behind, move away north into pale mist. On the RIGHT fork a small group of five or six men in dark kimono, hakama and straw hats stand still, and in front of them one lean man (Saito Hajime, about twenty-four, 1868), bareheaded, taller than the others, his forehead and crown are NOT shaved, unlike the other men of the time: his full head of black hair is combed straight back from the forehead with no fringe and no loose strands over the face, oiled and tied at the back of the crown in a short neat tail (sohatsu), in three-quarter back view looks after the departing column, hand on his sword hilt. Far below a wide mountain basin with a town of low grey tiled roofs under hills and a layer of morning fog. Soft cold light, falling red leaves. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, sail, curtain or flag. No blood, no injured or dead people or animals in view.",
       "ken_burns": "zoom_out",
-      "character_ref": "saito_hajime"
+      "character_ref": "saito_hajime",
+      "zoom_anchor": {
+        "x": 0.53,
+        "y": 0.42
+      }
     },
     {
       "scene_id": 7,
@@ -137,7 +153,11 @@
       "narration": "I follow the record forward from that autumn. When Aizu falls, the survivors are held under guard, and by one account Saito is among those confined at Takada, in Echigo. In 1870 the defeated Aizu people are moved to a replacement domain, Tonami, in the cold far north of Honshu. The soil is poor and the winters are brutal. As far as I can tell, Saito goes there too, to a village called Gonohe, under yet another name. I read of that wind and find it hard to understand how people branded rebels kept going. Down in Bungo, the policemen are eating cold rice balls, and nobody speaks of it.",
       "image_prompt": "A bleak windswept inland upland near Gonohe in the far north of Honshu in the winter of 1870: low grey cloud over bare hills, frost-bitten fields with patches of old snow, a cluster of plain makeshift timber farm huts with thin thatch, a family and a few men in thick padded clothing and straw boots around a low fire in the foreground, a lean man of about twenty-six (Saito Hajime, 1870) among them in a padded dark coat, tall and gaunt, a long narrow face with high cheekbones, a long straight nose, thick dark eyebrows over keen deep-set eyes and a firm thin mouth, clean-shaven, his forehead and crown are NOT shaved, unlike the other men of the time: his full head of black hair is combed straight back from the forehead with no fringe and no loose strands over the face, oiled and tied at the back of the crown in a short neat tail (sohatsu), seen in three-quarter view, looking out across the bare snowy fields toward the hills. Bitter cold light, thin white breath, wind-bent grass. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, sail, curtain or flag. No blood, no injured or dead people or animals in view.",
       "ken_burns": "pan_left",
-      "character_ref": "saito_hajime"
+      "character_ref": "saito_hajime",
+      "zoom_anchor": {
+        "x": 0.78,
+        "y": 0.35
+      }
     },
     {
       "scene_id": 9,
@@ -146,7 +166,10 @@
       "narration": "Then a quieter entry. In 1874 Saito marries Takagi Tokio, from an Aizu samurai family. A tradition says that Matsudaira Katamori, the former lord of Aizu, himself acted as go-between. Her name is written Tokio, and it sounds just like mine. That is a coincidence, and it has nothing to do with me or my watch; the watch has no opinion about names. I write down only what is on the page: a man who lost his cause chose to build a household among his own people.",
       "image_prompt": "Interior of a modest timber house in 1874, afternoon light falling through paper shoji screens onto woven tatami. A lean man of about thirty (Saito Hajime, 1874), a long narrow face with high cheekbones, a long straight nose, thick dark eyebrows over keen deep-set eyes and a firm thin mouth, clean-shaven, his forehead and crown are NOT shaved, unlike the other men of the time: his full head of black hair is combed straight back from the forehead with no fringe and no loose strands over the face, oiled and tied at the back of the crown in a short neat tail (sohatsu), in a plain dark formal kimono, haori and hakama, kneels formally on one side of a low lacquered table, his steady eyes lowered; opposite him a young woman in a plain dark kimono with her hair in a traditional upswept style kneels with her head slightly bowed; on the table are two plain unadorned cups. At the side an older man in formal dress kneels in profile, face turned away from the viewer. Quiet warm light, perfect stillness, rough wood posts and a plain alcove with a single hanging blank scroll. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, sail, curtain or flag. No blood, no injured or dead people or animals in view.",
       "ken_burns": "zoom_in",
-      "character_ref": "saito_hajime"
+      "character_ref": "saito_hajime",
+      "zoom_anchor": {
+        "multi_person": true
+      }
     },
     {
       "scene_id": 10,
@@ -179,7 +202,11 @@
       "narration": "The order comes at dawn, and the line goes down through the wet grass toward the next valley. The fighting is mostly heard, not seen: a rolling crackle of rifles, shouts that rise and thin out, white puffs along a far treeline where the men of Saigo's army hold the valley. I search the dark coats for Fujita Goro and cannot pick him out. His own service record says that in July a bullet struck him in the right side. I do not see it happen, and it is not today. What I see is tired men walking steadily forward.",
       "image_prompt": "Wide view of a Bungo hillside at dawn in 1877: a loose skirmish line of Tokyo policemen in dark navy Western-style high-collared tunic, trousers and flat-topped cap, rifles at the port, advances downhill through wet tall grass toward a distant dark treeline across a valley. Small white puffs of rifle smoke rise from the far treeline and drift in the mist. In the left foreground one lean man (Saito Hajime, about thirty-three, 1877), taller than the others, his black hair cropped short all round in the early Meiji style (no topknot, no shaved pate) beneath the cap, walks at the head of a group in three-quarter back view, his left hand resting on his sword hilt, face hidden under the cap brim. Blue-grey light with an orange rim on the ridge; no one fallen, no one falling. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, sail, curtain or flag. No blood, no injured or dead people or animals in view.",
       "ken_burns": "zoom_in",
-      "character_ref": "saito_hajime"
+      "character_ref": "saito_hajime",
+      "zoom_anchor": {
+        "x": 0.22,
+        "y": 0.33
+      }
     },
     {
       "scene_id": 13,
@@ -212,7 +239,11 @@
       "narration": "I follow the record forward, because the watch will not. In September 1877 Saigo dies at Shiroyama, and the rebellion ends. Saito goes on serving. By the 1890s, by most accounts, he has left the police and works in a Tokyo museum as a guard, and later as a clerk and accountant at a women's teachers' school. The Kyoto swordsman spends years watching over display cases and keeping ledgers. I cannot see him do it. Of everything in his record, that is the part I find hardest to forget.",
       "image_prompt": "A quiet gallery of the Tokyo education museum in the 1890s: tall glass display cases holding school apparatus, globes, scientific instruments and natural-history specimens, polished wooden floorboards, long window light falling in slanting bars. At the far end of the hall a lean man of about fifty (Saito Hajime, 1890s) in a plain dark jacket and trousers stands upright and still with hands behind his back, in three-quarter view, a tall lean man with a long narrow face, high cheekbones, a long straight nose, thick greying eyebrows over keen deep-set eyes and a firm thin mouth, completely clean-shaven with smooth bare cheeks, upper lip and chin (no stubble, no moustache, no beard), his short-cropped hair gone grey at the temples and thinning slightly on top (no topknot), watching over the room with a calm, keen gaze. Dust motes in the light, deep silence. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, sail, curtain or flag. No blood, no injured or dead people or animals in view.",
       "ken_burns": "pan_right",
-      "character_ref": "saito_hajime"
+      "character_ref": "saito_hajime",
+      "zoom_anchor": {
+        "x": 0.51,
+        "y": 0.28
+      }
     },
     {
       "scene_id": 16,
