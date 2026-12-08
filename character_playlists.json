@@ -1326,5 +1326,25 @@
         "video_id": "7YUvh_QLO7E"
       }
     ]
+  },
+  "basho": {
+    "display_name": "Basho",
+    "playlist_id": null,
+    "episodes": [
+      {
+        "episode_id": "ep133",
+        "video_id": "-ffbU42SjUU"
+      }
+    ]
+  },
+  "sora": {
+    "display_name": "Sora",
+    "playlist_id": null,
+    "episodes": [
+      {
+        "episode_id": "ep133",
+        "video_id": "-ffbU42SjUU"
+      }
+    ]
   }
 }
