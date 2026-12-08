@@ -130,8 +130,12 @@ def cmd_thumb(ep_id: str):
     work.mkdir(parents=True, exist_ok=True)
     sid = promo.get("thumb_scene", 1)
     # 主役（被写体）を、左のコピーと右の Tokio の間（横 60% の位置）に来るように置く
-    bg = cover(Image.open(DRIVE / ep_id / "images" / f"S{sid:02d}.png").convert("RGBA"), TW, TH,
-               anchor=scene_anchor(ep_id, sid), place=(0.60, 0.45), zoom=1.15)
+    src = Image.open(DRIVE / ep_id / "images" / f"S{sid:02d}.png").convert("RGBA")
+    ax, ay = scene_anchor(ep_id, sid)
+    # thumb_flip: 主役が画像の左寄りでコピーに隠れるとき、左右反転して右寄りにする（画に文字がない前提。既定はオフ）
+    if promo.get("thumb_flip"):
+        src, ax = src.transpose(Image.FLIP_LEFT_RIGHT), 1 - ax
+    bg = cover(src, TW, TH, anchor=(ax, ay), place=(0.60, 0.45), zoom=1.15)
 
     # 左側を暗くして、文字を読みやすくする（右側の Tokio と主役の画像は残す）
     grad = Image.new("L", (TW, 1))
