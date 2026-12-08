@@ -571,3 +571,7 @@
 {"ts": "2026-12-09T06:34:10+09:00", "kind": "applied", "agent": "sc-planner", "episode": "ep134", "ids": [], "skipped": ["SC2611-04"], "reason": "STEP 1 のトピック補充向けの改善アクションで、今回は STEP 1.5 の問いゲートのため対象外（ep132・ep133 と同じ扱い）。英語圏の根拠（英語版Wikipedia単独記事・FX『Shōgun』Ochiba のモデル・Samurai Warriors）は question file ②に参考として記載"}
 {"ts": "2026-12-09T06:34:29+09:00", "kind": "call", "agent": "sc-planner", "session": "46d9125a-5f43-41de-bf92-15a55fa11893"}
 {"ts": "2026-12-09T06:34:41+09:00", "kind": "work", "agent": "sc-planner", "episode": "ep134", "step": "1.5", "result": "ok", "retries": 0, "note": "3案（A呼称の出どころ/B三度目は出なかった/C三姉妹）、推しB+A"}
+{"ts": "2026-12-09T06:35:10+09:00", "kind": "call", "agent": "sc-community", "session": "46d9125a-5f43-41de-bf92-15a55fa11893"}
+{"ts": "2026-12-09T06:35:24+09:00", "kind": "work", "agent": "sc-community", "episode": "ep134", "step": "1.5", "result": "ok", "retries": 0, "note": "初見判定 C>B>A"}
+{"ts": "2026-12-09T06:36:46+09:00", "kind": "call", "agent": "sc-manager", "session": "46d9125a-5f43-41de-bf92-15a55fa11893"}
+{"ts": "2026-12-09T06:36:54+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep134", "step": "1.5", "result": "ok", "retries": 0, "note": "B背骨+C入口(Shōgun冒頭)+A結び(淀君・悪女像は死後の書き足し)の合成案を推奨。次点C"}
