@@ -55,6 +55,9 @@ TOKIO_TEXT_MR = 600
 SFX_VOL = 0.45
 OUTRO_DUR = 8.0  # 最後のロゴ（本編のアウトロと同じ尺・見せ方。学習版はロゴのみで、英語の投稿予定の文は入れない）
 LOGO_W = 495  # 330 では小さいとの指摘で1.5倍（2026-10-23）
+# 最後のロゴは学習版チャンネル「英語で聴く日本史」のロゴマーク（2026-12-07 ユーザー決定。本編のロゴは変えない）
+LEARN_LOGO_PATH = Path(__file__).resolve().parent / "channel" / "icon.png"
+OUTRO_BG = "0x0a0a0a"  # アイコンの背景（10,10,10）とそろえ、四角の縁を見せない
 KB_WORKERS = 4  # ケンバーンズの動画を並列で作る数
 # ONE POINT のカード（画面上部の、半透明の黒い板）
 CARD_Y = 90
@@ -608,10 +611,10 @@ def main():
             done.add(wi)
     with_outro = t1 >= total - 0.01  # 最後まで含むときは、ロゴのアウトロを付ける
     if with_outro:
-        outro = work / f"outro_{LOGO_W}.mp4"
+        outro = work / f"outro_learn_{LOGO_W}.mp4"
         if not outro.exists():
-            run(["ffmpeg", "-y", "-f", "lavfi", "-i", f"color=c=0x0a0a0a:size={W}x{H}:rate={FPS}:d={OUTRO_DUR}",
-                 "-i", str(vg.LOGO_PATH), "-filter_complex",
+            run(["ffmpeg", "-y", "-f", "lavfi", "-i", f"color=c={OUTRO_BG}:size={W}x{H}:rate={FPS}:d={OUTRO_DUR}",
+                 "-i", str(LEARN_LOGO_PATH), "-filter_complex",
                  f"[1:v]scale={LOGO_W}:-1,format=rgba[logo];[0:v][logo]overlay=(W-w)/2:(H-h)/2,"
                  f"fade=t=in:st=0:d=1.5,fade=t=out:st={OUTRO_DUR - 1.5}:d=1.5,format=yuv420p[v]",
                  "-map", "[v]", "-t", str(OUTRO_DUR), "-c:v", "libx264", "-crf", "18", "-preset", "veryfast",
