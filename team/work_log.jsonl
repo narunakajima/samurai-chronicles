@@ -568,3 +568,6 @@
 {"ts": "2026-12-08T10:57:47+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep133", "step": "3.6", "result": "ok", "retries": 0, "note": "SC本編 未返信4件すべて見送り（罵倒・ヘイト・AI批判・政治的揶揄）。返信0件"}
 {"ts": "2026-12-08T10:58:10+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep133", "step": "3.7", "result": "ok", "retries": 0, "note": "学習版 予約 2026-12-15 07:00。学習版コメント1件見送り（乃木回の史実評価の批判）"}
 {"ts": "2026-12-08T10:58:19+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep133", "step": "進行", "result": "ok", "retries": 0, "note": "本編〜学習版〜アップロードまで完了。学習版サムネイルで主役が隠れ、thumb_flipを追加して対応"}
+{"ts": "2026-12-09T06:34:10+09:00", "kind": "applied", "agent": "sc-planner", "episode": "ep134", "ids": [], "skipped": ["SC2611-04"], "reason": "STEP 1 のトピック補充向けの改善アクションで、今回は STEP 1.5 の問いゲートのため対象外（ep132・ep133 と同じ扱い）。英語圏の根拠（英語版Wikipedia単独記事・FX『Shōgun』Ochiba のモデル・Samurai Warriors）は question file ②に参考として記載"}
+{"ts": "2026-12-09T06:34:29+09:00", "kind": "call", "agent": "sc-planner", "session": "46d9125a-5f43-41de-bf92-15a55fa11893"}
+{"ts": "2026-12-09T06:34:41+09:00", "kind": "work", "agent": "sc-planner", "episode": "ep134", "step": "1.5", "result": "ok", "retries": 0, "note": "3案（A呼称の出どころ/B三度目は出なかった/C三姉妹）、推しB+A"}
