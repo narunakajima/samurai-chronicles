@@ -594,3 +594,6 @@
 {"ts": "2026-12-09T07:11:55+09:00", "kind": "feedback", "agent": "sc-historian", "episode": "ep134", "source": "manager", "severity": "minor", "text": "ep134 S11・S13 で、1614〜15年の大坂城天守を白壁（1931年復興天守の姿）で描いていた。豊臣期は黒漆塗り・金箔飾りの天守で、ep108 S18 とも食い違う。統合確認で編集長が差し戻し。（STEP 3A で豊臣期天守の色を見落とし）"}
 {"ts": "2026-12-09T07:14:04+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep134", "step": "5C", "result": "retry", "retries": 0, "note": "編集長差し戻しでS11・S13（本編・縦型）を黒い天守に再生成、QA合格"}
 {"ts": "2026-12-09T08:08:56+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep134", "step": "本編確認", "result": "ok", "retries": 0, "note": "本編OK（Muse経由 answer=1）"}
+{"ts": "2026-12-09T08:14:50+09:00", "kind": "applied", "agent": "sc-learn-writer", "episode": "ep134", "ids": ["SC2611-08", "SC2611-09"], "skipped": [], "reason": ""}
+{"ts": "2026-12-09T08:15:17+09:00", "kind": "call", "agent": "sc-learn-writer", "session": "46d9125a-5f43-41de-bf92-15a55fa11893"}
+{"ts": "2026-12-09T08:15:25+09:00", "kind": "work", "agent": "sc-learn-writer", "episode": "ep134", "step": "1", "result": "ok", "retries": 0, "note": "台本・promo。S05 one_point 92字（許容）"}
