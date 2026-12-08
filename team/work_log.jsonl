@@ -560,3 +560,7 @@
 {"ts": "2026-12-08T08:54:38+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep133", "step": "進行", "result": "retry", "retries": 0, "note": "冒頭動画プロンプトの下書きがスタート画像と食い違い、編集長の指摘で修正（SC2611-05・06 適用: 担当呼び出しごとに記録、編集長の呼び出し箇所を先に書き出し）"}
 {"ts": "2026-12-08T08:54:44+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep133", "step": "shared_context", "result": "ok", "retries": 0, "note": "読んだが本編では使わず（learn-end-logo は学習版の工程で使う）"}
 {"ts": "2026-12-08T09:03:56+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep133", "step": "6", "result": "ok", "retries": 0, "note": "本編の完成動画 OK（Muse経由 answer=1）→ /sc-learn を開始"}
+{"ts": "2026-12-08T09:05:06+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep133", "step": "shared_context", "result": "ok", "retries": 0, "note": "learn-end-logo-20261207 を使った: 手順書のみ更新でコード未対応だったのを build_video.py に実装（防げた手戻り: 学習版をSCロゴのまま作る作り直し）"}
+{"ts": "2026-12-08T09:09:04+09:00", "kind": "applied", "agent": "sc-learn-writer", "episode": "ep133", "ids": ["SC2611-08", "SC2611-09"], "skipped": [], "reason": ""}
+{"ts": "2026-12-08T09:09:27+09:00", "kind": "call", "agent": "sc-learn-writer", "session": "46d9125a-5f43-41de-bf92-15a55fa11893"}
+{"ts": "2026-12-08T09:09:34+09:00", "kind": "work", "agent": "sc-learn-writer", "episode": "ep133", "step": "1", "result": "ok", "retries": 0, "note": "128文・display_map 39件・promo（words fail him）"}
