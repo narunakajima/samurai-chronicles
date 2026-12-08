@@ -565,3 +565,6 @@
 {"ts": "2026-12-08T09:09:27+09:00", "kind": "call", "agent": "sc-learn-writer", "session": "46d9125a-5f43-41de-bf92-15a55fa11893"}
 {"ts": "2026-12-08T09:09:34+09:00", "kind": "work", "agent": "sc-learn-writer", "episode": "ep133", "step": "1", "result": "ok", "retries": 0, "note": "128文・display_map 39件・promo（words fail him）"}
 {"ts": "2026-12-08T10:55:36+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep133", "step": "学習版確認", "result": "ok", "retries": 0, "note": "Muse経由 answer=2 upload=yes（re=1796692751.605649）"}
+{"ts": "2026-12-08T10:57:47+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep133", "step": "3.6", "result": "ok", "retries": 0, "note": "SC本編 未返信4件すべて見送り（罵倒・ヘイト・AI批判・政治的揶揄）。返信0件"}
+{"ts": "2026-12-08T10:58:10+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep133", "step": "3.7", "result": "ok", "retries": 0, "note": "学習版 予約 2026-12-15 07:00。学習版コメント1件見送り（乃木回の史実評価の批判）"}
+{"ts": "2026-12-08T10:58:19+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep133", "step": "進行", "result": "ok", "retries": 0, "note": "本編〜学習版〜アップロードまで完了。学習版サムネイルで主役が隠れ、thumb_flipを追加して対応"}
