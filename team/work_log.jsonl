@@ -579,3 +579,7 @@
 {"ts": "2026-12-09T06:42:10+09:00", "kind": "call", "agent": "sc-writer", "session": "46d9125a-5f43-41de-bf92-15a55fa11893"}
 {"ts": "2026-12-09T06:42:16+09:00", "kind": "work", "agent": "sc-writer", "episode": "ep134", "step": "2A", "result": "ok", "retries": 0, "note": ""}
 {"ts": "2026-12-09T06:43:49+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep134", "step": "3C", "result": "ok", "retries": 0, "note": "Freesound 2回とも新曲0件のためライブラリ3曲（ep127-intro/ep101-main/ep103-outro）。ep133と同じ扱い"}
+{"ts": "2026-12-09T06:49:16+09:00", "kind": "call", "agent": "sc-historian", "session": "46d9125a-5f43-41de-bf92-15a55fa11893"}
+{"ts": "2026-12-09T06:49:21+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep134", "step": "3A", "result": "ok", "retries": 0, "note": "❌3件・要修正多数を自動修正"}
+{"ts": "2026-12-09T06:49:26+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep134", "source": "qa", "severity": "major", "text": "3A❌: S03 万福丸の処刑を『誰の命令か諸説』と書いた（信長公記は信長の命と記す）／S04 賤ヶ岳を spring 1583 とした（西暦6月）／S13 堀の埋め立てを夏の陣中のように書いた（冬の陣の和睦後）"}
+{"ts": "2026-12-09T06:50:18+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep134", "step": "3B", "result": "ok", "retries": 0, "note": "THE THIRD CASTLE / The Real Lady Ochiba、Tokio合成"}
