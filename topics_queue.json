@@ -1415,13 +1415,15 @@
     },
     {
       "episode_id": "ep135",
-      "status": "pending",
+      "status": "in_production",
       "title": "He Killed a Teenage Flute Player at Ichi-no-Tani — Then Gave Up the Sword: Kumagai Naozane and Atsumori",
       "era": "Heian",
       "priority": "B",
       "person": "kumagai_naozane",
       "angle": "key_event",
-      "notes": "未登場（敦盛は副）。ep058・ep059（源平）と時期は重なるが、一騎打ちと出家に絞る。『平家物語』の、敦盛を討った悔いから出家したという筋と、『吾妻鏡』の、所領の訴えに敗れて出家したという記述を比べ、どちらか一方を事実として語らない。敦盛の笛（小枝・青葉の笛）は伝承として扱う。若い平家の公達の髪型・装束は image_era=kamakura 相当で確認する。英語圏の根拠: 英語版Wikipedia（Taira no Atsumori / Kumagai Naozane）、The Tale of the Heike 英訳、能 Atsumori。 → 2026-11-25: 補充提案（ヘンリー）を編集長マーカスが採用（制作途中の判断は編集長、2026-11-23ルール）。"
+      "notes": "未登場（敦盛は副）。ep058・ep059（源平）と時期は重なるが、一騎打ちと出家に絞る。『平家物語』の、敦盛を討った悔いから出家したという筋と、『吾妻鏡』の、所領の訴えに敗れて出家したという記述を比べ、どちらか一方を事実として語らない。敦盛の笛（小枝・青葉の笛）は伝承として扱う。若い平家の公達の髪型・装束は image_era=kamakura 相当で確認する。英語圏の根拠: 英語版Wikipedia（Taira no Atsumori / Kumagai Naozane）、The Tale of the Heike 英訳、能 Atsumori。 → 2026-11-25: 補充提案（ヘンリー）を編集長マーカスが採用（制作途中の判断は編集長、2026-11-23ルール）。",
+      "question": "案A主問: 敦盛を討った悔いか、8年後の所領の訴訟か——熊谷直実は本当は何のために刀を捨てたのか（冒頭は案Bの須磨の浜、信長は締め1文。編集長推奨・2026-12-10。episodes/ep135_question.md）",
+      "last_updated": "2026-12-10"
     },
     {
       "episode_id": "ep109",
@@ -1571,6 +1573,6 @@
       "notes_2026-11-09": "2026-10 月次評価（管理担当）の提案3を、ユーザー承認（2026-11-09）のうえ登録。判定対象の8本と比較対象を上記のとおり事前固定。Reporting API の欠損（10/12以降の再認証待ち）で14日窓が復元できない回があり、判定は再認証後。"
     }
   ],
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "total_topics": 139
 }

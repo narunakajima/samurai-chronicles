@@ -611,3 +611,7 @@
 {"ts": "2026-12-10T05:37:28+09:00", "kind": "work", "agent": "sc-community", "episode": "ep135", "step": "1.5", "result": "ok", "retries": 0, "note": "初見判定 A>B>C（A問い＋Bフックの組合せを提案）"}
 {"ts": "2026-12-10T05:38:33+09:00", "kind": "call", "agent": "sc-manager", "session": "c2257425-2ac7-44bf-bc1a-e515fbe50a38"}
 {"ts": "2026-12-10T05:38:40+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep135", "step": "1.5", "result": "ok", "retries": 0, "note": "案A主問（出家の理由は平家物語・吾妻鏡・譲状で割れる）＋案Bの浜を冒頭＋信長は締め1文。誠実さ優先でソフィー案を採用、次点B主問"}
+{"ts": "2026-12-10T05:44:54+09:00", "kind": "applied", "agent": "sc-writer", "episode": "ep135", "ids": ["SC2611-01", "SC2611-02"], "skipped": [], "reason": ""}
+{"ts": "2026-12-10T05:45:13+09:00", "kind": "call", "agent": "sc-writer", "session": "c2257425-2ac7-44bf-bc1a-e515fbe50a38"}
+{"ts": "2026-12-10T05:45:31+09:00", "kind": "work", "agent": "sc-writer", "episode": "ep135", "step": "2A エピソード内容の生成", "result": "ok", "retries": 0, "note": ""}
+{"ts": "2026-12-10T05:45:31+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep135", "step": "2B JSON保存・キュー更新", "result": "ok", "retries": 0, "note": ""}
