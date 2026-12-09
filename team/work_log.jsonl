@@ -623,3 +623,7 @@
 {"ts": "2026-12-10T06:00:56+09:00", "kind": "call", "agent": "sc-historian", "session": "c2257425-2ac7-44bf-bc1a-e515fbe50a38"}
 {"ts": "2026-12-10T06:01:04+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep135", "step": "5-0", "result": "ok", "retries": 0, "note": "熊谷=黒漆大鎧・赤茶革縅・紅母衣・褐(濃紺)直垂・ひげ面、敦盛=萌黄匂・鶴の直垂・鍬形。アンカー熊谷S08/蓮生S14/敦盛S07"}
 {"ts": "2026-12-10T06:01:49+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep135", "step": "3B", "result": "retry", "retries": 0, "note": "5-0の装束決定でサムネ再生成＋Tokioが副題に重なり副題を短縮して再生成（計3回）"}
+{"ts": "2026-12-10T06:48:47+09:00", "kind": "applied", "agent": "sc-art-director", "episode": "ep135", "ids": ["SC2611-03"], "skipped": [], "reason": ""}
+{"ts": "2026-12-10T06:49:14+09:00", "kind": "call", "agent": "sc-art-director", "session": "c2257425-2ac7-44bf-bc1a-e515fbe50a38"}
+{"ts": "2026-12-10T06:49:22+09:00", "kind": "work", "agent": "sc-art-director", "episode": "ep135", "step": "5C", "result": "ok", "retries": 0, "note": "CRITICAL 2件（S04馬の毛色・S05直家が敦盛に酷似）再生成で解消"}
+{"ts": "2026-12-10T06:49:22+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep135", "source": "qa", "severity": "minor", "text": "STEP 5C 作り直し: S04 image_promptで熊谷を grey horse に指定（設定は栗毛・葦毛は敦盛の目印）、S05 直家の装束指定がなく敦盛と同じ萌黄・白粉で描かれた"}
