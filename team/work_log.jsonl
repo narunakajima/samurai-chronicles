@@ -604,3 +604,10 @@
 {"ts": "2026-12-09T10:35:34+09:00", "kind": "work", "agent": "sc-community", "episode": "ep134", "step": "3.6", "result": "ok", "retries": 0, "note": "返信1件・見送り3件"}
 {"ts": "2026-12-09T10:35:34+09:00", "kind": "work", "agent": "sc-community", "episode": "ep134", "step": "3.7", "result": "ok", "retries": 0, "note": "返信1件・見送り1件"}
 {"ts": "2026-12-09T10:35:50+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep134", "step": "進行", "result": "retry", "retries": 0, "note": "S03訳の重複・ショート背景の差し替えで学習版を部分再生成。冒頭動画は5D直後に到着し待機なし"}
+{"ts": "2026-12-10T05:36:15+09:00", "kind": "applied", "agent": "sc-planner", "episode": "ep135", "ids": [], "skipped": ["SC2611-04"], "reason": "STEP 1 の候補補充向けの改善アクションで、今回は STEP 1.5（問いゲート）のため対象外。英語圏の根拠は参考として question.md ②に記載"}
+{"ts": "2026-12-10T05:36:37+09:00", "kind": "call", "agent": "sc-planner", "session": "c2257425-2ac7-44bf-bc1a-e515fbe50a38"}
+{"ts": "2026-12-10T05:36:41+09:00", "kind": "work", "agent": "sc-planner", "episode": "ep135", "step": "1.5", "result": "ok", "retries": 0, "note": "問い3案作成（推し: B背骨＋A芯＋C締め）"}
+{"ts": "2026-12-10T05:37:25+09:00", "kind": "call", "agent": "sc-community", "session": "c2257425-2ac7-44bf-bc1a-e515fbe50a38"}
+{"ts": "2026-12-10T05:37:28+09:00", "kind": "work", "agent": "sc-community", "episode": "ep135", "step": "1.5", "result": "ok", "retries": 0, "note": "初見判定 A>B>C（A問い＋Bフックの組合せを提案）"}
+{"ts": "2026-12-10T05:38:33+09:00", "kind": "call", "agent": "sc-manager", "session": "c2257425-2ac7-44bf-bc1a-e515fbe50a38"}
+{"ts": "2026-12-10T05:38:40+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep135", "step": "1.5", "result": "ok", "retries": 0, "note": "案A主問（出家の理由は平家物語・吾妻鏡・譲状で割れる）＋案Bの浜を冒頭＋信長は締め1文。誠実さ優先でソフィー案を採用、次点B主問"}
