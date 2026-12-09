@@ -619,3 +619,4 @@
 {"ts": "2026-12-10T05:49:53+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep135", "step": "3C", "result": "retry", "retries": 0, "note": "Freesound新規は空振り多数・取得2曲もQA不適（叫び声混入/電子アンビエント）→全役割ライブラリから選定"}
 {"ts": "2026-12-10T05:53:47+09:00", "kind": "call", "agent": "sc-historian", "session": "c2257425-2ac7-44bf-bc1a-e515fbe50a38"}
 {"ts": "2026-12-10T05:53:54+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep135", "step": "3A", "result": "ok", "retries": 0, "note": "❌0・⚠️要修正9（対応済み）・許容8・画像QA7件対応"}
+{"ts": "2026-12-10T05:54:17+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep135", "source": "qa", "severity": "minor", "text": "STEP 3A 要修正: S11 尋問者を頼朝本人に、S12 髻を切ったのは座を立った後で逐電、S16 京都没は吾妻鏡のみ・演出推測を削除、S06 槍→薙刀、S19 橋の位置。画像: S11/S12 平服場面に甲冑句が残存"}
