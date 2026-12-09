@@ -627,3 +627,6 @@
 {"ts": "2026-12-10T06:49:14+09:00", "kind": "call", "agent": "sc-art-director", "session": "c2257425-2ac7-44bf-bc1a-e515fbe50a38"}
 {"ts": "2026-12-10T06:49:22+09:00", "kind": "work", "agent": "sc-art-director", "episode": "ep135", "step": "5C", "result": "ok", "retries": 0, "note": "CRITICAL 2件（S04馬の毛色・S05直家が敦盛に酷似）再生成で解消"}
 {"ts": "2026-12-10T06:49:22+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep135", "source": "qa", "severity": "minor", "text": "STEP 5C 作り直し: S04 image_promptで熊谷を grey horse に指定（設定は栗毛・葦毛は敦盛の目印）、S05 直家の装束指定がなく敦盛と同じ萌黄・白粉で描かれた"}
+{"ts": "2026-12-10T06:51:34+09:00", "kind": "call", "agent": "sc-manager", "session": "c2257425-2ac7-44bf-bc1a-e515fbe50a38"}
+{"ts": "2026-12-10T06:51:42+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep135", "step": "5C", "result": "ok", "retries": 0, "note": "統合確認: 進行可。差し戻しなし。Museプロンプト2か所の修正（Shortsの馬 rear→toss、敦盛の兜の下の烏帽子を明記）"}
+{"ts": "2026-12-10T06:52:22+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep135", "step": "4 Google Driveへ移動", "result": "ok", "retries": 0, "note": ""}
