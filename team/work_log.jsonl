@@ -615,3 +615,7 @@
 {"ts": "2026-12-10T05:45:13+09:00", "kind": "call", "agent": "sc-writer", "session": "c2257425-2ac7-44bf-bc1a-e515fbe50a38"}
 {"ts": "2026-12-10T05:45:31+09:00", "kind": "work", "agent": "sc-writer", "episode": "ep135", "step": "2A エピソード内容の生成", "result": "ok", "retries": 0, "note": ""}
 {"ts": "2026-12-10T05:45:31+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep135", "step": "2B JSON保存・キュー更新", "result": "ok", "retries": 0, "note": ""}
+{"ts": "2026-12-10T05:49:53+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep135", "step": "3B", "result": "ok", "retries": 0, "note": "サムネ1回目で合格（THE BOY OR THE LAWSUIT?）＋Tokio合成glow"}
+{"ts": "2026-12-10T05:49:53+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep135", "step": "3C", "result": "retry", "retries": 0, "note": "Freesound新規は空振り多数・取得2曲もQA不適（叫び声混入/電子アンビエント）→全役割ライブラリから選定"}
+{"ts": "2026-12-10T05:53:47+09:00", "kind": "call", "agent": "sc-historian", "session": "c2257425-2ac7-44bf-bc1a-e515fbe50a38"}
+{"ts": "2026-12-10T05:53:54+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep135", "step": "3A", "result": "ok", "retries": 0, "note": "❌0・⚠️要修正9（対応済み）・許容8・画像QA7件対応"}
