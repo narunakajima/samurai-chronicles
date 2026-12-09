@@ -64,8 +64,7 @@
       "tokio_expression": "neutral",
       "tokio_place": "Suma 1184",
       "zoom_anchor": {
-        "x": 0.3,
-        "y": 0.5
+        "multi_person": true
       },
       "shorts_image_prompt": "Vertical 9:16 composition, low camera at the edge of a sand beach at Suma at pale dawn, early spring 1184, in knee-deep shallows. In the LOWER FOREGROUND Kumagai Naozane (a stocky, broad-shouldered Kanto warrior of about forty-three with a square weathered sun-browned face, heavy dark brows, deep-set tired eyes, a thick rough dark moustache and a short rough dark beard along the jaw, his dark hair gathered into a plain topknot under a soft black cloth eboshi cap, no shaved crown, in a dark-lacquered box-like o-yoroi laced with muted red-brown leather cords (dark brick red, not bright scarlet silk) with large square shoulder guards, over a very dark navy-indigo hitatare robe, a large crimson silk horo cloak fixed to the back of his armour, a tachi at his hip, no horns or crest on any of his gear), his helmet pushed back and hanging by its cords, bears a young rider, Atsumori (a slender youth of about sixteen with a smooth beardless pale face lightly powdered white, fine delicate features, dark hair gathered in a small topknot under a soft black eboshi cap, no shaved crown, in a light green graded-lacing o-yoroi (deep green at the top shading to pale green below) over a white glossed-silk hitatare embroidered with small white cranes, a gold-mounted tachi at his hip, a quiver of arrows fletched with black-and-white banded eagle feathers and a slender bamboo flute in a plain green brocade bag tucked in his belt), down onto his back in the water, one gloved hand at the boy's helmet cords, the dappled grey horse with a gold-rimmed saddle standing aside in the surf. Behind them on the wet sand a loose line of mounted samurai in dark armour comes down the beach at a trot, dust drifting in the cold light, with a line of anchored wooden ships on the grey sea under a huge pale sky. Tense, quiet mood. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, sail, curtain or flag. No blood, no injured or dead people or animals in view."
     },
@@ -106,8 +105,8 @@
       "ken_burns": "pan_left",
       "character_ref": "kumagai_naozane",
       "zoom_anchor": {
-        "x": 0.3,
-        "y": 0.55
+        "x": 0.58,
+        "y": 0.32
       }
     },
     {
@@ -119,8 +118,8 @@
       "ken_burns": "zoom_in",
       "character_ref": "kumagai_naozane",
       "zoom_anchor": {
-        "x": 0.4,
-        "y": 0.55
+        "x": 0.71,
+        "y": 0.32
       }
     },
     {
@@ -147,8 +146,7 @@
       "ken_burns": "pan_right",
       "character_ref": "atsumori",
       "zoom_anchor": {
-        "x": 0.45,
-        "y": 0.5
+        "multi_person": true
       }
     },
     {
@@ -162,8 +160,7 @@
       "tokio_expression": "neutral",
       "tokio_place": "Suma 1184",
       "zoom_anchor": {
-        "x": 0.5,
-        "y": 0.55
+        "multi_person": true
       }
     },
     {
@@ -177,8 +174,8 @@
       "tokio_expression": "moved",
       "tokio_place": "Suma 1184",
       "zoom_anchor": {
-        "x": 0.4,
-        "y": 0.55
+        "x": 0.51,
+        "y": 0.39
       }
     },
     {
@@ -203,8 +200,8 @@
       "ken_burns": "zoom_in",
       "character_ref": "kumagai_naozane",
       "zoom_anchor": {
-        "x": 0.28,
-        "y": 0.6
+        "x": 0.31,
+        "y": 0.45
       }
     },
     {
@@ -216,8 +213,8 @@
       "ken_burns": "zoom_out",
       "character_ref": "kumagai_naozane",
       "zoom_anchor": {
-        "x": 0.35,
-        "y": 0.5
+        "x": 0.43,
+        "y": 0.24
       }
     },
     {
@@ -229,8 +226,8 @@
       "ken_burns": "pan_right",
       "character_ref": "kumagai_naozane",
       "zoom_anchor": {
-        "x": 0.4,
-        "y": 0.5
+        "x": 0.63,
+        "y": 0.38
       }
     },
     {
@@ -242,8 +239,8 @@
       "ken_burns": "zoom_in",
       "character_ref": "kumagai_naozane",
       "zoom_anchor": {
-        "x": 0.62,
-        "y": 0.55
+        "x": 0.73,
+        "y": 0.38
       }
     },
     {
@@ -270,8 +267,8 @@
       "ken_burns": "zoom_out",
       "character_ref": "kumagai_naozane",
       "zoom_anchor": {
-        "x": 0.6,
-        "y": 0.5
+        "x": 0.5,
+        "y": 0.4
       }
     },
     {
@@ -330,7 +327,7 @@
       "tokio_expression": "neutral",
       "tokio_place": "Present",
       "zoom_anchor": {
-        "x": 0.45,
+        "x": 0.6,
         "y": 0.55
       }
     }

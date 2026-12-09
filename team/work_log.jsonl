@@ -630,3 +630,4 @@
 {"ts": "2026-12-10T06:51:34+09:00", "kind": "call", "agent": "sc-manager", "session": "c2257425-2ac7-44bf-bc1a-e515fbe50a38"}
 {"ts": "2026-12-10T06:51:42+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep135", "step": "5C", "result": "ok", "retries": 0, "note": "統合確認: 進行可。差し戻しなし。Museプロンプト2か所の修正（Shortsの馬 rear→toss、敦盛の兜の下の烏帽子を明記）"}
 {"ts": "2026-12-10T06:52:22+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep135", "step": "4 Google Driveへ移動", "result": "ok", "retries": 0, "note": ""}
+{"ts": "2026-12-10T06:54:17+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep135", "step": "5D zoom_anchor書き込み", "result": "ok", "retries": 0, "note": ""}
