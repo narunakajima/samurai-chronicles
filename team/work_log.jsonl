@@ -598,3 +598,4 @@
 {"ts": "2026-12-09T08:15:17+09:00", "kind": "call", "agent": "sc-learn-writer", "session": "46d9125a-5f43-41de-bf92-15a55fa11893"}
 {"ts": "2026-12-09T08:15:25+09:00", "kind": "work", "agent": "sc-learn-writer", "episode": "ep134", "step": "1", "result": "ok", "retries": 0, "note": "台本・promo。S05 one_point 92字（許容）"}
 {"ts": "2026-12-09T08:36:38+09:00", "kind": "feedback", "agent": "sc-learn-writer", "episode": "ep134", "source": "manager", "severity": "minor", "text": "S03訳「北のきたのしょうへ」が地名と重複し、字幕で「北の北ノ庄」になる。TTSも3回とも『北の』を読み飛ばした"}
+{"ts": "2026-12-09T09:34:51+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep134", "step": "shared_context", "result": "ok", "retries": 0, "note": "learn-end-logo-20261207: 実装済みを確認し確認時に目視（使った）"}
