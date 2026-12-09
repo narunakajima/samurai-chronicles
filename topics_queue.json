@@ -1403,14 +1403,15 @@
     },
     {
       "episode_id": "ep134",
-      "status": "in_production",
+      "status": "published",
       "title": "She Escaped Two Falling Castles as a Girl — and Died in the Third: Yodo-dono, the Woman Blamed for the Fall of the Toyotomi",
       "era": "Sengoku/Edo",
       "priority": "A",
       "person": "yodo_dono",
       "angle": "character",
       "notes": "主役では初。ep091（秀頼）・ep015・ep097 と場面が重なるため、軸は『豊臣を滅ぼした悪女』という評価が江戸期の記述でどう作られたかと、本人の選択（小谷・北ノ庄からの脱出、秀頼の母としての大坂での判断）にする。小谷城の落城時に城が焼けたかどうかはエドワードが確認し、題名・本文で断定しない。容姿は ep091 の Yodo-dono と照合する。英語圏の根拠: 英語版Wikipedia、FX『Shōgun』(2024) の Ochiba のモデル、Samurai Warriors。 → 2026-11-25: 補充提案（ヘンリー）を編集長マーカスが採用（制作途中の判断は編集長、2026-11-23ルール）。",
-      "question": "小谷と北ノ庄で二度、落ちる城から連れ出されて生き延びた少女は、なぜ三度目の大坂では城を出なかったのか — 「傲慢な母だったから」という400年来の答えは、彼女の生きた時代の記録にあるのか。"
+      "question": "小谷と北ノ庄で二度、落ちる城から連れ出されて生き延びた少女は、なぜ三度目の大坂では城を出なかったのか — 「傲慢な母だったから」という400年来の答えは、彼女の生きた時代の記録にあるのか。",
+      "last_updated": "2026-12-09"
     },
     {
       "episode_id": "ep135",

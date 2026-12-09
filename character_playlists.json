@@ -1019,11 +1019,15 @@
   },
   "oichi": {
     "display_name": "Oichi",
-    "playlist_id": null,
+    "playlist_id": "PLK8DVkozbi0U",
     "episodes": [
       {
         "episode_id": "ep097",
         "video_id": "DHUwW4TNTEc"
+      },
+      {
+        "episode_id": "ep134",
+        "video_id": "gFrnSm0Un4M"
       }
     ]
   },
@@ -1344,6 +1348,16 @@
       {
         "episode_id": "ep133",
         "video_id": "-ffbU42SjUU"
+      }
+    ]
+  },
+  "yodo_dono": {
+    "display_name": "Yodo Dono",
+    "playlist_id": null,
+    "episodes": [
+      {
+        "episode_id": "ep134",
+        "video_id": "gFrnSm0Un4M"
       }
     ]
   }
