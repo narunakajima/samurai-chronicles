@@ -638,3 +638,4 @@
 {"ts": "2026-12-10T09:24:33+09:00", "kind": "applied", "agent": "sc-learn-writer", "episode": "ep135", "ids": ["SC2611-08", "SC2611-09"], "skipped": [], "reason": ""}
 {"ts": "2026-12-10T09:24:58+09:00", "kind": "call", "agent": "sc-learn-writer", "session": "c2257425-2ac7-44bf-bc1a-e515fbe50a38"}
 {"ts": "2026-12-10T09:25:03+09:00", "kind": "work", "agent": "sc-learn-writer", "episode": "ep135", "step": "1", "result": "ok", "retries": 0, "note": ""}
+{"ts": "2026-12-10T10:56:02+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep135", "step": "学習版確認受領", "result": "ok", "retries": 0, "note": "Muse経由 answer=2 upload=yes video_sha一致。/sc-uploadへ"}
