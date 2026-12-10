@@ -339,5 +339,16 @@
   },
   "opening_video": {
     "shorts": "ep135_opening_shorts.mp4"
+  },
+  "scheduled_at": "2026-12-19 03:00",
+  "youtube_url": "https://youtu.be/FNVrsjKggEg",
+  "shorts_url": "https://youtu.be/Z89C0ZSCRJM",
+  "related_links": {
+    "channel": "SC",
+    "main_id": "FNVrsjKggEg",
+    "main_publish_at": "2026-12-19 03:00",
+    "short_id": "Z89C0ZSCRJM",
+    "short_publish_at": "2026-12-19 03:00",
+    "attach_main_id_to_short": "FNVrsjKggEg"
   }
 }

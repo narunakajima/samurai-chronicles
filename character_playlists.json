@@ -1360,5 +1360,25 @@
         "video_id": "gFrnSm0Un4M"
       }
     ]
+  },
+  "atsumori": {
+    "display_name": "Atsumori",
+    "playlist_id": null,
+    "episodes": [
+      {
+        "episode_id": "ep135",
+        "video_id": "FNVrsjKggEg"
+      }
+    ]
+  },
+  "kumagai_naozane": {
+    "display_name": "Kumagai Naozane",
+    "playlist_id": null,
+    "episodes": [
+      {
+        "episode_id": "ep135",
+        "video_id": "FNVrsjKggEg"
+      }
+    ]
   }
 }
