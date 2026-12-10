@@ -262,6 +262,9 @@ def cmd_short(ep_id: str):
     while _k > 0 and _trs[_k] is None:   # 訳が null の文は、まとまりの先頭の訳を使う
         _k -= 1
     ja_tr = _trs[_k]
+    # promo.short.answer_ja: ショートの字幕だけ短い訳に替える（長い答えの字幕帯が Tokio の頭にかかるのを防ぐ。ep135〜）。本編・音声は変えない
+    if sp.get("answer_ja"):
+        ja_tr = sp["answer_ja"]
     total_min = round(json.loads((BASE_DIR / "build" / ep_id / "timeline.json").read_text())["total"] / 60)
     cta_ja = f"この続きは、{total_min}分の本編で。日本史を聴くだけで、英語耳になります。本編は、関連動画からどうぞ。"
 
