@@ -573,21 +573,41 @@ def update_queue_status(episode_id: str):
 
 def commit_remaining_changes(episode_id: str):
     """
-    アップロード完了は制作フローの区切りとなるため、ep.json の書き戻し・サイト再ビルド
-    (index.html/episodes.html/playlists.html) などリポジトリに残っている変更をまとめて
-    コミット・プッシュする。差分がなければ何もしない。
+    アップロード自身の成果物だけを個別パスでコミット・プッシュする
+    （2026-12-10 変更: 差分全体のスイープ `git add -A` を廃止。案件を閉じる最終コミットと二重にならないため）。
+    対象: episodes/{episode_id}.json、character_playlists.json、
+    index.html / episodes.html / playlists.html。
+    それ以外の変更（team/session_state.json 等）はコミットしない。対象に差分がなければ何もしない。
     """
+    paths = [
+        f"episodes/{episode_id}.json",
+        "character_playlists.json",
+        "index.html",
+        "episodes.html",
+        "playlists.html",
+    ]
+    # 存在するパスのうち、差分のあるものだけを対象にする
+    existing = [p for p in paths if (BASE_DIR / p).exists()]
     status = subprocess.run(
-        ["git", "-C", str(BASE_DIR), "status", "--porcelain"],
+        ["git", "-C", str(BASE_DIR), "status", "--porcelain", "--"] + existing,
         capture_output=True, text=True,
     )
     if not status.stdout.strip():
         return
 
-    subprocess.run(["git", "-C", str(BASE_DIR), "add", "-A"], capture_output=True, text=True)
+    add = subprocess.run(
+        ["git", "-C", str(BASE_DIR), "add", "--"] + existing,
+        capture_output=True, text=True,
+    )
+    if add.returncode != 0:
+        print(f"  警告: git add 失敗: {add.stderr.strip()}")
+        record_warning(f"git add 失敗: {add.stderr.strip()}")
+        return
+    # pathspec 付きコミット: 事前にステージ済みの無関係な変更を巻き込まない
     result = subprocess.run(
         ["git", "-C", str(BASE_DIR), "commit", "-m",
-         f"data: {episode_id} YouTubeアップロード完了 → 制作アセット関連ファイル更新"],
+         f"data: {episode_id} YouTubeアップロード完了 → 制作アセット関連ファイル更新",
+         "--"] + existing,
         capture_output=True, text=True,
     )
     if result.returncode != 0:
