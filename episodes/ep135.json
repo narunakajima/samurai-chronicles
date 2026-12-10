@@ -336,5 +336,8 @@
     "intro": "BGM/ep071-BGM-intro.mp3",
     "main": "BGM/ep091-BGM-main.mp3",
     "outro": "BGM/ep067-BGM-outro.mp3"
+  },
+  "opening_video": {
+    "shorts": "ep135_opening_shorts.mp4"
   }
 }
