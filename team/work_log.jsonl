@@ -634,3 +634,4 @@
 {"ts": "2026-12-10T08:01:25+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep135", "step": "判断待ち受領", "result": "ok", "retries": 0, "note": "Muse経由 answer=B: 冒頭動画なしでSTEP 6"}
 {"ts": "2026-12-10T08:30:54+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep135", "step": "STEP 6", "result": "ok", "retries": 0, "note": ""}
 {"ts": "2026-12-10T09:03:39+09:00", "kind": "feedback", "agent": "sc-coordinator", "episode": "ep135", "source": "user", "severity": "minor", "text": "Muse経由のユーザー確認: Shorts用冒頭動画は交付済みなのに完成Shortsに入っていない。原因: sc_wait_opening.py が2本そろうまで到着判定しない作りで、本編が未着だと片方の到着を検知できない。B案受領時に進行担当がマイドライブ直下を確認しなかった。対応: Shortsのみ冒頭動画入りで作り直し"}
+{"ts": "2026-12-10T09:18:48+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep135", "step": "本編確認受領", "result": "ok", "retries": 0, "note": "Muse経由 answer=1(OK)。学習版へ"}
