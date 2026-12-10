@@ -639,3 +639,6 @@
 {"ts": "2026-12-10T09:24:58+09:00", "kind": "call", "agent": "sc-learn-writer", "session": "c2257425-2ac7-44bf-bc1a-e515fbe50a38"}
 {"ts": "2026-12-10T09:25:03+09:00", "kind": "work", "agent": "sc-learn-writer", "episode": "ep135", "step": "1", "result": "ok", "retries": 0, "note": ""}
 {"ts": "2026-12-10T10:56:02+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep135", "step": "学習版確認受領", "result": "ok", "retries": 0, "note": "Muse経由 answer=2 upload=yes video_sha一致。/sc-uploadへ"}
+{"ts": "2026-12-10T10:58:46+09:00", "kind": "call", "agent": "sc-community", "session": "c2257425-2ac7-44bf-bc1a-e515fbe50a38"}
+{"ts": "2026-12-10T10:58:52+09:00", "kind": "work", "agent": "sc-community", "episode": "ep135", "step": "3.6", "result": "ok", "retries": 0, "note": "返信0件・見送り3件（ヘイト/敵対/政治）"}
+{"ts": "2026-12-10T10:58:52+09:00", "kind": "work", "agent": "sc-community", "episode": "ep135", "step": "3.7", "result": "ok", "retries": 0, "note": "返信0件・見送り1件（論争的な人物評価）"}
