@@ -209,19 +209,21 @@ Muse 側の自動設定が ep120（本編・学習版）で2回成功し、停�
 
 ## STEP 4 — コミット・プッシュ確認（2026-07-29〜: 自動化済み）
 
-`sc_sns_up.py` は `run()` の末尾（サイト再ビルド後）で `commit_remaining_changes()` を実行し、
-`git status --porcelain` に差分があれば（`episodes/ep{NNN}.json` の更新、`character_playlists.json`、
-`index.html`/`episodes.html`/`playlists.html` の再ビルド分など）自動でまとめてコミット・pushする。
-そのため STEP 2 のアップロード実行が成功していれば、このステップで手動コミットする必要は
-通常ない（lamp-whisper の `sns_up.py` に実装済みの同等の仕組みを移植したもの）。
+`sc_sns_up.py` は `run()` の末尾（サイト再ビルド後）で、アップロード自身の成果物
+（`episodes/ep{NNN}.json` の更新、`character_playlists.json`、`index.html`/`episodes.html`/
+`playlists.html` の再ビルド分）だけを個別パスでコミット・pushする（2026-12-10〜。無関係な
+残変更のスイープは廃止し、案件を閉じるときの最終コミットと二重にしない）。それ以外の変更
+（`team/session_state.json` 等）は、案件を閉じるときの最終コミット（「案件を閉じる」参照）で
+まとめてコミットする。そのため STEP 2 のアップロード実行が成功していれば、このステップで
+手動コミットする必要は通常ない。
 
-STEP 3 の完了報告後、念のため `git status` で作業ツリーがクリーンか確認する：
+STEP 3 の完了報告後、念のため `git status` でアップロード成果物にコミット漏れがないか確認する（`team/session_state.json` 等の差分は、案件を閉じるときの最終コミットで処理するので対象外）：
 
 ```bash
 git status --short
 ```
 
-**差分が残っている場合のみ**（自動コミットが何らかの理由で走らなかった場合のフォールバック）、
+**成果物に差分が残っている場合のみ**（自動コミットが何らかの理由で走らなかった場合のフォールバック）、
 手動でコミット・pushする：
 
 ```bash
@@ -243,6 +245,8 @@ git push
 
 
 **案件を閉じる（2026-11-19、3プロジェクト共通）:** STEP 4 まで終わったら、`python3 sc_report.py done --case ep{NNN}` を実行し、出力の1行（`event=done`、本文に本編・学習版の URL・公開日時を書く）を #cc-reports の案件スレッドに投稿する。これで Stop フック（`sc_stop_check.py`）の監視が外れる。
+
+**閉じた後の最終コミット（2026-12-10〜、必須）:** `sc_report.py done` 自身が `team/session_state.json` を最後に書き換えるため、STEP 4 のクリーン確認より後に必ず差分が残る。done の投稿まで終わったら、残っている変更をすべて `git add -A` → `commit` → `push` し、`git status --short` が空（作業ツリーがクリーン）であることを確認してから案件を終える。未コミットの変更が残っていると無人実行のポーラーが着手を見送る（2026-12-10、LW117 の session_state.json の残りが発端。3プロジェクト共通の対策）。
 
 ## 自動処理: キャラクタープレイリスト管理
 
