@@ -30,7 +30,9 @@ topics_queue.json から次のトピックを選び、動画生成まで一気�
 3. プロセスが exit 0 で終わったら、結果ファイル `/tmp/lw-approval/<案件ID>-<re>.json` を読み、`answer`（`upload=yes` の有無を含む）を従来の「Muse 経由の承認」として取り込んで再開し、受領を #cc-reports に投稿する
 4. exit 3（タイムアウト）になったら、判断待ちのまま停止する（従来どおり、ユーザーの入力やステップ報告時の確認で取り込む）
 5. exit 4（2026-11-23〜、調査2026-11-23-001を受けた改修）になったら、結果ファイル `/tmp/lw-approval/<案件ID>-<re>.mismatch.json`（種別 mismatch）または `/tmp/lw-approval/<案件ID>-<re>.progress_request.json`（種別 progress_request）を最初に Read する。mismatch のときは、承認として取り込まず、検知した承認の内容と「re が一致しないため承認として扱えない」旨を #cc-reports に投稿して Muse の再送を待つ。progress_request のときは、現在の進捗を #cc-reports に1行で投稿する。どちらの場合も、同じ投稿を再検知しないよう `--since <検知した投稿のts>`（結果ファイルの `ts` が検知した投稿の ts）を付けて監視を張り直す
-6. 承認カードは引き続き使わない。この待機は「ステップ報告時と作業再開時に確認する」取り込みの置き換えではなく、追加の経路である
+6. **連絡（`event=note` など）も拾う（2026-12-11〜、なるさんの決定。LW・SC・KL共通）:** 同じ案件（または case の無い同じプロジェクト）の `to=session` 宛ての投稿は、承認・進捗の問い合わせ以外も exit 4 で起こす（結果ファイルは `….note.json`、種別 note）。Read して内容を取り込み、受領を #cc-reports に投稿し、`--since` を付けて張り直す
+7. **`--re` を省略すると連絡待ちモード**（結果ファイルは `/tmp/lw-approval/<案件ID>-inbox.*`。user_approval も承認にせず mismatch で起こすので、どの判断への回答かは自分で照合する）。**承認を取り込んだ後と、作業報告（`step_done`）の `needs_user` でなるさんに何かを尋ねたときは、必ずこのモードで監視を起動する**（2026-12-11、KL kl068 で承認後に監視が終わり、質問への回答と進捗の問い合わせを約2時間見落としたため）: `python3 -I /Users/claude/lamp-whisper/tools/approval-watch.py watch --project SC --case <案件ID> --thread-ts <start投稿のts>`
+8. 承認カードは引き続き使わない。この待機は「ステップ報告時と作業再開時に確認する」取り込みの置き換えではなく、追加の経路である
 
 **承認待ちの強化（2026-11-19、KL kl059 の再発防止策を3プロジェクト共通化）:**
 - **完了通知を受けたら、他の作業より先に結果ファイルを Read する（2026-11-19、KL kl059 で承認の取り込みが約1.5時間遅れた。監視は承認を検知していたが、結果ファイルを読まなかった）。** 完了通知そのものには承認の中身が入っていない。読んだら `python3 sc_report.py consumed --case ep{NNN}` を実行する
