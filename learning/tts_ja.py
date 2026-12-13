@@ -43,6 +43,12 @@ def _call(text: str, style: str) -> bytes:
                                  headers={"Content-Type": "application/json"}, method="POST")
     with urllib.request.urlopen(req, timeout=120) as resp:
         data = json.loads(resp.read())
+    try:  # 費用記録（H1。2026-12-14 追加。記録失敗で生成を止めない）
+        sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+        import sc_cost
+        sc_cost.record_call(TTS_MODEL, data.get("usageMetadata"), step="learn_tts")
+    except Exception:  # noqa: BLE001
+        pass
     for part in (data.get("candidates") or [{}])[0].get("content", {}).get("parts") or []:
         inline = part.get("inlineData")
         if inline and inline.get("data"):

@@ -23,7 +23,13 @@ def ask(audio_path: Path, question: str) -> str:
         req = urllib.request.Request(URL.format(model=model, key=API_KEY), data=json.dumps(body).encode(),
                                      headers={"Content-Type": "application/json"}, method="POST")
         with urllib.request.urlopen(req, timeout=120) as resp:
-            return json.loads(resp.read())
+            out = json.loads(resp.read())
+        try:  # 費用記録（H1。2026-12-14 追加。記録失敗で確認を止めない）
+            import sc_cost
+            sc_cost.record_call(model, out.get("usageMetadata"), step="learn_audio_check")
+        except Exception:  # noqa: BLE001
+            pass
+        return out
 
     for attempt in range(3):   # まれに候補なしの空の応答が返る（ep115）。数回やり直し、それでも空なら空文字にする
         out = gm.run_with_fallback(_post)   # モデル不存在(404)のときだけ次の候補へ
