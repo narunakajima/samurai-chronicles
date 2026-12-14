@@ -698,3 +698,4 @@
 {"ts": "2026-12-14T16:27:41+09:00", "kind": "work", "agent": "sc-learn-writer", "episode": "ep136", "step": "1", "result": "ok", "retries": 0, "note": "学習版台本。20シーン、訳の数一致、intro 359字。メインが全文を読んで修正なし"}
 {"ts": "2026-12-14T16:48:44+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep136", "step": "学習版 読みの確認", "result": "retry", "retries": 2, "note": "固有名詞39か所を聞き取りで照合。矢→いや、版→ばん、高麗→こうだい、助国→すけくん、『言い』の抜けを、言い回しの変更で解消"}
 {"ts": "2026-12-14T17:34:04+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep136", "step": "学習版 動画・サムネイル・ショート", "result": "ok", "retries": 0, "note": "動画54分41秒、ショート47秒。コマの目視で問題なし"}
+{"ts": "2026-12-14T17:58:42+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep136", "step": "学習版の確認", "result": "ok", "retries": 0, "note": "Muse経由の承認（ts=1797238654.796339、answer=OK、続けてアップロードまで、upload=yes、video_sha一致）。直しの指摘なし"}
