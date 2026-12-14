@@ -75,7 +75,13 @@ def build_metadata(ep_id: str) -> dict:
     title_ja = lesson["title_ja"]
     minutes = round(tl["total"] / 60)
     title = f"【英語で聴く日本史】{title_ja}｜日本史を聴くだけで英語耳に"
-    ch = "\n".join(f"{mmss(t)} {name}" for t, name in chapters(tl))
+    # 章の名前はナレーション用のかな書きなので、字幕と同じく台本の display_map で漢字に戻す（2026-12-14。ep136 で「つしま」が残った）
+    dmap = lesson.get("display_map", {})
+    def to_display(text: str) -> str:
+        for kana in sorted(dmap, key=len, reverse=True):
+            text = text.replace(kana, dmap[kana])
+        return text
+    ch = "\n".join(f"{mmss(t)} {to_display(name)}" for t, name in chapters(tl))
     en_url = ep.get("youtube_url", "")
     desc = (
         "日本史を聴くだけで、英語耳に。\n"
