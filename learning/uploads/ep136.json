@@ -1,3 +1,17 @@
 {
- "approved": true
+ "approved": true,
+ "main_id": "F6pg68LR8Pc",
+ "thumb_set": true,
+ "short_id": "OWuOnEiqgTg",
+ "publish_at": "2026-12-22 07:00",
+ "now": false,
+ "related_video_set": false,
+ "related_links": {
+  "channel": "learning",
+  "main_id": "F6pg68LR8Pc",
+  "main_publish_at": "2026-12-22 07:00",
+  "short_id": "OWuOnEiqgTg",
+  "short_publish_at": "2026-12-22 07:00",
+  "attach_main_id_to_short": "F6pg68LR8Pc"
+ }
 }

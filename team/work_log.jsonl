@@ -699,3 +699,8 @@
 {"ts": "2026-12-14T16:48:44+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep136", "step": "学習版 読みの確認", "result": "retry", "retries": 2, "note": "固有名詞39か所を聞き取りで照合。矢→いや、版→ばん、高麗→こうだい、助国→すけくん、『言い』の抜けを、言い回しの変更で解消"}
 {"ts": "2026-12-14T17:34:04+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep136", "step": "学習版 動画・サムネイル・ショート", "result": "ok", "retries": 0, "note": "動画54分41秒、ショート47秒。コマの目視で問題なし"}
 {"ts": "2026-12-14T17:58:42+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep136", "step": "学習版の確認", "result": "ok", "retries": 0, "note": "Muse経由の承認（ts=1797238654.796339、answer=OK、続けてアップロードまで、upload=yes、video_sha一致）。直しの指摘なし"}
+{"ts": "2026-12-14T18:01:41+09:00", "kind": "call", "agent": "sc-community", "session": "c2d7509f-eb06-45b7-9868-265f2a40213e"}
+{"ts": "2026-12-14T18:01:50+09:00", "kind": "work", "agent": "sc-community", "episode": "ep136", "step": "3.6", "result": "ok", "retries": 0, "note": "返信0件・見送り3件（ヘイト/敵対/政治。前回と同じ3件）"}
+{"ts": "2026-12-14T18:01:51+09:00", "kind": "work", "agent": "sc-community", "episode": "ep136", "step": "3.7", "result": "ok", "retries": 0, "note": "返信1件・見送り1件（論争的な人物評価）"}
+{"ts": "2026-12-14T18:02:05+09:00", "kind": "applied", "agent": "sc-coordinator", "episode": "ep136", "ids": ["SC2612-06"], "skipped": [], "reason": ""}
+{"ts": "2026-12-14T18:02:05+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep136", "step": "進行", "result": "ok", "retries": 0, "note": "SC 12-22 03:00・学習版 07:00 に予約。完成動画・学習版とも直しの指摘なし。呼び出し13回はすべて記録あり。audit ⚠0"}
