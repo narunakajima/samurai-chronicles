@@ -721,3 +721,6 @@
 {"ts": "2026-12-15T07:56:33+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep137", "step": "5-0", "result": "ok", "retries": 0, "note": "右目に小さな黒い眼帯。金の柱は横木2本"}
 {"ts": "2026-12-15T07:57:36+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep137", "source": "qa", "severity": "major", "text": "3A の❌: S08 で別々の日付の宗是書状2通を1通にまとめ、'drunk' を26日の手紙の言葉にした（28日の別の手紙）。S14 で2月9日にまだ普請中の屋敷の前を Tokio が歩いた。S13 の五郡を戦で得た土地とした（信夫・小手は以前からの領地）"}
 {"ts": "2026-12-15T07:57:36+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep137", "source": "qa", "severity": "minor", "text": "3A の❌: Wako Soze→Waku Soze、S04 'in two hard years'→会津の攻略は前年、S03 'dressed for death' が白装束の言い換えになっていた（申し送りで禁止）"}
+{"ts": "2026-12-15T08:04:56+09:00", "kind": "call", "agent": "sc-art-director", "session": "6c4479e8-d13a-4965-8dcd-9fc38dacc330"}
+{"ts": "2026-12-15T08:05:33+09:00", "kind": "work", "agent": "sc-art-director", "episode": "ep137", "step": "5B", "result": "ok", "retries": 0, "note": "基準画像 S13・サムネイルを修正（眼帯の左右は顔の参照画像で安定）。S06・S10 も作成"}
+{"ts": "2026-12-15T08:06:25+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep137", "step": "5A", "result": "ok", "retries": 0, "note": "TTS 22本。Whisper で全シーン照合、Date=ダテ・Waku Soze・Iwatesawa・Sen no Rikyu の読みを Gemini で確認"}
