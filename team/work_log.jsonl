@@ -712,3 +712,6 @@
 {"ts": "2026-12-15T07:36:33+09:00", "kind": "call", "agent": "sc-manager", "session": "6c4479e8-d13a-4965-8dcd-9fc38dacc330"}
 {"ts": "2026-12-15T07:36:55+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep137", "step": "1.5", "result": "ok", "retries": 0, "note": "案Bを推奨（次点A、作り直しなし）。同時代の書状で背骨が立ち、ヘンリー・ソフィーとも1位。予想: 14日CTRが同月の自己除外中央値以上＝はい（隻眼・金の十字架・生死が題名とサムネイルで伝わる）／14日インプレッションが同月中央値以上＝はい・確信弱い（11月は名の通った人物が上位。政宗4回目とホーム露出減が逆風）"}
 {"ts": "2026-12-15T07:36:55+09:00", "kind": "applied", "agent": "sc-manager", "episode": "ep137", "ids": ["SC2612-07"], "skipped": [], "reason": ""}
+{"ts": "2026-12-15T07:44:36+09:00", "kind": "applied", "agent": "sc-writer", "episode": "ep137", "ids": ["SC2611-01", "SC2612-01"], "skipped": [], "reason": ""}
+{"ts": "2026-12-15T07:45:05+09:00", "kind": "call", "agent": "sc-writer", "session": "6c4479e8-d13a-4965-8dcd-9fc38dacc330"}
+{"ts": "2026-12-15T07:45:13+09:00", "kind": "work", "agent": "sc-writer", "episode": "ep137", "step": "2A", "result": "ok", "retries": 0, "note": "20シーン・S01 40語・約1900語。characters/date_masamune.txt 新規作成"}

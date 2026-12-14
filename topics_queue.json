@@ -1450,14 +1450,16 @@
     },
     {
       "episode_id": "ep137",
-      "status": "pending",
+      "status": "in_production",
       "title": "He Arrived Carrying a Golden Cross for His Own Crucifixion: Date Masamune's Second Gamble Against Hideyoshi",
       "era": "Sengoku",
       "priority": "A",
       "person": "date_masamune",
       "angle": "character",
       "notes": "政宗4回目。ep007（概観）・ep018（17歳の覚醒。小田原の白装束の遅参に1文触れ済み）・ep043（遣欧使節）とは別に、小田原翌年の葛西大崎一揆（1590〜91）に絞る。蒲生氏郷に扇動を訴えられ、密書に対し「本物の花押の鶺鴒の目には針の穴がある」と言い逃れ、金の磔柱を担がせて上洛したとされる場面が軸。鶺鴒の針穴・金の磔柱は後世の記録による伝承として扱う。扇動の根拠（氏郷に渡ったとされる密書）はエドワードが確度を確かめてから断定の強さを決める。結末（領地削減・岩出山への国替え）を賭けの代償として必ず描く。白装束は導入1文のみで ep018 と重ねない。英語圏の根拠: 英語版Wikipedia単独記事、Samurai Warriors・Sengoku Basara・Nioh、別名 One-Eyed Dragon。 → 2026-12-07: 補充提案（ヘンリー）を編集長マーカスが採用（制作途中の判断は編集長、2026-11-23ルール）。",
-      "last_updated": "2026-12-07"
+      "last_updated": "2026-12-15",
+      "question": "反乱を操ったと疑われた伊達政宗は、命を助けられた。それなのに、なぜ年内に故郷を失い、その反乱の土地を与えられたのか。それは褒美だったのか、罰だったのか。",
+      "question_en": "Accused of secretly backing a rebellion, Date Masamune was spared. So why, before the year was out, had Hideyoshi taken his homeland and given him the rebels' land instead? Was it a reward, or a punishment?"
     },
     {
       "episode_id": "ep139",
