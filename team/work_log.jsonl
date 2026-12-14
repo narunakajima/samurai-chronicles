@@ -688,3 +688,7 @@
 {"ts": "2026-12-14T11:19:48+09:00", "kind": "call", "agent": "sc-manager", "session": "c2d7509f-eb06-45b7-9868-265f2a40213e"}
 {"ts": "2026-12-14T11:22:25+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep136", "step": "冒頭動画の採否", "result": "ok", "retries": 0, "note": "2本とも採用。本編のしころの文字状の光点は進行担当が手元で除去。カメラの回り込み・Shorts のマント・船の近さは許容"}
 {"ts": "2026-12-14T11:51:33+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep136", "step": "6", "result": "ok", "retries": 0, "note": "本編 679.6秒・Shorts 18秒・字幕173。Tokio の表情と左右、冒頭動画から静止画へのつなぎ、ロゴをコマで目視。終盤BGMの大きさは ep135 と同程度（測定）。通しの試聴はしていない"}
+{"ts": "2026-12-14T11:52:12+09:00", "kind": "applied", "agent": "sc-manager", "episode": "ep133", "ids": ["SC2611-07"], "skipped": [], "reason": ""}
+{"ts": "2026-12-14T11:52:12+09:00", "kind": "applied", "agent": "sc-manager", "episode": "ep134", "ids": ["SC2611-07"], "skipped": [], "reason": ""}
+{"ts": "2026-12-14T11:52:12+09:00", "kind": "applied", "agent": "sc-manager", "episode": "ep135", "ids": [], "skipped": ["SC2611-07"], "reason": "統合確認は進行可で、作り直し・差し戻しが無い（2026-12-14 に作業記録から後追いで記入）"}
+{"ts": "2026-12-14T11:52:12+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep136", "step": "shared_context", "result": "ok", "retries": 0, "note": "D-2612-01: 共有コンテキストは読んだが、ep136 の本編制作では判断待ち・手戻りを防いだ場面なし（読んだが使わなかった回）"}
