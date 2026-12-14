@@ -687,3 +687,4 @@
 {"ts": "2026-12-14T11:19:18+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep136", "step": "wait", "result": "ok", "retries": 0, "note": "冒頭動画の到着 11:17（Drive）、気づいた時刻 11:17（見張りの完了通知）。Muse の連絡 11:17 も取り込み"}
 {"ts": "2026-12-14T11:19:48+09:00", "kind": "call", "agent": "sc-manager", "session": "c2d7509f-eb06-45b7-9868-265f2a40213e"}
 {"ts": "2026-12-14T11:22:25+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep136", "step": "冒頭動画の採否", "result": "ok", "retries": 0, "note": "2本とも採用。本編のしころの文字状の光点は進行担当が手元で除去。カメラの回り込み・Shorts のマント・船の近さは許容"}
+{"ts": "2026-12-14T11:51:33+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep136", "step": "6", "result": "ok", "retries": 0, "note": "本編 679.6秒・Shorts 18秒・字幕173。Tokio の表情と左右、冒頭動画から静止画へのつなぎ、ロゴをコマで目視。終盤BGMの大きさは ep135 と同程度（測定）。通しの試聴はしていない"}
