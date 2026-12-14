@@ -693,3 +693,6 @@
 {"ts": "2026-12-14T11:52:12+09:00", "kind": "applied", "agent": "sc-manager", "episode": "ep135", "ids": [], "skipped": ["SC2611-07"], "reason": "統合確認は進行可で、作り直し・差し戻しが無い（2026-12-14 に作業記録から後追いで記入）"}
 {"ts": "2026-12-14T11:52:12+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep136", "step": "shared_context", "result": "ok", "retries": 0, "note": "D-2612-01: 共有コンテキストは読んだが、ep136 の本編制作では判断待ち・手戻りを防いだ場面なし（読んだが使わなかった回）"}
 {"ts": "2026-12-14T16:22:16+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep136", "step": "完成動画の確認", "result": "ok", "retries": 0, "note": "なるさんがチャットで本編・Shorts・サムネイルをOK（原文: ok）。直しの指摘なし。アップロードの承認は含まない"}
+{"ts": "2026-12-14T16:27:26+09:00", "kind": "call", "agent": "sc-learn-writer", "session": "c2d7509f-eb06-45b7-9868-265f2a40213e"}
+{"ts": "2026-12-14T16:27:33+09:00", "kind": "applied", "agent": "sc-learn-writer", "episode": "ep136", "ids": ["SC2611-08", "SC2611-09"], "skipped": [], "reason": ""}
+{"ts": "2026-12-14T16:27:41+09:00", "kind": "work", "agent": "sc-learn-writer", "episode": "ep136", "step": "1", "result": "ok", "retries": 0, "note": "学習版台本。20シーン、訳の数一致、intro 359字。メインが全文を読んで修正なし"}
