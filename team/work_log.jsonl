@@ -659,3 +659,8 @@
 {"ts": "2026-12-14T10:24:36+09:00", "kind": "applied", "agent": "sc-writer", "episode": "ep136", "ids": ["SC2611-01", "SC2612-01"], "skipped": [], "reason": ""}
 {"ts": "2026-12-14T10:25:09+09:00", "kind": "call", "agent": "sc-writer", "session": "c2d7509f-eb06-45b7-9868-265f2a40213e"}
 {"ts": "2026-12-14T10:25:34+09:00", "kind": "work", "agent": "sc-writer", "episode": "ep136", "step": "2A/2B 台本JSON生成・保存", "result": "ok", "retries": 0, "note": ""}
+{"ts": "2026-12-14T10:31:05+09:00", "kind": "applied", "agent": "sc-historian", "episode": "ep136", "ids": ["SC2612-02", "SC2612-03"], "skipped": [], "reason": ""}
+{"ts": "2026-12-14T10:31:34+09:00", "kind": "call", "agent": "sc-historian", "session": "c2d7509f-eb06-45b7-9868-265f2a40213e"}
+{"ts": "2026-12-14T10:31:52+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep136", "step": "3A", "result": "ok", "retries": 0, "note": "❌1・⚠️要修正7（対応済み）。通訳は甲種にもあり残す。画像QA5件対応"}
+{"ts": "2026-12-14T10:31:52+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep136", "source": "qa", "severity": "minor", "text": "STEP 3A ❌ S18: 日蓮書状の時期を In the following spring と書いた（旧暦5月8日=西暦6月初め）→ Early the next summer"}
+{"ts": "2026-12-14T10:31:52+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep136", "source": "qa", "severity": "minor", "text": "STEP 3A 要修正: S13「答えは矢」を本編で見せていない（S19の前提）、地名Asachiは読み不明、S14 戦死者12人を household と断定、S15 使者の名は伝本で異なる、S04/S10/S16 の言い回し。画像: 郎等の槍→薙刀、庶民の露頭→烏帽子、S10 徒歩と騎乗の混在"}
