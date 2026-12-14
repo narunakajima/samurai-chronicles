@@ -658,3 +658,4 @@
 {"ts": "2026-12-14T10:17:43+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep136", "step": "1.5", "result": "ok", "retries": 0, "note": "案B（主問を1つに絞る: 何をするためにあの浜へ降りて行ったのか）。次点A。予想: 14日CTRが同月の自己除外中央値以上=はい／14日インプレッションが同月中央値以上=いいえ"}
 {"ts": "2026-12-14T10:24:36+09:00", "kind": "applied", "agent": "sc-writer", "episode": "ep136", "ids": ["SC2611-01", "SC2612-01"], "skipped": [], "reason": ""}
 {"ts": "2026-12-14T10:25:09+09:00", "kind": "call", "agent": "sc-writer", "session": "c2d7509f-eb06-45b7-9868-265f2a40213e"}
+{"ts": "2026-12-14T10:25:34+09:00", "kind": "work", "agent": "sc-writer", "episode": "ep136", "step": "2A/2B 台本JSON生成・保存", "result": "ok", "retries": 0, "note": ""}
