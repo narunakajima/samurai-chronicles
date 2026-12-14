@@ -667,3 +667,5 @@
 {"ts": "2026-12-14T10:37:23+09:00", "kind": "applied", "agent": "sc-historian", "episode": "ep136", "ids": [], "skipped": ["SC2612-02", "SC2612-03"], "reason": "STEP 5-0（風体リサーチ）のため対象外。どちらも STEP 3A の確認書で行うアクション"}
 {"ts": "2026-12-14T10:37:46+09:00", "kind": "call", "agent": "sc-historian", "session": "c2d7509f-eb06-45b7-9868-265f2a40213e"}
 {"ts": "2026-12-14T10:37:57+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep136", "step": "5-0", "result": "ok", "retries": 0, "note": "白い豊かなひげ・細い金の鍬形・濃紺縅大鎧・淡い葦毛。アンカー S10/S05"}
+{"ts": "2026-12-14T10:40:05+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep136", "step": "3B", "result": "retry", "retries": 0, "note": "5-0の後に生成。1回目は鍬形の先切れ・副題が小さく再生成、2回目採用（80 VS THE MONGOLS）"}
+{"ts": "2026-12-14T10:40:05+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep136", "step": "3C", "result": "ok", "retries": 0, "note": "Freesound 1回0件→ライブラリ（ep088-intro/ep095-main/ep055）。final_check 3曲採用"}
