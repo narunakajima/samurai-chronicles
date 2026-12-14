@@ -1380,5 +1380,15 @@
         "video_id": "FNVrsjKggEg"
       }
     ]
+  },
+  "so_sukekuni": {
+    "display_name": "So Sukekuni",
+    "playlist_id": null,
+    "episodes": [
+      {
+        "episode_id": "ep136",
+        "video_id": "het1xyraXws"
+      }
+    ]
   }
 }
