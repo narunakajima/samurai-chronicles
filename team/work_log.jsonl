@@ -704,3 +704,5 @@
 {"ts": "2026-12-14T18:01:51+09:00", "kind": "work", "agent": "sc-community", "episode": "ep136", "step": "3.7", "result": "ok", "retries": 0, "note": "返信1件・見送り1件（論争的な人物評価）"}
 {"ts": "2026-12-14T18:02:05+09:00", "kind": "applied", "agent": "sc-coordinator", "episode": "ep136", "ids": ["SC2612-06"], "skipped": [], "reason": ""}
 {"ts": "2026-12-14T18:02:05+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep136", "step": "進行", "result": "ok", "retries": 0, "note": "SC 12-22 03:00・学習版 07:00 に予約。完成動画・学習版とも直しの指摘なし。呼び出し13回はすべて記録あり。audit ⚠0"}
+{"ts": "2026-12-15T07:33:01+09:00", "kind": "call", "agent": "sc-planner", "session": "6c4479e8-d13a-4965-8dcd-9fc38dacc330"}
+{"ts": "2026-12-15T07:33:13+09:00", "kind": "applied", "agent": "sc-planner", "episode": "ep137", "ids": [], "skipped": ["SC2611-04"], "reason": "STEP 1 のトピック補充向けで、今回は STEP 1.5 の問いゲートのため対象外。英語圏の根拠は question file ②に参考として記載"}
