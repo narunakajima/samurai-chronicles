@@ -678,3 +678,7 @@
 {"ts": "2026-12-14T11:07:16+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep136", "step": "5C", "result": "ok", "retries": 0, "note": "統合確認: 進行可。S14（本編・Shorts）だけ顔が別人に見えるため差し戻し、冒頭動画プロンプト2本に胸の金具の1文を追加。許容済みの警告はすべて追認。SC2611-07 適用"}
 {"ts": "2026-12-14T11:07:16+09:00", "kind": "feedback", "agent": "sc-art-director", "episode": "ep136", "source": "manager", "severity": "minor", "text": "S14（本編・Shorts）の宗助国の顔が S05・S00_face と別人で、欧米人に見える。5C のクロスシーン確認で、兜の場面の顔を平服の場面・顔アップと拡大して並べれば防げた"}
 {"ts": "2026-12-14T11:08:21+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep136", "step": "wait", "result": "ok", "retries": 0, "note": "冒頭動画の到着待ち開始。見張り=sc_wait_opening.py（バックグラウンド）、PID=69732、開始 2026-12-14 11:08。依頼は muse_opening_ready を 11:08 に投稿"}
+{"ts": "2026-12-14T11:10:28+09:00", "kind": "call", "agent": "sc-art-director", "session": "c2d7509f-eb06-45b7-9868-265f2a40213e"}
+{"ts": "2026-12-14T11:10:36+09:00", "kind": "work", "agent": "sc-art-director", "episode": "ep136", "step": "5C S14修正", "result": "ok", "retries": 0, "note": "S14（本編・Shorts）の宗助国の顔だけを差し替え（部分修正）。Shorts の再生成は構図が悪化したため不採用"}
+{"ts": "2026-12-14T11:10:36+09:00", "kind": "applied", "agent": "sc-art-director", "episode": "ep136", "ids": ["SC2612-04"], "skipped": [], "reason": ""}
+{"ts": "2026-12-14T11:10:36+09:00", "kind": "applied", "agent": "sc-manager", "episode": "ep136", "ids": ["SC2611-07"], "skipped": [], "reason": ""}
