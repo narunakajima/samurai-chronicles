@@ -682,3 +682,5 @@
 {"ts": "2026-12-14T11:10:36+09:00", "kind": "work", "agent": "sc-art-director", "episode": "ep136", "step": "5C S14修正", "result": "ok", "retries": 0, "note": "S14（本編・Shorts）の宗助国の顔だけを差し替え（部分修正）。Shorts の再生成は構図が悪化したため不採用"}
 {"ts": "2026-12-14T11:10:36+09:00", "kind": "applied", "agent": "sc-art-director", "episode": "ep136", "ids": ["SC2612-04"], "skipped": [], "reason": ""}
 {"ts": "2026-12-14T11:10:36+09:00", "kind": "applied", "agent": "sc-manager", "episode": "ep136", "ids": ["SC2611-07"], "skipped": [], "reason": ""}
+{"ts": "2026-12-14T11:13:25+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep136", "step": "wait", "result": "ok", "retries": 0, "note": "見張りの動作を5分後に ps で確認: sc_wait_opening.py（PID 69733）は動作中。承認の見張り approval-watch.py も起動済み"}
+{"ts": "2026-12-14T11:13:25+09:00", "kind": "applied", "agent": "sc-coordinator", "episode": "ep136", "ids": ["SC2612-05"], "skipped": [], "reason": ""}
