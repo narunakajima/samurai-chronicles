@@ -670,3 +670,5 @@
 {"ts": "2026-12-14T10:40:05+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep136", "step": "3B", "result": "retry", "retries": 0, "note": "5-0の後に生成。1回目は鍬形の先切れ・副題が小さく再生成、2回目採用（80 VS THE MONGOLS）"}
 {"ts": "2026-12-14T10:40:05+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep136", "step": "3C", "result": "ok", "retries": 0, "note": "Freesound 1回0件→ライブラリ（ep088-intro/ep095-main/ep055）。final_check 3曲採用"}
 {"ts": "2026-12-14T10:57:33+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep136", "step": "5A/5B", "result": "ok", "retries": 0, "note": "TTS22本・画像20+Shorts8+face。S12（通訳の向き）S13（弓弦・小舟）を指示修正し各1回で合格。S11/S14とShortsの構図警告は許容。黒帯13枚を切り取り"}
+{"ts": "2026-12-14T11:01:57+09:00", "kind": "applied", "agent": "sc-art-director", "episode": "ep136", "ids": ["SC2612-04"], "skipped": [], "reason": ""}
+{"ts": "2026-12-14T11:02:30+09:00", "kind": "call", "agent": "sc-art-director", "session": "c2d7509f-eb06-45b7-9868-265f2a40213e"}
