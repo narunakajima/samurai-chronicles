@@ -696,3 +696,4 @@
 {"ts": "2026-12-14T16:27:26+09:00", "kind": "call", "agent": "sc-learn-writer", "session": "c2d7509f-eb06-45b7-9868-265f2a40213e"}
 {"ts": "2026-12-14T16:27:33+09:00", "kind": "applied", "agent": "sc-learn-writer", "episode": "ep136", "ids": ["SC2611-08", "SC2611-09"], "skipped": [], "reason": ""}
 {"ts": "2026-12-14T16:27:41+09:00", "kind": "work", "agent": "sc-learn-writer", "episode": "ep136", "step": "1", "result": "ok", "retries": 0, "note": "学習版台本。20シーン、訳の数一致、intro 359字。メインが全文を読んで修正なし"}
+{"ts": "2026-12-14T16:48:44+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep136", "step": "学習版 読みの確認", "result": "retry", "retries": 2, "note": "固有名詞39か所を聞き取りで照合。矢→いや、版→ばん、高麗→こうだい、助国→すけくん、『言い』の抜けを、言い回しの変更で解消"}
