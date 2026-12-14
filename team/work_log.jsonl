@@ -731,3 +731,4 @@
 {"ts": "2026-12-15T08:32:48+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep137", "step": "5C", "result": "ok", "retries": 0, "note": "統合確認 進行可。S03 を tokio_scenes から外す"}
 {"ts": "2026-12-15T08:32:48+09:00", "kind": "applied", "agent": "sc-manager", "episode": "ep137", "ids": ["SC2611-07"], "skipped": [], "reason": ""}
 {"ts": "2026-12-15T08:32:48+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep137", "source": "qa", "severity": "minor", "text": "S02 で『行列は見逃した』と言う Tokio を、直後の S03（5日前の行列の場面）の tokio_scenes に入れていた。STEP 2A で tokio_scenes を決めるとき、語りの中で Tokio がその場にいるかを照合すれば防げた"}
+{"ts": "2026-12-15T08:36:41+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep137", "step": "wait", "result": "ok", "retries": 0, "note": "Drive 同期待ち 開始08:37 見張りPID=84211（xattr で item-id を15秒ごとに確認、上限10分）"}
