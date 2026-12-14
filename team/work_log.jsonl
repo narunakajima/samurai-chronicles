@@ -647,3 +647,12 @@
 {"ts": "2026-12-14T10:10:28+09:00", "kind": "applied", "agent": "sc-planner", "episode": "ep140", "ids": ["SC2611-04"], "skipped": [], "reason": ""}
 {"ts": "2026-12-14T10:10:49+09:00", "kind": "call", "agent": "sc-planner", "session": "c2d7509f-eb06-45b7-9868-265f2a40213e"}
 {"ts": "2026-12-14T10:10:54+09:00", "kind": "work", "agent": "sc-planner", "episode": "ep140", "step": "1", "result": "ok", "retries": 0, "note": "トピック補充5件（ep140頼光/ep141義元/ep142ブリュネ/ep143久秀/ep144北斎）。採否は編集長待ち"}
+{"ts": "2026-12-14T10:13:59+09:00", "kind": "applied", "agent": "sc-planner", "episode": "ep136", "ids": [], "skipped": ["SC2611-04"], "reason": "STEP 1 のトピック補充向けの改善アクションで、今回は STEP 1.5 の問いゲートのため対象外（ep133〜ep135 と同じ扱い）。英語圏の根拠と、その名前で来る人の期待は question file ②に参考として記載"}
+{"ts": "2026-12-14T10:14:26+09:00", "kind": "call", "agent": "sc-planner", "session": "c2d7509f-eb06-45b7-9868-265f2a40213e"}
+{"ts": "2026-12-14T10:14:35+09:00", "kind": "work", "agent": "sc-planner", "episode": "ep136", "step": "1.5", "result": "ok", "retries": 0, "note": "問い3案作成（推し: B背骨＋C事実2点＋A手紙1シーン）"}
+{"ts": "2026-12-14T10:15:01+09:00", "kind": "call", "agent": "sc-community", "session": "c2d7509f-eb06-45b7-9868-265f2a40213e"}
+{"ts": "2026-12-14T10:15:16+09:00", "kind": "work", "agent": "sc-community", "episode": "ep136", "step": "1.5", "result": "ok", "retries": 0, "note": "初見判定 A8>B7>C6（A問い＋B夜の峠フック＋C子ども200人で締め、の組合せを提案）"}
+{"ts": "2026-12-14T10:17:13+09:00", "kind": "applied", "agent": "sc-manager", "episode": "ep136", "ids": ["SC2612-07"], "skipped": ["SC2611-07"], "reason": "問いゲートとトピック採否の判断のみで、作り直し・差し戻しが無い"}
+{"ts": "2026-12-14T10:17:32+09:00", "kind": "call", "agent": "sc-manager", "session": "c2d7509f-eb06-45b7-9868-265f2a40213e"}
+{"ts": "2026-12-14T10:17:43+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep136", "step": "1", "result": "ok", "retries": 0, "note": "補充5件 ep140-144 全件採用（ep142改題・ep144はB）"}
+{"ts": "2026-12-14T10:17:43+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep136", "step": "1.5", "result": "ok", "retries": 0, "note": "案B（主問を1つに絞る: 何をするためにあの浜へ降りて行ったのか）。次点A。予想: 14日CTRが同月の自己除外中央値以上=はい／14日インプレッションが同月中央値以上=いいえ"}
