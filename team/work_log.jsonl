@@ -715,3 +715,9 @@
 {"ts": "2026-12-15T07:44:36+09:00", "kind": "applied", "agent": "sc-writer", "episode": "ep137", "ids": ["SC2611-01", "SC2612-01"], "skipped": [], "reason": ""}
 {"ts": "2026-12-15T07:45:05+09:00", "kind": "call", "agent": "sc-writer", "session": "6c4479e8-d13a-4965-8dcd-9fc38dacc330"}
 {"ts": "2026-12-15T07:45:13+09:00", "kind": "work", "agent": "sc-writer", "episode": "ep137", "step": "2A", "result": "ok", "retries": 0, "note": "20シーン・S01 40語・約1900語。characters/date_masamune.txt 新規作成"}
+{"ts": "2026-12-15T07:55:59+09:00", "kind": "applied", "agent": "sc-historian", "episode": "ep137", "ids": ["SC2612-02", "SC2612-03"], "skipped": [], "reason": ""}
+{"ts": "2026-12-15T07:56:27+09:00", "kind": "call", "agent": "sc-historian", "session": "6c4479e8-d13a-4965-8dcd-9fc38dacc330"}
+{"ts": "2026-12-15T07:56:33+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep137", "step": "3A", "result": "ok", "retries": 0, "note": "❌6件・⚠️を修正、年内の国替えは原文画像で確認"}
+{"ts": "2026-12-15T07:56:33+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep137", "step": "5-0", "result": "ok", "retries": 0, "note": "右目に小さな黒い眼帯。金の柱は横木2本"}
+{"ts": "2026-12-15T07:57:36+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep137", "source": "qa", "severity": "major", "text": "3A の❌: S08 で別々の日付の宗是書状2通を1通にまとめ、'drunk' を26日の手紙の言葉にした（28日の別の手紙）。S14 で2月9日にまだ普請中の屋敷の前を Tokio が歩いた。S13 の五郡を戦で得た土地とした（信夫・小手は以前からの領地）"}
+{"ts": "2026-12-15T07:57:36+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep137", "source": "qa", "severity": "minor", "text": "3A の❌: Wako Soze→Waku Soze、S04 'in two hard years'→会津の攻略は前年、S03 'dressed for death' が白装束の言い換えになっていた（申し送りで禁止）"}
