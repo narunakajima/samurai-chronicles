@@ -724,3 +724,10 @@
 {"ts": "2026-12-15T08:04:56+09:00", "kind": "call", "agent": "sc-art-director", "session": "6c4479e8-d13a-4965-8dcd-9fc38dacc330"}
 {"ts": "2026-12-15T08:05:33+09:00", "kind": "work", "agent": "sc-art-director", "episode": "ep137", "step": "5B", "result": "ok", "retries": 0, "note": "基準画像 S13・サムネイルを修正（眼帯の左右は顔の参照画像で安定）。S06・S10 も作成"}
 {"ts": "2026-12-15T08:06:25+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep137", "step": "5A", "result": "ok", "retries": 0, "note": "TTS 22本。Whisper で全シーン照合、Date=ダテ・Waku Soze・Iwatesawa・Sen no Rikyu の読みを Gemini で確認"}
+{"ts": "2026-12-15T08:30:01+09:00", "kind": "applied", "agent": "sc-art-director", "episode": "ep137", "ids": ["SC2612-04"], "skipped": [], "reason": ""}
+{"ts": "2026-12-15T08:30:31+09:00", "kind": "call", "agent": "sc-art-director", "session": "6c4479e8-d13a-4965-8dcd-9fc38dacc330"}
+{"ts": "2026-12-15T08:30:39+09:00", "kind": "work", "agent": "sc-art-director", "episode": "ep137", "step": "5C", "result": "ok", "retries": 0, "note": "CRITICAL 10件（修正済み）、要相談2件。Shorts8枚・縦S01・冒頭動画の指示文2本"}
+{"ts": "2026-12-15T08:32:37+09:00", "kind": "call", "agent": "sc-manager", "session": "6c4479e8-d13a-4965-8dcd-9fc38dacc330"}
+{"ts": "2026-12-15T08:32:48+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep137", "step": "5C", "result": "ok", "retries": 0, "note": "統合確認 進行可。S03 を tokio_scenes から外す"}
+{"ts": "2026-12-15T08:32:48+09:00", "kind": "applied", "agent": "sc-manager", "episode": "ep137", "ids": ["SC2611-07"], "skipped": [], "reason": ""}
+{"ts": "2026-12-15T08:32:48+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep137", "source": "qa", "severity": "minor", "text": "S02 で『行列は見逃した』と言う Tokio を、直後の S03（5日前の行列の場面）の tokio_scenes に入れていた。STEP 2A で tokio_scenes を決めるとき、語りの中で Tokio がその場にいるかを照合すれば防げた"}
