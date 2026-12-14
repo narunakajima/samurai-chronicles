@@ -706,3 +706,9 @@
 {"ts": "2026-12-14T18:02:05+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep136", "step": "進行", "result": "ok", "retries": 0, "note": "SC 12-22 03:00・学習版 07:00 に予約。完成動画・学習版とも直しの指摘なし。呼び出し13回はすべて記録あり。audit ⚠0"}
 {"ts": "2026-12-15T07:33:01+09:00", "kind": "call", "agent": "sc-planner", "session": "6c4479e8-d13a-4965-8dcd-9fc38dacc330"}
 {"ts": "2026-12-15T07:33:13+09:00", "kind": "applied", "agent": "sc-planner", "episode": "ep137", "ids": [], "skipped": ["SC2611-04"], "reason": "STEP 1 のトピック補充向けで、今回は STEP 1.5 の問いゲートのため対象外。英語圏の根拠は question file ②に参考として記載"}
+{"ts": "2026-12-15T07:33:40+09:00", "kind": "call", "agent": "sc-community", "session": "6c4479e8-d13a-4965-8dcd-9fc38dacc330"}
+{"ts": "2026-12-15T07:33:53+09:00", "kind": "work", "agent": "sc-planner", "episode": "ep137", "step": "1.5", "result": "ok", "retries": 0, "note": "問い3案（推奨B）。1回目は認証切れで中断し再開"}
+{"ts": "2026-12-15T07:33:53+09:00", "kind": "work", "agent": "sc-community", "episode": "ep137", "step": "1.5", "result": "ok", "retries": 0, "note": "初見判定 1位B 2位A 3位C"}
+{"ts": "2026-12-15T07:36:33+09:00", "kind": "call", "agent": "sc-manager", "session": "6c4479e8-d13a-4965-8dcd-9fc38dacc330"}
+{"ts": "2026-12-15T07:36:55+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep137", "step": "1.5", "result": "ok", "retries": 0, "note": "案Bを推奨（次点A、作り直しなし）。同時代の書状で背骨が立ち、ヘンリー・ソフィーとも1位。予想: 14日CTRが同月の自己除外中央値以上＝はい（隻眼・金の十字架・生死が題名とサムネイルで伝わる）／14日インプレッションが同月中央値以上＝はい・確信弱い（11月は名の通った人物が上位。政宗4回目とホーム露出減が逆風）"}
+{"ts": "2026-12-15T07:36:55+09:00", "kind": "applied", "agent": "sc-manager", "episode": "ep137", "ids": ["SC2612-07"], "skipped": [], "reason": ""}
