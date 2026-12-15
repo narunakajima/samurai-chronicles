@@ -762,3 +762,8 @@
 {"ts": "2026-12-16T08:10:52+09:00", "kind": "call", "agent": "sc-writer", "session": "2018b360-0aa2-4a9a-9a08-c939f544fb71"}
 {"ts": "2026-12-16T08:11:03+09:00", "kind": "work", "agent": "sc-writer", "episode": "ep138", "step": "2A エピソード内容の生成", "result": "ok", "retries": 0, "note": ""}
 {"ts": "2026-12-16T08:12:05+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep138", "step": "3C", "result": "ok", "retries": 0, "note": "Freesound 1回で0件→2026-12-14ルールでライブラリのみ9曲。選定 intro=ep078-intro / main=ep073-main / outro=ep085-outro（ep133〜137で未使用のもの）"}
+{"ts": "2026-12-16T08:20:07+09:00", "kind": "applied", "agent": "sc-historian", "episode": "ep138", "ids": ["SC2612-02", "SC2612-03"], "skipped": [], "reason": ""}
+{"ts": "2026-12-16T08:20:35+09:00", "kind": "call", "agent": "sc-historian", "session": "2018b360-0aa2-4a9a-9a08-c939f544fb71"}
+{"ts": "2026-12-16T08:20:37+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep138", "step": "3A", "result": "ok", "retries": 0, "note": "❌0、⚠️要修正11件対応、画像プロンプトQA 9件対応。SC2612-02/03適用"}
+{"ts": "2026-12-16T08:20:41+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep138", "source": "qa", "severity": "minor", "text": "3Aで⚠️要修正11件: S05 勝海舟の回想の発言者取り違え（『野菜を取るよう』は彦斎本人の言葉）、S15 木戸を処刑日に東京にいたと読める配置（使節団で洋上）、S13 変名の読み Takada→Kōda と出来事の順序、S10 佐久間家断絶の理由、S14 広沢暗殺『無関係』の言い過ぎ、S16 碑の年代の未確認情報、S17『dozens』、S19 投獄期間 years→months、S02 暗殺地点、S03 慶喜の肩書、説明欄の書誌"}
+{"ts": "2026-12-16T08:21:25+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep138", "step": "3B", "result": "ok", "retries": 0, "note": "サムネ HE REFUSED TO CHANGE / Japan Did. Then It Executed Him. 1回目で採用、Tokio合成。髷の形は5-0の決定次第で作り直す"}
