@@ -761,3 +761,4 @@
 {"ts": "2026-12-16T08:10:27+09:00", "kind": "applied", "agent": "sc-writer", "episode": "ep138", "ids": ["SC2611-01", "SC2612-01"], "skipped": [], "reason": ""}
 {"ts": "2026-12-16T08:10:52+09:00", "kind": "call", "agent": "sc-writer", "session": "2018b360-0aa2-4a9a-9a08-c939f544fb71"}
 {"ts": "2026-12-16T08:11:03+09:00", "kind": "work", "agent": "sc-writer", "episode": "ep138", "step": "2A エピソード内容の生成", "result": "ok", "retries": 0, "note": ""}
+{"ts": "2026-12-16T08:12:05+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep138", "step": "3C", "result": "ok", "retries": 0, "note": "Freesound 1回で0件→2026-12-14ルールでライブラリのみ9曲。選定 intro=ep078-intro / main=ep073-main / outro=ep085-outro（ep133〜137で未使用のもの）"}
