@@ -734,3 +734,4 @@
 {"ts": "2026-12-15T08:36:41+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep137", "step": "wait", "result": "ok", "retries": 0, "note": "Drive 同期待ち 開始08:37 見張りPID=84211（xattr で item-id を15秒ごとに確認、上限10分）"}
 {"ts": "2026-12-15T08:40:36+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep137", "step": "wait", "result": "ok", "retries": 0, "note": "冒頭動画待ち 開始08:40 sc_wait_opening PID=85287 / approval-watch PID=85288"}
 {"ts": "2026-12-15T08:45:39+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep137", "step": "wait", "result": "ok", "retries": 0, "note": "5分後の動作確認: ps で見張りを確認（08:45）"}
+{"ts": "2026-12-15T09:06:31+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep137", "step": "wait", "result": "ok", "retries": 0, "note": "冒頭動画 main 到着09:03 気づいた09:05（sc_wait_opening exit2）。shorts は Muse が生成不可と報告（09:03）→ Shorts は冒頭動画なし"}
