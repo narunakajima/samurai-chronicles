@@ -60,8 +60,8 @@
       "tokio_expression": "neutral",
       "tokio_place": "Kyoto 1864",
       "zoom_anchor": {
-        "x": 0.3,
-        "y": 0.55
+        "x": 0.45,
+        "y": 0.45
       },
       "shorts_image_prompt": "Vertical 9:16 composition, a hot late-summer afternoon in Kyoto in August 1864, a stone-paved bank beside a narrow canal lined with willow trees, low golden afternoon sun and long shadows. In the LOWER foreground stands a tall dark horse fitted with a foreign-style leather saddle with a high pommel and cantle and European-shaped stirrups, held quietly by the reins by a frightened groom in a plain cotton jacket, its rider's seat empty. Far back in the narrow lane a small group of townspeople in plain cotton kimono, men with shaved crowns and small topknots, stand silent; low wooden townhouses with dark tiled roofs and lattice fronts rise up the lane. The stones are clean and dry. Hushed, tense, the minutes after something has happened. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, sail, curtain or flag. No blood, no injured or dead people or animals in view."
     },
@@ -77,7 +77,7 @@
       "tokio_place": "Kyoto 1864",
       "zoom_anchor": {
         "x": 0.3,
-        "y": 0.55
+        "y": 0.5
       }
     },
     {
@@ -89,8 +89,8 @@
       "ken_burns": "zoom_out",
       "character_ref": "sakuma_shozan",
       "zoom_anchor": {
-        "x": 0.45,
-        "y": 0.42
+        "x": 0.51,
+        "y": 0.28
       }
     },
     {
@@ -102,8 +102,8 @@
       "ken_burns": "zoom_in",
       "character_ref": "kawakami_gensai",
       "zoom_anchor": {
-        "x": 0.4,
-        "y": 0.5
+        "x": 0.51,
+        "y": 0.36
       }
     },
     {
@@ -115,8 +115,8 @@
       "ken_burns": "pan_right",
       "character_ref": "kawakami_gensai",
       "zoom_anchor": {
-        "x": 0.3,
-        "y": 0.5
+        "x": 0.21,
+        "y": 0.36
       }
     },
     {
@@ -128,8 +128,8 @@
       "ken_burns": "zoom_in",
       "character_ref": "kawakami_gensai",
       "zoom_anchor": {
-        "x": 0.5,
-        "y": 0.55
+        "x": 0.68,
+        "y": 0.33
       }
     },
     {
@@ -143,8 +143,8 @@
       "tokio_expression": "thinking",
       "tokio_place": "Kyoto 1864",
       "zoom_anchor": {
-        "x": 0.4,
-        "y": 0.6
+        "x": 0.42,
+        "y": 0.55
       }
     },
     {
@@ -158,7 +158,7 @@
       "tokio_expression": "writing",
       "tokio_place": "Kyoto 1864",
       "zoom_anchor": {
-        "x": 0.4,
+        "x": 0.35,
         "y": 0.5
       }
     },
@@ -173,8 +173,8 @@
       "tokio_expression": "surprised",
       "tokio_place": "Kyoto 1864",
       "zoom_anchor": {
-        "x": 0.5,
-        "y": 0.45
+        "x": 0.45,
+        "y": 0.4
       }
     },
     {
@@ -187,7 +187,7 @@
       "character_ref": "kawakami_gensai",
       "zoom_anchor": {
         "x": 0.25,
-        "y": 0.55
+        "y": 0.33
       }
     },
     {
@@ -199,8 +199,8 @@
       "ken_burns": "zoom_in",
       "character_ref": "kawakami_gensai",
       "zoom_anchor": {
-        "x": 0.55,
-        "y": 0.5
+        "x": 0.64,
+        "y": 0.38
       }
     },
     {
@@ -225,8 +225,8 @@
       "ken_burns": "pan_left",
       "character_ref": "kawakami_gensai",
       "zoom_anchor": {
-        "x": 0.4,
-        "y": 0.55
+        "x": 0.51,
+        "y": 0.33
       }
     },
     {
@@ -240,8 +240,8 @@
       "tokio_expression": "moved",
       "tokio_place": "Present",
       "zoom_anchor": {
-        "x": 0.3,
-        "y": 0.5
+        "x": 0.64,
+        "y": 0.55
       }
     },
     {
@@ -266,8 +266,7 @@
       "ken_burns": "pan_right",
       "character_ref": "sakuma_shozan",
       "zoom_anchor": {
-        "x": 0.3,
-        "y": 0.45
+        "multi_person": true
       }
     },
     {
@@ -281,8 +280,8 @@
       "tokio_expression": "thinking",
       "tokio_place": "Present",
       "zoom_anchor": {
-        "x": 0.5,
-        "y": 0.5
+        "x": 0.4,
+        "y": 0.45
       }
     },
     {
@@ -296,8 +295,8 @@
       "tokio_expression": "writing",
       "tokio_place": "Present",
       "zoom_anchor": {
-        "x": 0.4,
-        "y": 0.55
+        "x": 0.3,
+        "y": 0.6
       }
     },
     {
@@ -311,7 +310,7 @@
       "tokio_expression": "thinking",
       "tokio_place": "Present",
       "zoom_anchor": {
-        "x": 0.35,
+        "x": 0.3,
         "y": 0.5
       }
     },
@@ -326,8 +325,8 @@
       "tokio_expression": "neutral",
       "tokio_place": "Present",
       "zoom_anchor": {
-        "x": 0.3,
-        "y": 0.5
+        "x": 0.35,
+        "y": 0.55
       }
     }
   ],

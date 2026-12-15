@@ -2501,3 +2501,11 @@
 {"ts": "2026-12-16T08:38:29+09:00", "model": "gemini-3.8-flash", "in_tokens": 2319, "out_tokens": 15, "usd": 0.001796, "estimated": false, "episode": "", "step": "", "script": "sc_image_gen.py", "note": ""}
 {"ts": "2026-12-16T08:43:40+09:00", "model": "gemini-nano-banana-2.1", "in_tokens": 614, "out_tokens": 1492, "usd": 0.04476, "estimated": false, "episode": "", "step": "image", "script": "sc_image_gen.py", "note": ""}
 {"ts": "2026-12-16T08:43:42+09:00", "model": "gemini-3.8-flash", "in_tokens": 2427, "out_tokens": 15, "usd": 0.001876, "estimated": false, "episode": "", "step": "", "script": "sc_image_gen.py", "note": ""}
+{"ts": "2026-12-16T08:45:25+09:00", "model": "gemini-3.8-flash", "in_tokens": 1407, "out_tokens": 18, "usd": 0.001123, "estimated": false, "episode": "", "step": "", "script": "sc_zoom_anchor.py", "note": ""}
+{"ts": "2026-12-16T08:45:29+09:00", "model": "gemini-3.8-flash", "in_tokens": 1407, "out_tokens": 18, "usd": 0.001123, "estimated": false, "episode": "", "step": "", "script": "sc_zoom_anchor.py", "note": ""}
+{"ts": "2026-12-16T08:45:33+09:00", "model": "gemini-3.8-flash", "in_tokens": 1407, "out_tokens": 18, "usd": 0.001123, "estimated": false, "episode": "", "step": "", "script": "sc_zoom_anchor.py", "note": ""}
+{"ts": "2026-12-16T08:45:36+09:00", "model": "gemini-3.8-flash", "in_tokens": 1407, "out_tokens": 18, "usd": 0.001123, "estimated": false, "episode": "", "step": "", "script": "sc_zoom_anchor.py", "note": ""}
+{"ts": "2026-12-16T08:45:39+09:00", "model": "gemini-3.8-flash", "in_tokens": 1407, "out_tokens": 18, "usd": 0.001123, "estimated": false, "episode": "", "step": "", "script": "sc_zoom_anchor.py", "note": ""}
+{"ts": "2026-12-16T08:45:44+09:00", "model": "gemini-3.8-flash", "in_tokens": 1407, "out_tokens": 18, "usd": 0.001123, "estimated": false, "episode": "", "step": "", "script": "sc_zoom_anchor.py", "note": ""}
+{"ts": "2026-12-16T08:45:48+09:00", "model": "gemini-3.8-flash", "in_tokens": 1407, "out_tokens": 18, "usd": 0.001123, "estimated": false, "episode": "", "step": "", "script": "sc_zoom_anchor.py", "note": ""}
+{"ts": "2026-12-16T08:46:01+09:00", "model": "gemini-3.8-flash", "in_tokens": 1407, "out_tokens": 7, "usd": 0.001081, "estimated": false, "episode": "", "step": "", "script": "sc_zoom_anchor.py", "note": ""}
