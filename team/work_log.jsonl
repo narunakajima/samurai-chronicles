@@ -778,3 +778,8 @@
 {"ts": "2026-12-16T08:40:36+09:00", "kind": "applied", "agent": "sc-art-director", "episode": "ep138", "ids": ["SC2612-04"], "skipped": [], "reason": ""}
 {"ts": "2026-12-16T08:40:55+09:00", "kind": "call", "agent": "sc-art-director", "session": "2018b360-0aa2-4a9a-9a08-c939f544fb71"}
 {"ts": "2026-12-16T08:40:59+09:00", "kind": "work", "agent": "sc-art-director", "episode": "ep138", "step": "5C", "result": "ok", "retries": 0, "note": "CRITICAL 0。要相談2件（S02の通りがかりの侍が彦斎と取り違えられるおそれ→再生成推奨、S08掲示の読めない筆跡→許容推奨）。SC2612-04適用"}
+{"ts": "2026-12-16T08:43:13+09:00", "kind": "call", "agent": "sc-manager", "session": "2018b360-0aa2-4a9a-9a08-c939f544fb71"}
+{"ts": "2026-12-16T08:43:21+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep138", "step": "5C", "result": "ok", "retries": 0, "note": "統合確認: 進行可。S02再生成（通行人の侍を外し茶色の着物の店主に）、S08許容、S01本編/Shortsの四隅の黒い角丸を3%切り取り後に冒頭動画を依頼。サムネ・BGM直す点なし"}
+{"ts": "2026-12-16T08:43:21+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep138", "source": "manager", "severity": "minor", "text": "S02 の image_prompt に月代・暗色・二本差しの通行人の侍を中央手前に書き、S01 の彦斎（総髪）と取り違えられる絵になった。主人公と同じ服装の別人を、主人公の直後のシーンに出さない。"}
+{"ts": "2026-12-16T08:43:21+09:00", "kind": "feedback", "agent": "sc-coordinator", "episode": "ep138", "source": "manager", "severity": "minor", "text": "S01 の書き直しで『フィルムの1コマ』『レンズの不完全さ』を入れたため、四隅に黒い角丸の枠が出た。冒頭動画のスタート画像には枠・ビネットの出る表現を使わず、四隅の明るさを確かめてから QA に出す。"}
+{"ts": "2026-12-16T08:44:57+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep138", "step": "4", "result": "ok", "retries": 0, "note": "Drive移動・BGM use-library 3曲・CC BYクレジット注入。冒頭動画プロンプト2本を ep138/ に置き muse_opening_ready"}
