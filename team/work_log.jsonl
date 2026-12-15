@@ -736,3 +736,4 @@
 {"ts": "2026-12-15T08:45:39+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep137", "step": "wait", "result": "ok", "retries": 0, "note": "5分後の動作確認: ps で見張りを確認（08:45）"}
 {"ts": "2026-12-15T09:06:31+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep137", "step": "wait", "result": "ok", "retries": 0, "note": "冒頭動画 main 到着09:03 気づいた09:05（sc_wait_opening exit2）。shorts は Muse が生成不可と報告（09:03）→ Shorts は冒頭動画なし"}
 {"ts": "2026-12-15T09:17:55+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep137", "step": "wait", "result": "ok", "retries": 0, "note": "冒頭動画 shorts 到着09:14 気づいた09:17（ユーザーの連絡）。見張りは main 到着で終了していたため自分では気づけず"}
+{"ts": "2026-12-15T09:37:56+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep137", "step": "wait", "result": "ok", "retries": 0, "note": "完成動画の確認待ち 開始09:37 approval-watch PID=94733 re=1797295069.750979"}
