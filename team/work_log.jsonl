@@ -758,3 +758,6 @@
 {"ts": "2026-12-16T08:03:42+09:00", "kind": "work", "agent": "sc-community", "episode": "ep138", "step": "1.5", "result": "ok", "retries": 0, "note": "初見判定 C>B>A。Cに Bの驚き(三条実美・象山の顕彰)を山場で使う案"}
 {"ts": "2026-12-16T08:05:10+09:00", "kind": "call", "agent": "sc-manager", "session": "2018b360-0aa2-4a9a-9a08-c939f544fb71"}
 {"ts": "2026-12-16T08:05:15+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep138", "step": "1.5", "result": "ok", "retries": 0, "note": "案B推奨（問いはBの1本、Cの前半の剣・暗殺とAの『記録上1人』を本編に統合）。理由: 背骨が年表で固く伝承が崩れても残る／剣心を入口にせずep132と重ならない。次点C。年は新暦（Aug 1864・Jan 1872）、神谷の一致には触れない。SC2612-07予想: CTR はい／インプレ いいえ"}
+{"ts": "2026-12-16T08:10:27+09:00", "kind": "applied", "agent": "sc-writer", "episode": "ep138", "ids": ["SC2611-01", "SC2612-01"], "skipped": [], "reason": ""}
+{"ts": "2026-12-16T08:10:52+09:00", "kind": "call", "agent": "sc-writer", "session": "2018b360-0aa2-4a9a-9a08-c939f544fb71"}
+{"ts": "2026-12-16T08:11:03+09:00", "kind": "work", "agent": "sc-writer", "episode": "ep138", "step": "2A エピソード内容の生成", "result": "ok", "retries": 0, "note": ""}

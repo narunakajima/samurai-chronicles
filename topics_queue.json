@@ -1462,18 +1462,19 @@
       "question_en": "Accused of secretly backing a rebellion, Date Masamune was spared. So why, before the year was out, had Hideyoshi taken his homeland and given him the rebels' land instead? Was it a reward, or a punishment?"
     },
     {
-      "episode_id": "ep139",
-      "status": "pending",
+      "episode_id": "ep138",
+      "status": "in_production",
       "title": "The Real Assassin Behind Rurouni Kenshin: Kawakami Gensai, the Quiet Killer the New Japan Executed",
       "era": "Bakumatsu",
       "priority": "A",
       "person": "kawakami_gensai",
       "angle": "overview",
       "notes": "未登場。幕末の「四大人斬り」（後世の呼び名と明記）の一人。1864年7月に京都で佐久間象山（ep081で松陰の師として登場）を暗殺。攘夷を捨てず、1871年に新政府に処刑された皮肉まで通して描く。緋村剣心のモデル説は作者が語ったこととして1文にとどめ、創作の人物像（十字傷・技など）を史実にしない。剣の腕・性格の逸話は出典が薄いものが多く伝承として扱う。象山暗殺の状況と処刑の罪状（反政府の陰謀への関与の疑い）はエドワードが一次資料で確認。ep132（斎藤一）と入口が近いので、サムネイル・Hook が「るろうに剣心の元ネタ」型ばかりにならないよう問いゲートで別の入口も検討。英語圏の根拠: 英語版Wikipedia単独記事「Kawakami Gensai」、Rurouni Kenshin（アニメ・Netflix実写）の元ネタ。 → 2026-12-07: 補充提案（ヘンリー）を編集長マーカスが採用（制作途中の判断は編集長、2026-11-23ルール）。",
-      "last_updated": "2026-12-07"
+      "last_updated": "2026-12-16",
+      "question": "In August 1864, Kawakami Gensai cut down Sakuma Shōzan, a scholar who urged Japan to open up and learn from the West. Seven years later, the new government had taken that very road, and it executed Gensai. Why did he hold on to the old cause when his former allies let it go?"
     },
     {
-      "episode_id": "ep138",
+      "episode_id": "ep139",
       "status": "pending",
       "title": "The Peasant Who Took Every Peasant's Sword: Toyotomi Hideyoshi's Great Sword Hunt",
       "era": "Sengoku",
@@ -1633,6 +1634,6 @@
       "notes_2026-11-09": "2026-10 月次評価（管理担当）の提案3を、ユーザー承認（2026-11-09）のうえ登録。判定対象の8本と比較対象を上記のとおり事前固定。Reporting API の欠損（10/12以降の再認証待ち）で14日窓が復元できない回があり、判定は再認証後。"
     }
   ],
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-16",
   "total_topics": 144
 }
