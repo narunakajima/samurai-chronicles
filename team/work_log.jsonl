@@ -741,3 +741,4 @@
 {"ts": "2026-12-15T10:53:10+09:00", "kind": "applied", "agent": "sc-learn-writer", "episode": "ep137", "ids": ["SC2611-08", "SC2611-09"], "skipped": [], "reason": ""}
 {"ts": "2026-12-15T10:53:29+09:00", "kind": "call", "agent": "sc-learn-writer", "session": "6c4479e8-d13a-4965-8dcd-9fc38dacc330"}
 {"ts": "2026-12-15T10:53:34+09:00", "kind": "work", "agent": "sc-learn-writer", "episode": "ep137", "step": "1", "result": "ok", "retries": 0, "note": "台本完成。display_map71件、まとまりS02/S18/S19"}
+{"ts": "2026-12-15T11:10:55+09:00", "kind": "feedback", "agent": "sc-learn-writer", "episode": "ep137", "source": "qa", "severity": "minor", "text": "「だての家」を3回とも「だてのや」と読まれた。家の読みも かな書き（だてのいえ）にすべき"}
