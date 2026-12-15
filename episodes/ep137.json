@@ -339,5 +339,16 @@
   "opening_video": {
     "main": "ep137_opening_main.mp4",
     "shorts": "ep137_opening_shorts.mp4"
+  },
+  "scheduled_at": "2026-12-24 03:00",
+  "youtube_url": "https://youtu.be/umujgV1PNw0",
+  "shorts_url": "https://youtu.be/dDMXR4pzxHA",
+  "related_links": {
+    "channel": "SC",
+    "main_id": "umujgV1PNw0",
+    "main_publish_at": "2026-12-24 03:00",
+    "short_id": "dDMXR4pzxHA",
+    "short_publish_at": "2026-12-24 03:00",
+    "attach_main_id_to_short": "umujgV1PNw0"
   }
 }
