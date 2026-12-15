@@ -751,3 +751,10 @@
 {"ts": "2026-12-15T13:44:53+09:00", "kind": "applied", "agent": "sc-coordinator", "episode": "ep137", "ids": ["SC2612-05", "SC2612-06"], "skipped": [], "reason": ""}
 {"ts": "2026-12-15T13:44:58+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep137", "step": "shared_context", "result": "ok", "retries": 0, "note": "D-2612-01: 読んだが ep137 では使わなかった（該当する決定・係属論点なし）"}
 {"ts": "2026-12-15T13:44:58+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep137", "step": "進行", "result": "retry", "retries": 0, "note": "Shorts の冒頭動画が後着し、本編の生成中に JSON を書き換えたため opening_video.shorts が書き戻されて消え、Shorts を2回作り直した（実行中の JSON は書き換えない）。学習版は『だての家』の読みで1本、サムネは S01→S03 に差し替え。担当の呼び出しと add の数は照合済み。audit ⚠0"}
+{"ts": "2026-12-16T08:02:42+09:00", "kind": "applied", "agent": "sc-planner", "episode": "ep138", "ids": [], "skipped": ["SC2611-04"], "reason": "STEP 1 の補充向けの改善アクションで、今回は問いゲート（STEP 1.5）のみのため。参考として question file に英語圏の根拠と期待を1行ずつ記載"}
+{"ts": "2026-12-16T08:03:06+09:00", "kind": "call", "agent": "sc-planner", "session": "2018b360-0aa2-4a9a-9a08-c939f544fb71"}
+{"ts": "2026-12-16T08:03:08+09:00", "kind": "work", "agent": "sc-planner", "episode": "ep138", "step": "1.5", "result": "ok", "retries": 0, "note": "問い3案作成（推し案B）。旧暦→新暦の訂正（象山暗殺1864-08-12、処刑1872-01-13）"}
+{"ts": "2026-12-16T08:03:39+09:00", "kind": "call", "agent": "sc-community", "session": "2018b360-0aa2-4a9a-9a08-c939f544fb71"}
+{"ts": "2026-12-16T08:03:42+09:00", "kind": "work", "agent": "sc-community", "episode": "ep138", "step": "1.5", "result": "ok", "retries": 0, "note": "初見判定 C>B>A。Cに Bの驚き(三条実美・象山の顕彰)を山場で使う案"}
+{"ts": "2026-12-16T08:05:10+09:00", "kind": "call", "agent": "sc-manager", "session": "2018b360-0aa2-4a9a-9a08-c939f544fb71"}
+{"ts": "2026-12-16T08:05:15+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep138", "step": "1.5", "result": "ok", "retries": 0, "note": "案B推奨（問いはBの1本、Cの前半の剣・暗殺とAの『記録上1人』を本編に統合）。理由: 背骨が年表で固く伝承が崩れても残る／剣心を入口にせずep132と重ならない。次点C。年は新暦（Aug 1864・Jan 1872）、神谷の一致には触れない。SC2612-07予想: CTR はい／インプレ いいえ"}
