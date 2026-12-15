@@ -774,3 +774,7 @@
 {"ts": "2026-12-16T08:28:23+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep138", "step": "5A", "result": "ok", "retries": 0, "note": "TTS 本編20+teaser+shorts 完了。QA_ERROR（応答の解析失敗）のリトライ数回、すべて再試行で通過"}
 {"ts": "2026-12-16T08:35:01+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep138", "step": "5B", "result": "retry", "retries": 0, "note": "S01 自動QAで STYLE（イラスト調）2回不合格→image_prompt を書き直し（写実の強調・ティーザー冒頭『歩き去る若い侍』を後ろ姿で・Muse冒頭動画の1フレーム目として動きの起点を持たせた）、1回で合格。象山アンカーS03 採用（総髪・ひげ）"}
 {"ts": "2026-12-16T08:35:27+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep138", "step": "3B", "result": "retry", "retries": 0, "note": "5-0の決定（総髪）に合わせサムネ作り直し、1回目で採用"}
+{"ts": "2026-12-16T08:39:13+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep138", "step": "5C", "result": "ok", "retries": 0, "note": "黒帯 本編11枚・Shorts3枚を切り取り（最大20px）。S16/face/Shorts8枚 QA全件OK"}
+{"ts": "2026-12-16T08:40:36+09:00", "kind": "applied", "agent": "sc-art-director", "episode": "ep138", "ids": ["SC2612-04"], "skipped": [], "reason": ""}
+{"ts": "2026-12-16T08:40:55+09:00", "kind": "call", "agent": "sc-art-director", "session": "2018b360-0aa2-4a9a-9a08-c939f544fb71"}
+{"ts": "2026-12-16T08:40:59+09:00", "kind": "work", "agent": "sc-art-director", "episode": "ep138", "step": "5C", "result": "ok", "retries": 0, "note": "CRITICAL 0。要相談2件（S02の通りがかりの侍が彦斎と取り違えられるおそれ→再生成推奨、S08掲示の読めない筆跡→許容推奨）。SC2612-04適用"}
