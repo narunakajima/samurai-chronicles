@@ -744,3 +744,10 @@
 {"ts": "2026-12-15T11:10:55+09:00", "kind": "feedback", "agent": "sc-learn-writer", "episode": "ep137", "source": "qa", "severity": "minor", "text": "「だての家」を3回とも「だてのや」と読まれた。家の読みも かな書き（だてのいえ）にすべき"}
 {"ts": "2026-12-15T12:05:58+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep137", "step": "wait", "result": "ok", "retries": 0, "note": "学習版の確認待ち 開始12:05 approval-watch PID=20777 re=1797303948.460349"}
 {"ts": "2026-12-15T13:42:26+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep137", "step": "wait", "result": "ok", "retries": 0, "note": "学習版の承認 到着13:40 気づいた13:42（approval-watch exit0）upload=yes"}
+{"ts": "2026-12-15T13:44:16+09:00", "kind": "call", "agent": "sc-community", "session": "6c4479e8-d13a-4965-8dcd-9fc38dacc330"}
+{"ts": "2026-12-15T13:44:22+09:00", "kind": "work", "agent": "sc-community", "episode": "ep137", "step": "3.6", "result": "ok", "retries": 0, "note": "返信0件・見送り3件（罵倒・AI批判・意味不明）"}
+{"ts": "2026-12-15T13:44:39+09:00", "kind": "call", "agent": "sc-community", "session": "6c4479e8-d13a-4965-8dcd-9fc38dacc330"}
+{"ts": "2026-12-15T13:44:45+09:00", "kind": "work", "agent": "sc-community", "episode": "ep137", "step": "3.7", "result": "ok", "retries": 0, "note": "返信0件・見送り1件（乃木の評価・論争的）"}
+{"ts": "2026-12-15T13:44:53+09:00", "kind": "applied", "agent": "sc-coordinator", "episode": "ep137", "ids": ["SC2612-05", "SC2612-06"], "skipped": [], "reason": ""}
+{"ts": "2026-12-15T13:44:58+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep137", "step": "shared_context", "result": "ok", "retries": 0, "note": "D-2612-01: 読んだが ep137 では使わなかった（該当する決定・係属論点なし）"}
+{"ts": "2026-12-15T13:44:58+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep137", "step": "進行", "result": "retry", "retries": 0, "note": "Shorts の冒頭動画が後着し、本編の生成中に JSON を書き換えたため opening_video.shorts が書き戻されて消え、Shorts を2回作り直した（実行中の JSON は書き換えない）。学習版は『だての家』の読みで1本、サムネは S01→S03 に差し替え。担当の呼び出しと add の数は照合済み。audit ⚠0"}
