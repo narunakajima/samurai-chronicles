@@ -738,3 +738,6 @@
 {"ts": "2026-12-15T09:17:55+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep137", "step": "wait", "result": "ok", "retries": 0, "note": "冒頭動画 shorts 到着09:14 気づいた09:17（ユーザーの連絡）。見張りは main 到着で終了していたため自分では気づけず"}
 {"ts": "2026-12-15T09:37:56+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep137", "step": "wait", "result": "ok", "retries": 0, "note": "完成動画の確認待ち 開始09:37 approval-watch PID=94733 re=1797295069.750979"}
 {"ts": "2026-12-15T10:47:11+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep137", "step": "wait", "result": "ok", "retries": 0, "note": "完成動画の承認 到着10:46 気づいた10:47（approval-watch exit0）。answer=OK（upload=yes なし）"}
+{"ts": "2026-12-15T10:53:10+09:00", "kind": "applied", "agent": "sc-learn-writer", "episode": "ep137", "ids": ["SC2611-08", "SC2611-09"], "skipped": [], "reason": ""}
+{"ts": "2026-12-15T10:53:29+09:00", "kind": "call", "agent": "sc-learn-writer", "session": "6c4479e8-d13a-4965-8dcd-9fc38dacc330"}
+{"ts": "2026-12-15T10:53:34+09:00", "kind": "work", "agent": "sc-learn-writer", "episode": "ep137", "step": "1", "result": "ok", "retries": 0, "note": "台本完成。display_map71件、まとまりS02/S18/S19"}
