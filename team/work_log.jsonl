@@ -770,3 +770,4 @@
 {"ts": "2026-12-16T08:25:07+09:00", "kind": "applied", "agent": "sc-historian", "episode": "ep138", "ids": [], "skipped": ["SC2612-02", "SC2612-03"], "reason": "STEP 5-0（風体リサーチ）の依頼で、両アクションは STEP 3A の確認書向け。今回の作業に該当箇所がない"}
 {"ts": "2026-12-16T08:25:34+09:00", "kind": "call", "agent": "sc-historian", "session": "2018b360-0aa2-4a9a-9a08-c939f544fb71"}
 {"ts": "2026-12-16T08:25:37+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep138", "step": "5-0", "result": "ok", "retries": 0, "note": "彦斎・象山とも総髪。象山はひげあり（写真・証言）。サムネ作り直し要。アンカー 彦斎S06・象山S03"}
+{"ts": "2026-12-16T08:27:00+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep138", "step": "5B", "result": "ok", "retries": 0, "note": "アンカー彦斎S06 1回目で採用（総髪、頭部拡大で確認）。上端12pxの黒帯→5Cで切り取り"}
