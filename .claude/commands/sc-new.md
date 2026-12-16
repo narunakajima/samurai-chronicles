@@ -1204,6 +1204,22 @@ QAの `details` に含まれる楽器編成の説明も確認し、`has_vocals: 
 
 **Freesound が1回で0件のとき（2026-12-14〜）:** Freesound の新規候補が1回で0件（No new results）なら、その回は Freesound の再試行をせず、ライブラリの候補だけ（各役割3曲、計9曲）で選ぶ。空振りの繰り返しをしない。部分失敗の補完（`--start-slot`）の上限（bgm_partial_retry=2）は変えない。（2026-12-14 ユーザー承認、2026-11月次評価の提案5）
 
+#### ①-b Openverse（Wikimedia Commons）の補欠検索（2026-12-16〜・指示2026-12-16-003、本人承認済み・試行）
+
+Freesound は1番手のまま。**Freesound が0件・不合格の役割だけ**、補欠として `sc_bgm_openverse.py`（SC専用。共有の `freesound_download.py` には手を入れない）で1曲を探す。
+
+python3 $HOME/samurai-chronicles/sc_bgm_openverse.py --query "<2〜3語。orchestral/epic/cinematic を含む>" \
+  --role <intro|main|outro> --slot <4〜6。Freesoundと衝突しない番号> --out "$HOME/Desktop/SC/BGM"
+
+- 対象は Wikimedia Commons（source=wikimedia_audio）のみ、CC0 / CC BY のみ（NC・ND・SA は除外）。Jamendo は当面除外。入れる場合は CC0/CC BY のみとし、最初の数本は公開後の Content ID 申し立て有無を記録する。
+- 出典元での突き合わせ（フェイルクローズ）: スクリプトが採用前に Commons の曲ページでライセンス種別・バージョン・作者名・ファイルURLを照合する。確認できない曲・食い違う曲は保存されない。記録は ~/Desktop/SC/BGM/openverse_check.json。制作確認書に「出典元URL・確認日」を必ず残す（この記録から転記）。
+- 長さの下限は60秒。ogg/flac は自動で mp3（192kbps・最大300秒）に変換される。ループの継ぎ目は最終確認（sc_bgm_final_check.py）の実音声で見る。
+- 音声QA（sc_bgm_qa.py）は Openverse 経由も必須（exit 2 は不合格扱い）。
+- 0件（exit 3）なら Openverse は再試行せずライブラリのみで進める。bgm_partial_retry=2 は Freesound と Openverse の合算で数える。
+- credit は出典別で /tmp/sc_bgm_credits/ に直接書かれる（「CC BY 4.0 固定」にならない。CC0 は credit なし）。
+- 重複回避の鍵は「出典＋出典側ID」。bgm_library.json の origin 欄に STEP 4 の --add が記録し、次回以降は既出として除外される。
+- 試行評価: 5〜6本試し、QA通過率とライセンス確認の手間を team_log.py に記録（step=openverse）。月次評価で続行・縮小・取り下げを判定する。
+
 #### ② ライブラリから役割別に6曲（各役割2曲）選択
 
 `bgm_library.json` を読み込み、各役割のトーンに合うタグの曲を2曲ずつ選ぶ
@@ -1374,6 +1390,9 @@ for ROLE in intro main outro; do
     # 後から手直しが必要になる）。
     # SOUND_ID はファイル名の "_candidate_NN_{SOUND_ID}_" 部分から抽出する
     SOUND_ID=$(echo "$CHOSEN_STEM" | sed -E 's/^[a-z]+_candidate_[0-9]+_([0-9]+)_.*/\1/')
+    # ※ Openverse 経由の曲（STEP 3C ①-b）は /tmp/sc_bgm_credits/ に credit.txt と origin.json が既に
+    #   直接書かれているので、この lw_bgm_credits からのコピーは該当なしで素通りする（上書きしない）。
+    #   --add が origin.json を読んで bgm_library.json の origin 欄に出典を記録する。
     SRC_CREDIT=$(ls /tmp/lw_bgm_credits/*_"${SOUND_ID}"_*.credit.txt 2>/dev/null | head -1)
     if [ -n "$SRC_CREDIT" ]; then
       cp "$SRC_CREDIT" "/tmp/sc_bgm_credits/${CHOSEN_STEM}.credit.txt"
@@ -1405,7 +1424,7 @@ done
 # 該当エントリがあれば license を "CC BY"・credit を正しい文言に手動修正する。
 
 # /tmp の残 credit.txt をすべて削除
-rm -f /tmp/sc_bgm_credits/*.credit.txt
+rm -f /tmp/sc_bgm_credits/*.credit.txt /tmp/sc_bgm_credits/*.origin.json
 ```
 
 **⚠️ `~/Desktop/SC/` フォルダはこの時点では削除しない。**
