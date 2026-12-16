@@ -790,3 +790,6 @@
 {"ts": "2026-12-16T09:32:57+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep138", "step": "6", "result": "ok", "retries": 0, "note": "本編11:48（冒頭動画＋テイザー15.7秒）・Shorts 19.5秒（冒頭動画つき）・字幕185件。Tokio 表情ごとのコマを目視（S09は店主の肩に一部重なるが顔は出ている、許容）。video_sha=a0763f6dd100663d"}
 {"ts": "2026-12-16T09:33:18+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep138", "step": "wait", "result": "ok", "retries": 0, "note": "完成動画の確認待ち開始 09:33: approval-watch（--re 1797381191.742419）。SC2612-05"}
 {"ts": "2026-12-16T10:06:33+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep138", "step": "wait", "result": "ok", "retries": 0, "note": "完成動画の承認 到着 10:03（#cc-inbox）、監視の検知 10:06、取り込み 10:06。answer=OK、続けてアップロードまで（upload=yes なし）。SC2612-05"}
+{"ts": "2026-12-16T10:11:43+09:00", "kind": "applied", "agent": "sc-learn-writer", "episode": "ep138", "ids": ["SC2611-08", "SC2611-09"], "skipped": [], "reason": ""}
+{"ts": "2026-12-16T10:12:02+09:00", "kind": "call", "agent": "sc-learn-writer", "session": "2018b360-0aa2-4a9a-9a08-c939f544fb71"}
+{"ts": "2026-12-16T10:12:06+09:00", "kind": "work", "agent": "sc-learn-writer", "episode": "ep138", "step": "1", "result": "ok", "retries": 0, "note": "台本137文・まとまり2・display_map48"}
