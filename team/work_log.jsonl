@@ -786,3 +786,4 @@
 {"ts": "2026-12-16T08:46:55+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep138", "step": "wait", "result": "ok", "retries": 0, "note": "冒頭動画の到着待ち開始 08:46: sc_wait_opening.py（Drive）＋approval-watch 連絡待ちモード（#cc-inbox）。SC2612-05 適用"}
 {"ts": "2026-12-16T08:47:00+09:00", "kind": "applied", "agent": "sc-coordinator", "episode": "ep138", "ids": ["SC2612-05"], "skipped": [], "reason": ""}
 {"ts": "2026-12-16T08:47:00+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep138", "step": "5D", "result": "ok", "retries": 0, "note": "zoom_anchor: character_ref 8シーンをGeminiで再判定（JSONの推測値が残っていて自動判定がスキップされたため --scenes 指定）、Tokio の10シーンは画像を見て手入力。Tokio は S14 のみ左"}
+{"ts": "2026-12-16T09:05:42+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep138", "step": "wait", "result": "ok", "retries": 0, "note": "冒頭動画 到着 09:04（Driveルート）、気づき 09:05（sc_wait_opening.py の完了通知）。10.0秒・24fps・全240フレーム正常、後ろ姿・空の鞍・角なしを確認して採用。SC2612-05"}
