@@ -793,3 +793,10 @@
 {"ts": "2026-12-16T10:11:43+09:00", "kind": "applied", "agent": "sc-learn-writer", "episode": "ep138", "ids": ["SC2611-08", "SC2611-09"], "skipped": [], "reason": ""}
 {"ts": "2026-12-16T10:12:02+09:00", "kind": "call", "agent": "sc-learn-writer", "session": "2018b360-0aa2-4a9a-9a08-c939f544fb71"}
 {"ts": "2026-12-16T10:12:06+09:00", "kind": "work", "agent": "sc-learn-writer", "episode": "ep138", "step": "1", "result": "ok", "retries": 0, "note": "台本137文・まとまり2・display_map48"}
+{"ts": "2026-12-16T12:08:41+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep138", "step": "学習版承認", "result": "ok", "retries": 0, "note": "Muse経由 学習版OK・upload=yes（ts 1797390492.402369）"}
+{"ts": "2026-12-16T12:10:49+09:00", "kind": "call", "agent": "sc-community", "session": "2018b360-0aa2-4a9a-9a08-c939f544fb71"}
+{"ts": "2026-12-16T12:10:54+09:00", "kind": "work", "agent": "sc-community", "episode": "ep138", "step": "3.6", "result": "ok", "retries": 0, "note": "返信0件・見送り3件（ヘイト・AI批判・意味不明）"}
+{"ts": "2026-12-16T12:10:54+09:00", "kind": "work", "agent": "sc-community", "episode": "ep138", "step": "3.7", "result": "ok", "retries": 0, "note": "返信1件・見送り0件"}
+{"ts": "2026-12-16T12:11:26+09:00", "kind": "applied", "agent": "sc-manager", "episode": "ep138", "ids": ["SC2611-07", "SC2612-07"], "skipped": [], "reason": ""}
+{"ts": "2026-12-16T12:11:26+09:00", "kind": "applied", "agent": "sc-coordinator", "episode": "ep138", "ids": ["SC2612-05", "SC2612-06"], "skipped": [], "reason": ""}
+{"ts": "2026-12-16T12:11:34+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep138", "step": "進行", "result": "retry", "retries": 0, "note": "S01のフィルム調プロンプトで四隅に黒い角丸を作り編集長に指摘された（3%切り取りで対処）。学習版はS08の1文の読みを『かわかみ・げんさい』に替えて再ビルド。冒頭動画は到着1分後に検知。待ちはすべて team_log に記録。audit ⚠0"}
