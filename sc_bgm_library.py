@@ -122,6 +122,14 @@ def cmd_add(episode_id: str, bgm_file: Path, stem: str, role: str = None):
         entry["license"] = "CC BY"
         entry["credit"] = credit_path.read_text(encoding="utf-8").strip()
 
+    # Openverse 経由の曲は出典情報（origin）を記録する（sc_bgm_openverse.py が書く。重複回避の鍵＝出典＋出典側ID）
+    origin_path = Path(f"/tmp/sc_bgm_credits/{stem}.origin.json")
+    if origin_path.exists():
+        try:
+            entry["origin"] = json.loads(origin_path.read_text(encoding="utf-8"))
+        except Exception as e:
+            print(f"  ⚠️ origin.json を読めません（origin 欄なしで登録）: {e}")
+
     library.append(entry)
     _save_library(library)
     print(f"  ✓ ライブラリに追加: {rel_path}  tags={tags}")
