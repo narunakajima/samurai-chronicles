@@ -338,5 +338,16 @@
   "opening_video": {
     "main": "ep138_opening_main.mp4",
     "shorts": "ep138_opening_shorts.mp4"
+  },
+  "scheduled_at": "2026-12-26 03:00",
+  "youtube_url": "https://youtu.be/khO3Klbi-x8",
+  "shorts_url": "https://youtu.be/GesQewPHiNY",
+  "related_links": {
+    "channel": "SC",
+    "main_id": "khO3Klbi-x8",
+    "main_publish_at": "2026-12-26 03:00",
+    "short_id": "GesQewPHiNY",
+    "short_publish_at": "2026-12-26 03:00",
+    "attach_main_id_to_short": "khO3Klbi-x8"
   }
 }

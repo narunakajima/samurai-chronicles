@@ -1398,5 +1398,25 @@
         "video_id": "het1xyraXws"
       }
     ]
+  },
+  "kawakami_gensai": {
+    "display_name": "Kawakami Gensai",
+    "playlist_id": null,
+    "episodes": [
+      {
+        "episode_id": "ep138",
+        "video_id": "khO3Klbi-x8"
+      }
+    ]
+  },
+  "sakuma_shozan": {
+    "display_name": "Sakuma Shozan",
+    "playlist_id": null,
+    "episodes": [
+      {
+        "episode_id": "ep138",
+        "video_id": "khO3Klbi-x8"
+      }
+    ]
   }
 }
