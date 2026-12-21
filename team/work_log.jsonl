@@ -887,3 +887,4 @@
 {"ts": "2026-12-21T18:09:40+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep140", "step": "5C", "result": "ok", "retries": 0, "note": "進行可（teaser 差し替えの条件つき）。SC2611-07 適用"}
 {"ts": "2026-12-21T18:10:53+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep140", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05 冒頭動画待ち開始 18:10。sc_wait_opening.py PID 31008 、approval-watch PID 31010 。5分後に ps で確認"}
 {"ts": "2026-12-21T18:10:53+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep140", "step": "4/5D", "result": "ok", "retries": 0, "note": "Drive移動・BGM登録・zoom_anchor"}
+{"ts": "2026-12-21T18:15:53+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep140", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05 5分後の ps 確認を実施 18:15"}
