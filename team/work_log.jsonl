@@ -832,3 +832,4 @@
 {"ts": "2026-12-21T10:54:53+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep139", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05: 10:54 に ps で見張り2本の稼働を確認（sc_wait_opening.py pid 37689、approval-watch pid 37832）"}
 {"ts": "2026-12-21T10:54:53+09:00", "kind": "applied", "agent": "sc-coordinator", "episode": "ep139", "ids": ["SC2612-05"], "skipped": [], "reason": ""}
 {"ts": "2026-12-21T11:03:33+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep139", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05: 冒頭動画 到着 11:01、気づき 11:02（sc_wait_opening.py の通知）。中身確認（10秒・1280x720/720x1280・全体デコード正常）。needs_decision は『到着を待つ』で解決"}
+{"ts": "2026-12-21T11:54:45+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep139", "step": "6 動画・字幕生成", "result": "ok", "retries": 0, "note": ""}
