@@ -801,3 +801,10 @@
 {"ts": "2026-12-16T12:11:26+09:00", "kind": "applied", "agent": "sc-coordinator", "episode": "ep138", "ids": ["SC2612-05", "SC2612-06"], "skipped": [], "reason": ""}
 {"ts": "2026-12-16T12:11:34+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep138", "step": "進行", "result": "retry", "retries": 0, "note": "S01のフィルム調プロンプトで四隅に黒い角丸を作り編集長に指摘された（3%切り取りで対処）。学習版はS08の1文の読みを『かわかみ・げんさい』に替えて再ビルド。冒頭動画は到着1分後に検知。待ちはすべて team_log に記録。audit ⚠0"}
 {"ts": "2026-12-21T09:38:00+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep139", "step": "1 トピック確定", "result": "ok", "retries": 0, "note": ""}
+{"ts": "2026-12-21T09:42:13+09:00", "kind": "applied", "agent": "sc-planner", "episode": "ep139", "ids": [], "skipped": ["SC2611-04"], "reason": "STEP 1（補充）向けのアクションで、今回は STEP 1.5 の問いゲートのみのため。参考として英語圏の根拠と期待の1行は②に記載"}
+{"ts": "2026-12-21T09:42:30+09:00", "kind": "call", "agent": "sc-planner", "session": "e29c8873-2f97-4ca9-9204-a140dd204c80"}
+{"ts": "2026-12-21T09:42:32+09:00", "kind": "work", "agent": "sc-planner", "episode": "ep139", "step": "1.5", "result": "ok", "retries": 0, "note": "3案作成（推奨B）"}
+{"ts": "2026-12-21T09:43:06+09:00", "kind": "call", "agent": "sc-community", "session": "e29c8873-2f97-4ca9-9204-a140dd204c80"}
+{"ts": "2026-12-21T09:43:08+09:00", "kind": "work", "agent": "sc-community", "episode": "ep139", "step": "1.5", "result": "ok", "retries": 0, "note": "初見判定 A>B>C（Bは前提否定型で期待ずれ懸念）"}
+{"ts": "2026-12-21T09:44:17+09:00", "kind": "call", "agent": "sc-manager", "session": "e29c8873-2f97-4ca9-9204-a140dd204c80"}
+{"ts": "2026-12-21T09:44:22+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep139", "step": "1.5", "result": "ok", "retries": 0, "note": "案A推奨（Bの問いは自らの驚きで前提が崩れ ep124型の期待ずれの恐れ。Aは答えが期待を上回り藤木の研究で支えられる。秀吉名を題名・フックに。予想 CTR はい／インプレ はい。SC2612-07・SC2611-07 適用）"}
