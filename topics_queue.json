@@ -1499,14 +1499,15 @@
     },
     {
       "episode_id": "ep141",
-      "status": "pending",
+      "status": "in_production",
       "title": "The Warlord History Laughed At: Imagawa Yoshimoto and the Real Battle of Okehazama",
       "era": "Sengoku",
       "priority": "A",
       "person": "imagawa_yoshimoto",
       "angle": "military",
       "notes": "義元は主役では未登場。有名人物枠（相手役が織田信長、英語圏で定番の合戦）。桶狭間は ep003 S4・ep011 S3・ep016 S5・ep040 S6・ep061 S8 でいずれも1場面のみ、ep129 S5 は1文。すべて『嵐にまぎれた奇襲』の通説を信長・家康・利家の側から語っている。前回との違い: 負けた義元の側から1560年の行軍を追い、通説（谷間で休む大軍への迂回奇襲）と、『信長公記』の記述（義元の本陣は山の上、信長は正面から攻めた）・近年の正面攻撃説を比べ、『公家かぶれの愚将』という像が後世にどう作られたかまで描く。過去回の説明を訂正する形になるため、『よく知られた話ではこうだ』と置いてから検証し、ep003・ep011 の語りと食い違う点（窪地・奇襲・上洛目的）はエドワードが確度を決める。兵力は諸説あるので幅で示す。正面攻撃説も確定とは言わない。幸若舞『敦盛』の場面は ep135 の題材とつながるので1文まで。英語圏の根拠: 英語版Wikipedia単独記事「Battle of Okehazama」「Imagawa Yoshimoto」（正面攻撃説にも触れている）、TheCollector・EBSCO 等の解説記事。この名前で来る人の期待: 少数の信長が大軍を破った理由の説明。 → 2026-12-14: 編集長の採用条件: 「以前の報告では谷間の奇襲と伝えた」と本編で1文だけ認めて検証に入り、直前の嵐は『信長公記』にもあるので嵐まで否定しない。（補充提案はヘンリー、採用は編集長マーカス。2026-11-23ルール）",
-      "last_updated": "2026-12-14"
+      "last_updated": "2026-12-14",
+      "question": "Imagawa Yoshimoto had the bigger army, and the winner's own chronicle puts him on a hill. So how did he lose to about two thousand men?"
     },
     {
       "episode_id": "ep142",
