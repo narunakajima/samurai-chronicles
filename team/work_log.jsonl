@@ -900,3 +900,4 @@
 {"ts": "2026-12-21T20:11:50+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep140", "step": "学習版 2/3", "result": "retry", "retries": 0, "note": "S01 の『神谷ときお』が『かみお』と読まれ、自動の読みチェックを通過。台本を見せない書き起こしで発見し、1文だけ作り直した"}
 {"ts": "2026-12-21T21:03:45+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep140", "step": "学習版 3.5/3.6", "result": "retry", "retries": 0, "note": "動画・ショート完成。確認用の ffmpeg に *.mp4 を渡し、Drive のショートを上書き。手元の控えから復元（sha一致）。確認コマンドは入力を1ファイルずつ指定する"}
 {"ts": "2026-12-21T21:41:06+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep140", "step": "学習版 確認", "result": "ok", "retries": 0, "note": "Muse 経由で② OK、続けてアップロードまで（ts 1797856735.685209、upload=yes、video_sha 一致）"}
+{"ts": "2026-12-21T21:43:51+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep140", "step": "進行", "result": "retry", "retries": 0, "note": "本編の画角切れ（S04・S11）で動画を1回作り直し。学習版ショートを確認コマンドで上書きし控えから復元。担当の呼び出し9件すべて記録あり。audit ⚠0"}
