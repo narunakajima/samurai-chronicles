@@ -942,3 +942,4 @@
 {"ts": "2026-12-22T03:04:43+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep141", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05 見張りが3時間で時間切れ（03:04）。cc-inbox と自スレッドを自分で読み、承認0件を確認。approval-watch を張り直し PID 35927 35930  開始 03:04、5分後に ps 確認"}
 {"ts": "2026-12-22T03:09:42+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep141", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05 張り直した見張りの5分後の ps 確認を実施 03:09、稼働中"}
 {"ts": "2026-12-22T06:05:09+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep141", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05 見張りが2回目の時間切れ（06:04）。cc-inbox と自スレッドを読み承認0件。張り直し PID 69255 開始 06:05、5分後に ps 確認"}
+{"ts": "2026-12-22T06:10:09+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep141", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05 2回目の張り直しの5分後の ps 確認 06:10、稼働中 PID 69255"}
