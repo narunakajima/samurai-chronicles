@@ -820,3 +820,10 @@
 {"ts": "2026-12-21T09:58:30+09:00", "kind": "call", "agent": "sc-historian", "session": "e29c8873-2f97-4ca9-9204-a140dd204c80"}
 {"ts": "2026-12-21T09:58:38+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep139", "step": "5-0", "result": "ok", "retries": 0, "note": "秀吉: 普段は冠なし・月代＋前に折った小さな髷（立てない）、S09の謁見のみ黒の折烏帽子。QA例外を1項目追加"}
 {"ts": "2026-12-21T10:43:02+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep139", "step": "5B", "result": "ok", "retries": 0, "note": "本編20・Shorts8・顔・サムネ。S09 は家臣の髷が立ち1回作り直し。S02/S16 黒帯12pxを切り取り。S11本編・S10/S11 Shortsの警告は目視で許容"}
+{"ts": "2026-12-21T10:46:14+09:00", "kind": "applied", "agent": "sc-art-director", "episode": "ep139", "ids": ["SC2612-04"], "skipped": [], "reason": ""}
+{"ts": "2026-12-21T10:46:34+09:00", "kind": "call", "agent": "sc-art-director", "session": "e29c8873-2f97-4ca9-9204-a140dd204c80"}
+{"ts": "2026-12-21T10:46:46+09:00", "kind": "work", "agent": "sc-art-director", "episode": "ep139", "step": "5C", "result": "ok", "retries": 0, "note": "CRITICAL 2件（S09・S00_face、再生成済み）"}
+{"ts": "2026-12-21T10:46:46+09:00", "kind": "feedback", "agent": "sc-coordinator", "episode": "ep139", "source": "qa", "severity": "minor", "text": "5B で自分が目視で通した S09（秀吉の顔が丸くひげが白く S04 と不一致）と S00_face（髷が立つ）を、5C でアイリスが CRITICAL として指摘・再生成。頭部を拡大せず全体表示だけで通した。顔画像は最初から S04 頭部クロップを --ref-image に渡すべきだった"}
+{"ts": "2026-12-21T10:47:53+09:00", "kind": "call", "agent": "sc-manager", "session": "e29c8873-2f97-4ca9-9204-a140dd204c80"}
+{"ts": "2026-12-21T10:47:58+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep139", "step": "5C", "result": "ok", "retries": 0, "note": "統合確認: 進行可。S11 稲の季節は案1許容。S09・S00_face のずれは参照画像なしの生成が原因、5C で検出・解決済み"}
+{"ts": "2026-12-21T10:48:24+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep139", "step": "4", "result": "ok", "retries": 0, "note": "Drive移動・BGMは3曲ともライブラリ流用（CC0、クレジットなし）・確認書BGM欄更新"}

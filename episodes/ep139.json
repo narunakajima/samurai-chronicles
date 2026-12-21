@@ -249,5 +249,10 @@
       "tokio_expression": "neutral",
       "tokio_place": "Present"
     }
-  ]
+  ],
+  "bgm_sources": {
+    "intro": "BGM/ep127-BGM-intro.mp3",
+    "main": "BGM/ep024-BGM.mp3",
+    "outro": "BGM/ep090-BGM-outro.mp3"
+  }
 }
