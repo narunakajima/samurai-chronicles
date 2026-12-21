@@ -1475,14 +1475,15 @@
     },
     {
       "episode_id": "ep139",
-      "status": "pending",
+      "status": "in_production",
       "title": "The Peasant Who Took Every Peasant's Sword: Toyotomi Hideyoshi's Great Sword Hunt",
       "era": "Sengoku",
       "priority": "B",
       "person": "hideyoshi",
       "angle": "legacy",
       "notes": "秀吉5回目（ep005概観・ep012本能寺後13日・ep042朝鮮出兵・ep108晩年の粛清、ep060利休も関連）。過去回本文で刀狩は未扱い。農民出の秀吉が1588年の刀狩令と1591年の身分の取り決めで、自分のような成り上がりの道を閉じた皮肉が軸。刀狩令の文面（没収した刀を方広寺大仏の釘にするという建前）を一次資料として示し、建前と本当の狙い（一揆の防止・兵農分離）を分けて語る。「農民が完全に武装解除された」とは言わず、藤木久志の研究（村に刀が残った）も紹介。事件の顛末でなく秀吉の選択として構成。画のない制度の話になりがちなので、刀を差し出す村・大仏殿など人と場所が見える場面をシーンの軸に。英語圏の根拠: 英語版Wikipedia単独記事「Sword hunt」、「なぜ侍だけが刀を持てたか」という定番の疑問。 → 2026-12-07: 補充提案（ヘンリー）を編集長マーカスが採用（制作途中の判断は編集長、2026-11-23ルール）。",
-      "last_updated": "2026-12-07"
+      "last_updated": "2026-12-21",
+      "question": "In 1588, Toyotomi Hideyoshi ordered Japan's farmers to give up their swords. Yet their villages went on keeping bows, spears, and even guns for generations. So what did the Great Sword Hunt really take away?"
     },
     {
       "episode_id": "ep140",
