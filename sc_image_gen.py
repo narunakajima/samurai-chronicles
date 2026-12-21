@@ -417,6 +417,30 @@ def generate_face_with_appearance_ref(client, scene_prompt: str, character_ref: 
     return _generate_with_retry(client, ["\n\n".join(parts), ref_image], output_path)
 
 
+def generate_portrait_composed(client, scene_prompt: str, character_ref: str, output_path: Path,
+                               ref_image: types.Part = None) -> bool:
+    """縦長(9:16)を、縦用の指示（シーンの shorts_image_prompt）の構図で生成する（2026-12-21〜）。
+
+    generate_one_image_portrait は本編画像をそのまま縦に再構成するので、縦専用の構図を指示しても反映されない。
+    こちらは本編画像を、人物・髪型・衣服・場所・光の見本としてだけ使い、構図は scene_prompt に従う。"""
+    if ref_image is None:
+        return generate_one_image_portrait(client, scene_prompt, character_ref, output_path)
+    parts = [
+        "Cinematic vertical short film still, 9:16 format. Composed for portrait mobile viewing. "
+        + base_context(scene_prompt),
+    ]
+    if character_ref:
+        parts.append(f"Character reference: {character_ref}")
+    parts.append(f"Scene: {scene_prompt}")
+    parts.append(
+        "ATTACHED REFERENCE IMAGE: the already-approved horizontal image of this same scene. Match its "
+        "people (hairstyle, headwear, clothing, faces), architecture, props, light, colour and realism "
+        "exactly. Do NOT copy, crop or simply extend its composition: build a new vertical composition "
+        "that follows the Scene description above for framing, placement and scale."
+    )
+    return _generate_with_retry(client, ["\n\n".join(parts), ref_image], output_path)
+
+
 def _correction_note(issues: list, base_prompt: str = "") -> str:
     """QAで見つかった issue の種類ごとに、プロンプトへ追記する修正指示を組み立てる。"""
     notes = []
@@ -518,7 +542,7 @@ def build_retry_prompt(base_prompt: str, issues: list, level: int) -> str:
 
 # 出力サイズ検査（2026-11-06〜）。ep120 の S15 で 1600x672（比率2.38）が QA を通過し、
 # 手作業で切り出した。縦横比が期待値から外れたら、再生成し、最後の試行でも直らなければ中央で切り出す。
-PORTRAIT_GEN_FUNCS = {"generate_one_image_portrait", "generate_face_with_appearance_ref"}
+PORTRAIT_GEN_FUNCS = {"generate_one_image_portrait", "generate_portrait_composed", "generate_face_with_appearance_ref"}
 ASPECT_TOLERANCE = 0.03          # 期待比率からの許容ずれ（3%）
 OUT_SIZE_LANDSCAPE = (1376, 768)  # 16:9
 OUT_SIZE_PORTRAIT = (768, 1376)   # 9:16
@@ -842,6 +866,12 @@ def run(episode_id: str, scene_filter: list = None, shorts: bool = False, force:
     for scene in scenes:
         scene_id = scene["scene_id"]
         prompt = scene["image_prompt"]
+        scene_gen_func = gen_func
+        # 縦用の指示があるシーンは、それを生成とQAの両方に使う（2026-12-21〜。以前は読まれていなかった）
+        own_vertical = bool(shorts and scene.get("shorts_image_prompt"))
+        if own_vertical:
+            prompt = scene["shorts_image_prompt"]
+            scene_gen_func = generate_portrait_composed
         char_ref_name = scene.get("character_ref")
         char_ref = load_character_ref(char_ref_name)
         out_file = out_dir / f"S{scene_id:02d}.png"
@@ -873,8 +903,10 @@ def run(episode_id: str, scene_filter: list = None, shorts: bool = False, force:
 
         ref_label = f" [{char_ref_name}]" if char_ref_name else ""
         reuse_label = " (本編流用)" if ref_image is not None else ""
+        if own_vertical:
+            reuse_label = " (縦用の指示・本編を見本に)" if ref_image is not None else " (縦用の指示)"
         print(f"  S{scene_id:02d}{ref_label}{reuse_label} ", end="", flush=True)
-        qa = _generate_and_qa(client, gen_func, prompt, char_ref, out_file, scene_id, ref_image=ref_image)
+        qa = _generate_and_qa(client, scene_gen_func, prompt, char_ref, out_file, scene_id, ref_image=ref_image)
         qa_results.append(qa)
         if out_file.exists():
             saved.append(out_file)

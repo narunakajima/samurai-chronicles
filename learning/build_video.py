@@ -40,6 +40,7 @@ FONT_EN = "Avenir Next"
 # 長い文だけ、収まる大きさまで自動で下げる。
 TIERS_PAIR = [(88, 68), (80, 62), (72, 56), (64, 50), (56, 44)]  # 英語+日本語（英語, 日本語）
 TIERS_JA = [84, 76, 68, 60]   # 日本語だけ
+LONG_GROUP_CHARS = 120  # 3文のまとまりで、英文の合計がこれを超えたら1文ずつ大きく出す（短い3文は1枚のまま）
 TIERS_EN = [96, 88, 80, 72, 64]   # 英語だけ
 EN_CHAR_W = 0.45   # 英語1文字の平均の幅（文字サイズに対する比。Avenir Next 太字の実測 約0.36 に余裕を持たせた値）
 JA_CHAR_W = 0.82   # 日本語1文字の幅（Hiragino Sans の実測 約0.78 に余裕を持たせた値）
@@ -350,8 +351,8 @@ def build_ass(tl: dict, window=None, tokio_windows=()) -> tuple[str, list[tuple[
             # まとめた文の単語の時刻は、最初の文の開始からの秒に直してつなぐ
             en_words = [dict(w, s=w["s"] + x["start"] - ens[0]["start"], e=w["e"] + x["start"] - ens[0]["start"])
                         for x in ens for w in x.get("words", [])] if len(ens) > 1 else ens[0].get("words")
-            if ja_txt and len(ens) > 3:
-                # 長いまとまり（Tokio の自己紹介など。ep122〜）: 日本語（全体の訳）→ 英語を1文ずつ。
+            if ja_txt and (len(ens) > 3 or (len(ens) == 3 and len(en_txt) > LONG_GROUP_CHARS)):
+                # 長いまとまり（Tokio の自己紹介など。ep122〜。3文でも英文が長ければ対象、2026-12-21〜）: 日本語（全体の訳）→ 英語を1文ずつ。
                 # 全部を1枚に入れると文字が小さすぎて読めないため、日本語は聞いている間だけ出し、英語は今の文だけを大きく出す
                 text(g["chime"]["start"], ens[0]["start"], None, ja_txt, translation=True)
                 for m, x in enumerate(ens):
