@@ -174,7 +174,42 @@ _MEIJI_LAMP_SENTENCE = (
 )
 
 
-def base_context() -> str:
+# ── 農民の総髪（シーン単位の例外。2026-12-21〜・ep139 刀狩りで追加） ─────────────
+# image_prompt に目印 "FARMER HAIR RULE:" があるシーンだけ、農民・村人の男を月代なしで描く。
+# 侍・役人・書記は月代のまま。目印がないシーン・ほかの回・kamakura / meiji の動作は変わらない。
+FARMER_HAIR_MARKER = "FARMER HAIR RULE:"
+_FARMER_HAIR_CONTEXT = (
+    "SCENE EXCEPTION to the default male hairstyle: the farmers and villagers named under "
+    "'FARMER HAIR RULE' in the scene description have full, UNSHAVED heads of hair (no shaved "
+    "forehead, no shaved crown) tied roughly at the back. Only the samurai, officials, clerks and "
+    "scribes in the scene have the shaved pate and folded topknot. "
+)
+_FARMER_QA_HAIRSTYLE = (
+    "SCENE-SPECIFIC HAIRSTYLE OVERRIDE (takes priority over the HAIRSTYLE rules above): the men "
+    "covered by 'FARMER HAIR RULE' in the scene description (farmers, villagers, headman) must have "
+    "full UNSHAVED hair tied at the back, tied at the nape, or under a cloth or straw hat. For them "
+    "rules (b) and (c) do not apply: never flag their unshaved, slightly rough tied hair. Instead, "
+    "flag as HAIRSTYLE any such man who clearly shows a shaved forehead or shaved crown, or a clearly "
+    "modern haircut; ignore figures too small or blurred to judge, and do not treat an old man's "
+    "natural thinning as shaving. Samurai, officials, clerks and scribes still need the default "
+    "sakayaki and folded topknot.\n\n"
+)
+_FARMER_HAIR_CORRECTION = (
+    "Fix the hairstyle by role. Farmers and villagers covered by 'FARMER HAIR RULE' in the scene "
+    "description: full unshaved hair over the whole scalp with a natural front hairline, tied roughly "
+    "at the back — no shaved forehead, no shaved crown. Samurai, officials, clerks and scribes: a "
+    "proper sakayaki (front and top of the scalp shaved bare) with a small, compact topknot folded "
+    "forward. Do not swap the two, and no modern haircuts."
+)
+
+
+def _farmer_hair(scene_prompt: str) -> bool:
+    return ERA == "edo" and FARMER_HAIR_MARKER in scene_prompt
+
+
+def base_context(scene_prompt: str = "") -> str:
+    if _farmer_hair(scene_prompt):
+        return BASE_CONTEXT.replace(_EDO_HAIR_SENTENCE, _EDO_HAIR_SENTENCE + _FARMER_HAIR_CONTEXT)
     if ERA == "kamakura":
         return BASE_CONTEXT.replace(_EDO_HAIR_SENTENCE, _KAMAKURA_HAIR_SENTENCE)
     if ERA == "meiji":
@@ -319,7 +354,7 @@ def generate_one_image_portrait(client, scene_prompt: str, character_ref: str, o
     parts = [
         "Cinematic vertical short film still, 9:16 format. "
         "Subject centered and prominent in frame. Composed for portrait mobile viewing. "
-        + base_context(),
+        + base_context(scene_prompt),
     ]
     if character_ref:
         parts.append(f"Character reference: {character_ref}")
@@ -337,7 +372,7 @@ def generate_one_image(client, scene_prompt: str, character_ref: str, output_pat
     指示はBASE_CONTEXTのデフォルト髪型指示（月代のちょんまげ）等と競合し、標準から
     外れる容姿（本エピソードの蘭丸の若衆髷等）が度々巻き戻る問題が繰り返し発生したため
     （ep099で実証済みの対処。2026-09-10〜）。"""
-    parts = [base_context()]
+    parts = [base_context(scene_prompt)]
     if character_ref:
         parts.append(f"Character reference: {character_ref}")
     parts.append(f"Scene: {scene_prompt}")
@@ -366,7 +401,7 @@ def generate_face_with_appearance_ref(client, scene_prompt: str, character_ref: 
         return generate_one_image_portrait(client, scene_prompt, character_ref, output_path)
     parts = [
         "Cinematic vertical short film still, 9:16 format. Subject centered and prominent in frame. "
-        "Composed for portrait mobile viewing. " + base_context(),
+        "Composed for portrait mobile viewing. " + base_context(scene_prompt),
     ]
     if character_ref:
         parts.append(f"Character reference: {character_ref}")
@@ -382,7 +417,7 @@ def generate_face_with_appearance_ref(client, scene_prompt: str, character_ref: 
     return _generate_with_retry(client, ["\n\n".join(parts), ref_image], output_path)
 
 
-def _correction_note(issues: list) -> str:
+def _correction_note(issues: list, base_prompt: str = "") -> str:
     """QAで見つかった issue の種類ごとに、プロンプトへ追記する修正指示を組み立てる。"""
     notes = []
     seen = set()
@@ -409,6 +444,8 @@ def _correction_note(issues: list) -> str:
             notes.append(_KAMAKURA_HAIR_CORRECTION)
         elif prefix == "HAIRSTYLE" and prefix not in seen and ERA == "meiji":
             notes.append(_MEIJI_HAIR_CORRECTION)
+        elif prefix == "HAIRSTYLE" and prefix not in seen and _farmer_hair(base_prompt):
+            notes.append(_FARMER_HAIR_CORRECTION)
         elif prefix == "HAIRSTYLE" and prefix not in seen:
             notes.append(
                 "Fix the hairstyle: unless the character is explicitly a monk (including a samurai lay monk who has taken Buddhist vows, or a poet who lives and travels in a monk's robe with a fully shaved head such as Matsuo Basho and his companion Kawai Sora, drawn with a fully shaved head), woman, ninja, "
@@ -460,7 +497,7 @@ def build_retry_prompt(base_prompt: str, issues: list, level: int) -> str:
       フィードバックすることで再試行の的中率を上げる。
     - level 3以上（max_attempts を増やした場合用に残置）: 大きく構図を変える指示を追記。
     """
-    note = _correction_note(issues)
+    note = _correction_note(issues, base_prompt)
     prompt = base_prompt
     if note:
         prompt = f"{prompt}\n\nIMPORTANT CORRECTIONS: {note}"
@@ -646,6 +683,9 @@ def qa_image_with_gemini(client, image_path: str, image_prompt: str, scene_id: i
             end = qa_prompt.index("Scene description:")
             qa_prompt = (qa_prompt[:a] + _MEIJI_QA_ARCHITECTURE + _MEIJI_QA_HAIRSTYLE
                          + qa_prompt[end:])
+        elif _farmer_hair(image_prompt):
+            qa_prompt = qa_prompt.replace(
+                "Scene description:", _FARMER_QA_HAIRSTYLE + "Scene description:", 1)
 
         response = gm.generate_content(
             client,

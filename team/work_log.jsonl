@@ -842,3 +842,6 @@
 {"ts": "2026-12-21T14:37:20+09:00", "kind": "feedback", "agent": "sc-learn-writer", "episode": "ep139", "source": "user", "severity": "minor", "text": "学習版ショートの画像が博物館なのはよくない。別の画像に差し替えてほしい"}
 {"ts": "2026-12-21T14:46:03+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep139", "step": "学習版3.6", "result": "retry", "retries": 0, "note": "ショート背景をS17→S01へ差し替え（ユーザー指摘）"}
 {"ts": "2026-12-21T15:01:35+09:00", "kind": "feedback", "agent": "sc-historian", "episode": "ep139", "source": "user", "severity": "major", "text": "刀を差し出す農民が全員、月代＋髷の侍のような髪型になっている。農民は頭頂を剃らない総髪が史実なので、髪型を史実に合わせて直してほしい"}
+{"ts": "2026-12-21T15:06:09+09:00", "kind": "applied", "agent": "sc-historian", "episode": "ep139", "ids": [], "skipped": ["SC2612-02", "SC2612-03"], "reason": "農民の髪型の考証と画像指示の修正で、ナレーション照合・確認書を扱わない（両アクションはSTEP 3A向け）"}
+{"ts": "2026-12-21T15:06:33+09:00", "kind": "call", "agent": "sc-historian", "session": "e29c8873-2f97-4ca9-9204-a140dd204c80"}
+{"ts": "2026-12-21T15:06:38+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep139", "step": "5-0", "result": "ok", "retries": 0, "note": "農民の髪型の再考証（ユーザー指摘）。11シーン修正"}
