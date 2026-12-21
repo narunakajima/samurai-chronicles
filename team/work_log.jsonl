@@ -845,3 +845,6 @@
 {"ts": "2026-12-21T15:06:09+09:00", "kind": "applied", "agent": "sc-historian", "episode": "ep139", "ids": [], "skipped": ["SC2612-02", "SC2612-03"], "reason": "農民の髪型の考証と画像指示の修正で、ナレーション照合・確認書を扱わない（両アクションはSTEP 3A向け）"}
 {"ts": "2026-12-21T15:06:33+09:00", "kind": "call", "agent": "sc-historian", "session": "e29c8873-2f97-4ca9-9204-a140dd204c80"}
 {"ts": "2026-12-21T15:06:38+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep139", "step": "5-0", "result": "ok", "retries": 0, "note": "農民の髪型の再考証（ユーザー指摘）。11シーン修正"}
+{"ts": "2026-12-21T15:23:10+09:00", "kind": "applied", "agent": "sc-art-director", "episode": "ep139", "ids": ["SC2612-04"], "skipped": [], "reason": ""}
+{"ts": "2026-12-21T15:23:30+09:00", "kind": "call", "agent": "sc-art-director", "session": "e29c8873-2f97-4ca9-9204-a140dd204c80"}
+{"ts": "2026-12-21T15:23:37+09:00", "kind": "work", "agent": "sc-art-director", "episode": "ep139", "step": "5C", "result": "ok", "retries": 0, "note": "農民の髪型の修正（ユーザー指摘）。本編11枚・縦型4枚・S00_face"}
