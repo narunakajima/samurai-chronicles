@@ -834,3 +834,6 @@
 {"ts": "2026-12-21T11:03:33+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep139", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05: 冒頭動画 到着 11:01、気づき 11:02（sc_wait_opening.py の通知）。中身確認（10秒・1280x720/720x1280・全体デコード正常）。needs_decision は『到着を待つ』で解決"}
 {"ts": "2026-12-21T11:54:45+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep139", "step": "6 動画・字幕生成", "result": "ok", "retries": 0, "note": ""}
 {"ts": "2026-12-21T12:10:17+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep139", "step": "6確認", "result": "ok", "retries": 0, "note": "Muse経由で本編OK（upload=yesなし）。学習版へ"}
+{"ts": "2026-12-21T12:15:03+09:00", "kind": "applied", "agent": "sc-learn-writer", "episode": "ep139", "ids": ["SC2611-08", "SC2611-09"], "skipped": [], "reason": ""}
+{"ts": "2026-12-21T12:15:24+09:00", "kind": "call", "agent": "sc-learn-writer", "session": "e29c8873-2f97-4ca9-9204-a140dd204c80"}
+{"ts": "2026-12-21T12:15:34+09:00", "kind": "work", "agent": "sc-learn-writer", "episode": "ep139", "step": "学習版 STEP 1 台本", "result": "ok", "retries": 0, "note": ""}
