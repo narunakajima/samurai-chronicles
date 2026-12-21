@@ -841,3 +841,4 @@
 {"ts": "2026-12-21T13:48:48+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep139", "step": "学習版 STEP 3.5 動画", "result": "ok", "retries": 0, "note": ""}
 {"ts": "2026-12-21T14:37:20+09:00", "kind": "feedback", "agent": "sc-learn-writer", "episode": "ep139", "source": "user", "severity": "minor", "text": "学習版ショートの画像が博物館なのはよくない。別の画像に差し替えてほしい"}
 {"ts": "2026-12-21T14:46:03+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep139", "step": "学習版3.6", "result": "retry", "retries": 0, "note": "ショート背景をS17→S01へ差し替え（ユーザー指摘）"}
+{"ts": "2026-12-21T15:01:35+09:00", "kind": "feedback", "agent": "sc-historian", "episode": "ep139", "source": "user", "severity": "major", "text": "刀を差し出す農民が全員、月代＋髷の侍のような髪型になっている。農民は頭頂を剃らない総髪が史実なので、髪型を史実に合わせて直してほしい"}
