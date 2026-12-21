@@ -1442,5 +1442,25 @@
         "video_id": "Bxuo_xqIYeg"
       }
     ]
+  },
+  "imagawa_yoshimoto": {
+    "display_name": "Imagawa Yoshimoto",
+    "playlist_id": null,
+    "episodes": [
+      {
+        "episode_id": "ep141",
+        "video_id": "34bHJvYhJ44"
+      }
+    ]
+  },
+  "nobunaga_young": {
+    "display_name": "Nobunaga Young",
+    "playlist_id": null,
+    "episodes": [
+      {
+        "episode_id": "ep141",
+        "video_id": "34bHJvYhJ44"
+      }
+    ]
   }
 }

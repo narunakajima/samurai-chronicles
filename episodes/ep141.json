@@ -299,5 +299,16 @@
   },
   "opening_video": {
     "main": "ep141_opening_main.mp4"
+  },
+  "scheduled_at": "2027-01-02 03:00",
+  "youtube_url": "https://youtu.be/34bHJvYhJ44",
+  "shorts_url": "https://youtu.be/oU-L_grYmNU",
+  "related_links": {
+    "channel": "SC",
+    "main_id": "34bHJvYhJ44",
+    "main_publish_at": "2027-01-02 03:00",
+    "short_id": "oU-L_grYmNU",
+    "short_publish_at": "2027-01-02 03:00",
+    "attach_main_id_to_short": "34bHJvYhJ44"
   }
 }
