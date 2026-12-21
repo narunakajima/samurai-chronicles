@@ -938,3 +938,4 @@
 {"ts": "2026-12-22T00:03:49+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep141", "step": "6", "result": "ok", "retries": 0, "note": "本編・Shorts・字幕。字幕の時刻は sc_subtitle_gen.py の推定で最大約4秒ずれ、音声の無音区間に合わせて手直し"}
 {"ts": "2026-12-22T00:04:01+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep141", "step": "shared_context", "result": "ok", "retries": 0, "note": "D-2612-01 ep141: 防げた手戻り=Shorts用冒頭動画の作り直し1回（依頼文で兵の向きを未指定）。防げた判断待ち=なし"}
 {"ts": "2026-12-22T00:04:17+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep141", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05 完成動画の確認待ち開始 00:04。approval-watch PID 3132（re=1797865447.447399）"}
+{"ts": "2026-12-22T00:09:22+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep141", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05 5分後の ps 確認を実施 00:09（完成動画の確認待ち）"}
