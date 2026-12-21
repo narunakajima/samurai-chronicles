@@ -940,3 +940,4 @@
 {"ts": "2026-12-22T00:04:17+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep141", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05 完成動画の確認待ち開始 00:04。approval-watch PID 3132（re=1797865447.447399）"}
 {"ts": "2026-12-22T00:09:22+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep141", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05 5分後の ps 確認を実施 00:09（完成動画の確認待ち）"}
 {"ts": "2026-12-22T03:04:43+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep141", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05 見張りが3時間で時間切れ（03:04）。cc-inbox と自スレッドを自分で読み、承認0件を確認。approval-watch を張り直し PID 35927 35930  開始 03:04、5分後に ps 確認"}
+{"ts": "2026-12-22T03:09:42+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep141", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05 張り直した見張りの5分後の ps 確認を実施 03:09、稼働中"}
