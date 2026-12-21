@@ -914,3 +914,6 @@
 {"ts": "2026-12-21T22:40:18+09:00", "kind": "call", "agent": "sc-writer", "session": "eebe091c-8f9e-417c-99b9-e73310f7ce8f"}
 {"ts": "2026-12-21T22:40:56+09:00", "kind": "work", "agent": "sc-writer", "episode": "ep141", "step": "2A", "result": "ok", "retries": 0, "note": "20シーン・形式の不備なし。留保表現の多さは3Aで確認"}
 {"ts": "2026-12-21T22:46:19+09:00", "kind": "applied", "agent": "sc-historian", "episode": "ep141", "ids": ["SC2612-02", "SC2612-03"], "skipped": [], "reason": ""}
+{"ts": "2026-12-21T22:49:06+09:00", "kind": "call", "agent": "sc-historian", "session": "eebe091c-8f9e-417c-99b9-e73310f7ce8f"}
+{"ts": "2026-12-21T22:49:12+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep141", "step": "3A", "result": "ok", "retries": 0, "note": "❌7件・要修正を自動修正。最優先2点は原文で成立"}
+{"ts": "2026-12-21T22:49:12+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep141", "source": "qa", "severity": "minor", "text": "3Aの❌7件: S03 敦盛を『確認できない』と書いた（この日の記事に明記）、S03 信長26歳→満25歳、S09 Chiaki→Senshu、S11 演説の場所（山のふもと→中島砦）、S05 兵糧入れの別年説の言い方、S02 暦の言い方、S14 教科書が輿を笑うと書いた（該当段に輿なし）。留保表現が15か所と多すぎた"}
