@@ -44,7 +44,7 @@ from pathlib import Path
 BASE_DIR = Path(__file__).parent
 OPENVERSE_API = "https://api.openverse.org/v1/audio/"
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
-UA = "SamuraiChronicles-BGM/1.0 (naru.nakajima@gmail.com)"   # Wikimedia の User-Agent ポリシー
+UA = "SamuraiChronicles-BGM/1.0 (https://samurai-chronicles.com)"   # Wikimedia の User-Agent ポリシー（連絡先は公式サイト。個人のアドレスは送らない。2026-12-21 ユーザー決定）
 
 ALLOWED_SOURCES = {"wikimedia_audio"}          # Jamendo は当面除外
 ALLOWED_LICENSES = {"cc0", "by"}               # NC・ND・SA は除外（pdm 等も対象外）
