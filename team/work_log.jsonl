@@ -811,3 +811,6 @@
 {"ts": "2026-12-21T09:48:39+09:00", "kind": "applied", "agent": "sc-writer", "episode": "ep139", "ids": ["SC2611-01", "SC2612-01"], "skipped": [], "reason": ""}
 {"ts": "2026-12-21T09:48:58+09:00", "kind": "call", "agent": "sc-writer", "session": "e29c8873-2f97-4ca9-9204-a140dd204c80"}
 {"ts": "2026-12-21T09:49:08+09:00", "kind": "work", "agent": "sc-writer", "episode": "ep139", "step": "2A", "result": "ok", "retries": 0, "note": ""}
+{"ts": "2026-12-21T09:50:43+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep139", "step": "3C", "result": "ok", "retries": 0, "note": "Freesound 1回で0件→再試行せずライブラリのみ（intro ep127-BGM-intro / main ep024-BGM / outro ep090-BGM-outro）。Openverse補欠は連絡先の扱いの問題で未使用（要対応）"}
+{"ts": "2026-12-21T09:54:16+09:00", "kind": "applied", "agent": "sc-historian", "episode": "ep139", "ids": ["SC2612-02", "SC2612-03"], "skipped": [], "reason": ""}
+{"ts": "2026-12-21T09:54:39+09:00", "kind": "call", "agent": "sc-historian", "session": "e29c8873-2f97-4ca9-9204-a140dd204c80"}
