@@ -863,3 +863,5 @@
 {"ts": "2026-12-21T17:22:14+09:00", "kind": "call", "agent": "sc-community", "session": "12180542-02c2-4b1e-845b-bfa491a8a542"}
 {"ts": "2026-12-21T17:22:29+09:00", "kind": "work", "agent": "sc-community", "episode": "ep140", "step": "1.5", "result": "ok", "retries": 0, "note": "初見判定: C>A>B"}
 {"ts": "2026-12-21T17:23:51+09:00", "kind": "applied", "agent": "sc-manager", "episode": "ep140", "ids": ["SC2612-07"], "skipped": ["SC2611-07"], "reason": "問いゲートとトピック採否では作り直し・差し戻しが無く対象外。統合確認・最終判定で発生すれば適用する"}
+{"ts": "2026-12-21T17:24:09+09:00", "kind": "call", "agent": "sc-manager", "session": "12180542-02c2-4b1e-845b-bfa491a8a542"}
+{"ts": "2026-12-21T17:24:33+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep140", "step": "1.5", "result": "ok", "retries": 0, "note": "案A推奨（Cの鬼の身の上を驚きと山場に統合、フック書き直し）。次点C。3Aで『小右記』の調度献上を最優先確認。予想: CTRはい／インプレいいえ。補充5件は条件付き採用"}
