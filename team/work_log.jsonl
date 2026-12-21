@@ -874,3 +874,4 @@
 {"ts": "2026-12-21T17:42:07+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep140", "step": "3A", "result": "ok", "retries": 0, "note": "❌6件・⚠️10件を修正"}
 {"ts": "2026-12-21T17:42:07+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep140", "step": "5-0", "result": "ok", "retries": 0, "note": ""}
 {"ts": "2026-12-21T17:42:07+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep140", "source": "qa", "severity": "minor", "text": "3Aで❌6件: S03 日記の言葉でない『famous』を日記が書いたとした／S10 一行の人数（保昌と従者が抜けた）／S12 首を落とした主体／S16『鬼に横道なし』の出典／S17 後世の版が鬼の言い分を省いたとした／S20 国守が自分で櫃を運んだ"}
+{"ts": "2026-12-21T17:58:07+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep140", "step": "5A/5B 素材生成", "result": "ok", "retries": 0, "note": ""}
