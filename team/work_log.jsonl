@@ -885,3 +885,5 @@
 {"ts": "2026-12-21T18:09:40+09:00", "kind": "feedback", "agent": "sc-historian", "episode": "ep140", "source": "manager", "severity": "minor", "text": "ep140 S01・S02・S07: 門の中の人数（S01・S02）と、平安の家に白い紙の窓を描かないこと（S07）の指定漏れが 3A を通り、門内の人だかりと格子の紙窓が描かれた。3A で背景の人数と建具を確かめれば防げた"}
 {"ts": "2026-12-21T18:09:40+09:00", "kind": "feedback", "agent": "sc-coordinator", "episode": "ep140", "source": "manager", "severity": "minor", "text": "ep140 S03・S20: 琴の上の文字のような白い印と、提灯の黒い文字が自動QAを通り、5C まで残った。プロンプトには文字なしの指定があったので、5B の直後に琴・提灯・布を拡大して見れば防げた"}
 {"ts": "2026-12-21T18:09:40+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep140", "step": "5C", "result": "ok", "retries": 0, "note": "進行可（teaser 差し替えの条件つき）。SC2611-07 適用"}
+{"ts": "2026-12-21T18:10:53+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep140", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05 冒頭動画待ち開始 18:10。sc_wait_opening.py PID 31008 、approval-watch PID 31010 。5分後に ps で確認"}
+{"ts": "2026-12-21T18:10:53+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep140", "step": "4/5D", "result": "ok", "retries": 0, "note": "Drive移動・BGM登録・zoom_anchor"}

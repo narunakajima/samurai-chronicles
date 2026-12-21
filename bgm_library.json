@@ -717,7 +717,8 @@
       "ep100",
       "ep111",
       "ep108",
-      "ep127"
+      "ep127",
+      "ep140"
     ]
   },
   {
@@ -1037,7 +1038,8 @@
     "used_in": [
       "ep086",
       "ep108",
-      "ep129"
+      "ep129",
+      "ep140"
     ]
   },
   {
@@ -1434,5 +1436,25 @@
     "used_in": [
       "ep132"
     ]
+  },
+  {
+    "id": "ep140-BGM-main",
+    "path": "BGM/ep140-BGM-main.mp3",
+    "duration": 0,
+    "license": "CC BY",
+    "credit": "🎵 Music: Epic Drone Shots 001 by Sascha Ende (Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Epic_Drone_Shots_001_by_Sascha_Ende.mp3) — CC BY 4.0",
+    "tags": [
+      "epic"
+    ],
+    "used_in": [
+      "ep140"
+    ],
+    "origin": {
+      "source": "wikimedia_audio",
+      "source_id": "200679461",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Epic_Drone_Shots_001_by_Sascha_Ende.mp3",
+      "license_version": "CC BY 4.0",
+      "checked_on": "2026-12-21"
+    }
   }
 ]
