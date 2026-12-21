@@ -329,7 +329,7 @@ def main():
     rec.update({"short_id": short_id, "publish_at": a.publish_at, "now": a.now, "related_video_set": False})
     save_rec(ep_id, rec)
     print(f"\n✅ 完了\n  本編: https://youtu.be/{main_id}\n  ショート: https://youtu.be/{short_id}\n  記録: {rec_path(ep_id)}"
-          "\n  次: ショートの関連動画を設定する（/sc-upload STEP 3.7。API では設定できないので Chrome で行う）")
+          "\n  ショートの関連動画は公開後に Muse が設定します（公開10分後。セッションでは設定しない）")
 
 
 if __name__ == "__main__":
