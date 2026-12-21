@@ -893,3 +893,4 @@
 {"ts": "2026-12-21T19:22:44+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep140", "step": "6", "result": "ok", "retries": 0, "note": "作り直し後の動画を確認。S04・S11の頭切れ解消、BGM切り替わりの語りも書き起こしで確認"}
 {"ts": "2026-12-21T19:22:44+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep140", "step": "shared_context", "result": "ok", "retries": 0, "note": "D-2612-01 試行: STEP 0 で読んだが、この回で使う項目はなかった"}
 {"ts": "2026-12-21T19:22:44+09:00", "kind": "applied", "agent": "sc-coordinator", "episode": "ep140", "ids": ["SC2612-05", "SC2612-06"], "skipped": [], "reason": ""}
+{"ts": "2026-12-21T19:43:59+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep140", "step": "本編確認", "result": "ok", "retries": 0, "note": "ユーザーOK（Muse経由 19:41、検知 19:43）。直しの指摘なし。upload=yes なし"}
