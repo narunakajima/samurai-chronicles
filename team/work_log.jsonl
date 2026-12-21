@@ -869,3 +869,8 @@
 {"ts": "2026-12-21T17:30:45+09:00", "kind": "call", "agent": "sc-writer", "session": "12180542-02c2-4b1e-845b-bfa491a8a542"}
 {"ts": "2026-12-21T17:30:50+09:00", "kind": "work", "agent": "sc-writer", "episode": "ep140", "step": "2A", "result": "ok", "retries": 0, "note": ""}
 {"ts": "2026-12-21T17:32:25+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep140", "step": "openverse", "result": "ok", "retries": 0, "note": "Freesound 3クエリ0件→Openverse各役割1回: main/outroで同じ1曲（Sascha Ende, CC BY 4.0）が合格、introは0件。QA合格、mainに採用予定。確認の手間は約1分"}
+{"ts": "2026-12-21T17:41:23+09:00", "kind": "applied", "agent": "sc-historian", "episode": "ep140", "ids": ["SC2612-02", "SC2612-03"], "skipped": [], "reason": ""}
+{"ts": "2026-12-21T17:41:48+09:00", "kind": "call", "agent": "sc-historian", "session": "12180542-02c2-4b1e-845b-bfa491a8a542"}
+{"ts": "2026-12-21T17:42:07+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep140", "step": "3A", "result": "ok", "retries": 0, "note": "❌6件・⚠️10件を修正"}
+{"ts": "2026-12-21T17:42:07+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep140", "step": "5-0", "result": "ok", "retries": 0, "note": ""}
+{"ts": "2026-12-21T17:42:07+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep140", "source": "qa", "severity": "minor", "text": "3Aで❌6件: S03 日記の言葉でない『famous』を日記が書いたとした／S10 一行の人数（保昌と従者が抜けた）／S12 首を落とした主体／S16『鬼に横道なし』の出典／S17 後世の版が鬼の言い分を省いたとした／S20 国守が自分で櫃を運んだ"}
