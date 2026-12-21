@@ -316,5 +316,16 @@
   "opening_video": {
     "main": "ep140_opening_main.mp4",
     "shorts": "ep140_opening_shorts.mp4"
+  },
+  "scheduled_at": "2026-12-31 03:00",
+  "youtube_url": "https://youtu.be/Bxuo_xqIYeg",
+  "shorts_url": "https://youtu.be/N7J4qGk2kPY",
+  "related_links": {
+    "channel": "SC",
+    "main_id": "Bxuo_xqIYeg",
+    "main_publish_at": "2026-12-31 03:00",
+    "short_id": "N7J4qGk2kPY",
+    "short_publish_at": "2026-12-31 03:00",
+    "attach_main_id_to_short": "Bxuo_xqIYeg"
   }
 }

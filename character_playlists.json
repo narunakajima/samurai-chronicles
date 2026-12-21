@@ -1422,5 +1422,25 @@
         "video_id": "khO3Klbi-x8"
       }
     ]
+  },
+  "minamoto_no_yorimitsu": {
+    "display_name": "Minamoto No Yorimitsu",
+    "playlist_id": null,
+    "episodes": [
+      {
+        "episode_id": "ep140",
+        "video_id": "Bxuo_xqIYeg"
+      }
+    ]
+  },
+  "shuten_doji": {
+    "display_name": "Shuten Doji",
+    "playlist_id": null,
+    "episodes": [
+      {
+        "episode_id": "ep140",
+        "video_id": "Bxuo_xqIYeg"
+      }
+    ]
   }
 }
