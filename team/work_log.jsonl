@@ -816,3 +816,6 @@
 {"ts": "2026-12-21T09:54:39+09:00", "kind": "call", "agent": "sc-historian", "session": "e29c8873-2f97-4ca9-9204-a140dd204c80"}
 {"ts": "2026-12-21T09:54:45+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep139", "step": "3A", "result": "ok", "retries": 0, "note": "❌0、⚠️要修正9件・画像プロンプト6件を自動修正、視聴者獲得QA問題なし"}
 {"ts": "2026-12-21T09:54:49+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep139", "source": "qa", "severity": "minor", "text": "3A ⚠️要修正9件: S04 rules Japan→most of Japan／S05 1588年の大仏は造営着手段階／S08・S15 幕府は鉄砲を数えたが没収せず／S09 海賊停止令の表現と対象海域／S10『侍だけ』→二本差しが侍の印／S12 S02と矛盾／S15 1876年は former samurai／S16 出典なしの一文を藤木説に帰属。季節語の不統一（S08紅葉・S16 autumn）も修正"}
+{"ts": "2026-12-21T09:58:10+09:00", "kind": "applied", "agent": "sc-historian", "episode": "ep139", "ids": [], "skipped": ["SC2612-02", "SC2612-03"], "reason": "STEP 5-0（風体リサーチ）は確認書・ナレーション照合を行わない工程で、両アクションはSTEP 3A向け"}
+{"ts": "2026-12-21T09:58:30+09:00", "kind": "call", "agent": "sc-historian", "session": "e29c8873-2f97-4ca9-9204-a140dd204c80"}
+{"ts": "2026-12-21T09:58:38+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep139", "step": "5-0", "result": "ok", "retries": 0, "note": "秀吉: 普段は冠なし・月代＋前に折った小さな髷（立てない）、S09の謁見のみ黒の折烏帽子。QA例外を1項目追加"}

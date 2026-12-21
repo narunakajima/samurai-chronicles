@@ -425,7 +425,8 @@ def _correction_note(issues: list) -> str:
                 "forehead and crown are NOT shaved, keep that character's unshaved hair exactly as "
                 "described and apply this fix only to the other men (for example, Yasuke, the Black "
                 "African man in Oda Nobunaga's service, keeps his short close-cropped natural hair "
-                "with no shaved pate and no topknot)."
+                "with no shaved pate and no topknot). Likewise, if the scene description explicitly puts a plain black court cap (eboshi) "
+                "on a specific character, keep the cap on that character and do not remove it."
             )
         elif prefix == "DISTORTION" and prefix not in seen:
             notes.append(
@@ -621,7 +622,7 @@ def qa_image_with_gemini(client, image_path: str, image_prompt: str, scene_id: i
             "The only valid exceptions are: a monk's fully shaved head, a woman's hair, a ninja's "
             "covered/hidden hair, an explicitly masterless ronin or low-status character whose "
             "scene description calls for deliberately unkempt/unbound hair as a character choice, "
-            "young children (forelock/maegami styles), a warlord or samurai who has taken Buddhist vows (a nyudo lay monk such as the older Takeda Nobutora or Takeda Shingen) shown with a fully shaved head and no topknot when the scene description explicitly calls for it, a haikai poet or his travelling companion who dresses in a monk-style robe with a fully shaved head and no topknot (Matsuo Basho and Kawai Sora, who were not ordained priests but shaved their heads like monks) when the scene description explicitly calls for it, a chasen-mage (upright tea-whisk topknot tied at the back of the crown, Oda Nobunaga's signature style) when the scene description explicitly calls for it, a short cropped zangiri-style cut with no topknot and no shaved pate (Takasugi Shinsaku after 1863, per his surviving 1866 photograph) when the scene description explicitly calls for it, "
+            "young children (forelock/maegami styles), a warlord or samurai who has taken Buddhist vows (a nyudo lay monk such as the older Takeda Nobutora or Takeda Shingen) shown with a fully shaved head and no topknot when the scene description explicitly calls for it, a haikai poet or his travelling companion who dresses in a monk-style robe with a fully shaved head and no topknot (Matsuo Basho and Kawai Sora, who were not ordained priests but shaved their heads like monks) when the scene description explicitly calls for it, a chasen-mage (upright tea-whisk topknot tied at the back of the crown, Oda Nobunaga's signature style) when the scene description explicitly calls for it, a plain black court cap (eboshi or kanmuri) worn over the topknot so that the crown is hidden (e.g. Toyotomi Hideyoshi at a formal audience, as in his surviving portraits) when the scene description explicitly calls for it — this covers only that character, a short cropped zangiri-style cut with no topknot and no shaved pate (Takasugi Shinsaku after 1863, per his surviving 1866 photograph) when the scene description explicitly calls for it, "
             "a specific character whose scene description explicitly states that his forehead and crown are NOT shaved "
             "(a deliberate per-character exception, e.g. Ishikawa Goemon's grown-out shaggy hair tied at the nape, Yasuke's (the Black African man in Oda Nobunaga's service) short close-cropped tightly coiled natural hair with no shaved pate and no topknot, or a "
             "Kabuki actor's bushy stage wig) — this exception covers only that character, and every other man in the "
