@@ -3159,3 +3159,5 @@
 {"ts": "2026-12-21T10:45:12+09:00", "model": "gemini-3.8-flash", "in_tokens": 2610, "out_tokens": 15, "usd": 0.002014, "estimated": false, "episode": "", "step": "", "script": "sc_image_gen.py", "note": ""}
 {"ts": "2026-12-21T10:45:50+09:00", "model": "gemini-nano-banana-2.1", "in_tokens": 2688, "out_tokens": 1601, "usd": 0.04803, "estimated": false, "episode": "", "step": "image", "script": "sc_image_gen.py", "note": ""}
 {"ts": "2026-12-21T10:45:54+09:00", "model": "gemini-3.8-flash", "in_tokens": 2567, "out_tokens": 15, "usd": 0.001981, "estimated": false, "episode": "", "step": "", "script": "sc_image_gen.py", "note": ""}
+{"ts": "2026-12-21T10:48:49+09:00", "model": "gemini-3.8-flash", "in_tokens": 1407, "out_tokens": 17, "usd": 0.001119, "estimated": false, "episode": "", "step": "", "script": "sc_zoom_anchor.py", "note": ""}
+{"ts": "2026-12-21T10:48:53+09:00", "model": "gemini-3.8-flash", "in_tokens": 1407, "out_tokens": 17, "usd": 0.001119, "estimated": false, "episode": "", "step": "", "script": "sc_zoom_anchor.py", "note": ""}
