@@ -819,3 +819,4 @@
 {"ts": "2026-12-21T09:58:10+09:00", "kind": "applied", "agent": "sc-historian", "episode": "ep139", "ids": [], "skipped": ["SC2612-02", "SC2612-03"], "reason": "STEP 5-0（風体リサーチ）は確認書・ナレーション照合を行わない工程で、両アクションはSTEP 3A向け"}
 {"ts": "2026-12-21T09:58:30+09:00", "kind": "call", "agent": "sc-historian", "session": "e29c8873-2f97-4ca9-9204-a140dd204c80"}
 {"ts": "2026-12-21T09:58:38+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep139", "step": "5-0", "result": "ok", "retries": 0, "note": "秀吉: 普段は冠なし・月代＋前に折った小さな髷（立てない）、S09の謁見のみ黒の折烏帽子。QA例外を1項目追加"}
+{"ts": "2026-12-21T10:43:02+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep139", "step": "5B", "result": "ok", "retries": 0, "note": "本編20・Shorts8・顔・サムネ。S09 は家臣の髷が立ち1回作り直し。S02/S16 黒帯12pxを切り取り。S11本編・S10/S11 Shortsの警告は目視で許容"}
