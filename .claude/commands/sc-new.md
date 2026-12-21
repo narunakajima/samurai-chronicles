@@ -128,7 +128,7 @@ STEP 3A/3B/3C はすべて完了してから一括で完了報告する（個別
 
 - エピソードJSON: `$HOME/samurai-chronicles/episodes/`
 - トピックキュー: `$HOME/samurai-chronicles/topics_queue.json`
-- Google Drive: `~/Library/CloudStorage/GoogleDrive-naru.nakajima@gmail.com/マイドライブ/samurai-chronicles/`
+- Google Drive: `~/Library/CloudStorage/GoogleDrive-<アカウント>/マイドライブ/samurai-chronicles/`
 
 ---
 
@@ -1230,7 +1230,7 @@ python3 $HOME/samurai-chronicles/sc_bgm_openverse.py --query "<2〜3語。orches
 選んだ6件を `~/Desktop/SC/BGM/` にコピー（試聴用の一時コピー。選択後は削除）：
 
 ```bash
-DRIVE="$HOME/Library/CloudStorage/GoogleDrive-naru.nakajima@gmail.com/マイドライブ/samurai-chronicles"
+DRIVE="$(echo $HOME/Library/CloudStorage/GoogleDrive-*/マイドライブ/samurai-chronicles)"
 cp "$DRIVE/<path1>" "$HOME/Desktop/SC/BGM/intro_library_01_<lib_id>.mp3"
 cp "$DRIVE/<path2>" "$HOME/Desktop/SC/BGM/intro_library_02_<lib_id>.mp3"
 cp "$DRIVE/<path3>" "$HOME/Desktop/SC/BGM/main_library_01_<lib_id>.mp3"
@@ -1358,7 +1358,7 @@ BGMの`bgm_library.json`本登録が「まだ承認されていないBGM」に�
 すべてOKが取れたら、デスクトップのファイルをGoogle Driveエピソードフォルダへ移動する：
 
 ```bash
-DRIVE="$HOME/Library/CloudStorage/GoogleDrive-naru.nakajima@gmail.com/マイドライブ/samurai-chronicles/ep{NNN}"
+DRIVE="$(echo $HOME/Library/CloudStorage/GoogleDrive-*/マイドライブ/samurai-chronicles)/ep{NNN}"
 mkdir -p "$DRIVE/audio" "$DRIVE/images" "$DRIVE/images_shorts"
 
 # 制作確認書を移動

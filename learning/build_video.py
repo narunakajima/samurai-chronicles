@@ -25,7 +25,9 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent.parent))  # sc_video_gen（Tokio の合成）を使う
 
 BASE_DIR = Path(__file__).parent
-DRIVE = Path.home() / "Library/CloudStorage/GoogleDrive-naru.nakajima@gmail.com/マイドライブ/samurai-chronicles"
+from sc_paths import GDRIVE_DIRNAME  # noqa: E402  Drive の場所（アドレスを直書きしない）
+
+DRIVE = Path.home() / f"Library/CloudStorage/{GDRIVE_DIRNAME}/マイドライブ/samurai-chronicles"
 
 W, H = 1920, 1080
 FPS = 24

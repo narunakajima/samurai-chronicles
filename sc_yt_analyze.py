@@ -23,6 +23,8 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from sc_paths import GDRIVE_DIRNAME  # Drive の場所（アドレスを直書きしない）
+
 BASE_DIR = Path(__file__).parent
 # 2026-10-04: 保存先をGoogle Driveの同期フォルダに移した（MacBook・iMacで共有するため。
 # Reporting APIは古いレポートを一定期間で消すので、どちらの端末で取得した分も1か所に残す。
@@ -31,7 +33,7 @@ GDRIVE_ROOT = (
     Path.home()
     / "Library"
     / "CloudStorage"
-    / "GoogleDrive-naru.nakajima@gmail.com"
+    / GDRIVE_DIRNAME
     / "マイドライブ"
     / "samurai-chronicles"
 )

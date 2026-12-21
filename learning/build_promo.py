@@ -23,7 +23,10 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 BASE_DIR = Path(__file__).parent
 SC_DIR = BASE_DIR.parent
-DRIVE = Path.home() / "Library/CloudStorage/GoogleDrive-naru.nakajima@gmail.com/マイドライブ/samurai-chronicles"
+sys.path.append(str(Path(__file__).resolve().parent.parent))  # リポジトリ直下の sc_paths を使う
+from sc_paths import GDRIVE_DIRNAME  # noqa: E402  Drive の場所（アドレスを直書きしない）
+
+DRIVE = Path.home() / f"Library/CloudStorage/{GDRIVE_DIRNAME}/マイドライブ/samurai-chronicles"
 
 # ---- 毎回共通のコンセプト（ここを変えると全回のサムネイル・ショートが変わる）
 COPY_1 = "日本史を聴くだけで"

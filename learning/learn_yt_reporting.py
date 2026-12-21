@@ -33,7 +33,10 @@ SCOPES = [
     "https://www.googleapis.com/auth/youtube.force-ssl",
     "https://www.googleapis.com/auth/yt-analytics.readonly",
 ]
-DRIVE = Path.home() / "Library/CloudStorage/GoogleDrive-naru.nakajima@gmail.com/マイドライブ/samurai-chronicles"
+sys.path.append(str(Path(__file__).resolve().parent.parent))  # リポジトリ直下の sc_paths を使う
+from sc_paths import GDRIVE_DIRNAME  # noqa: E402  Drive の場所（アドレスを直書きしない）
+
+DRIVE = Path.home() / f"Library/CloudStorage/{GDRIVE_DIRNAME}/マイドライブ/samurai-chronicles"
 RAW_DIR = DRIVE / "analytics_learning" / "raw"
 
 # SC と同じ3種類（reach=インプレッション・CTR、combined=視聴・視聴時間・登録・流入経路、demographics=年齢・性別）

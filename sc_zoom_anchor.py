@@ -31,6 +31,8 @@ from pathlib import Path
 from google import genai
 from google.genai import types
 
+from sc_paths import GDRIVE_DIRNAME  # Drive の場所（アドレスを直書きしない）
+
 API_KEY = os.environ.get("GEMINI_API_KEY_SC") or os.environ.get("GEMINI_API_KEY", "")
 
 
@@ -65,7 +67,7 @@ BASE_DIR = Path(__file__).parent
 DRIVE_BASE = (
     Path.home()
     / "Library/CloudStorage"
-    / "GoogleDrive-naru.nakajima@gmail.com"
+    / GDRIVE_DIRNAME
     / "マイドライブ"
     / "samurai-chronicles"
 )

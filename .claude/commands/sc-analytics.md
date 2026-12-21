@@ -18,7 +18,7 @@
 python3 sc_yt_download_reports.py
 ```
 
-**保存先はGoogle Driveの同期フォルダ（`~/Library/CloudStorage/GoogleDrive-naru.nakajima@gmail.com/マイドライブ/samurai-chronicles/analytics/raw/`、2026-10-04〜）。**
+**保存先はGoogle Driveの同期フォルダ（`~/Library/CloudStorage/GoogleDrive-<アカウント>/マイドライブ/samurai-chronicles/analytics/raw/`、2026-10-04〜）。**
 以前はリポジトリ内の `analytics/raw/`（`.gitignore` 対象）に置いていたため、MacBookとiMacで
 取得済みのCSVがばらばらになっていた。Driveに移したことで両端末から同じデータを読める。
 Reporting APIは古いレポートを一定期間で消すため、取得済みの過去分を残す意味もある。

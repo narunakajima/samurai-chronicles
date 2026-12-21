@@ -36,6 +36,8 @@ from google_auth_oauthlib.flow import InstalledAppFlow
 from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
 
+from sc_paths import GDRIVE_DIRNAME  # Drive の場所（アドレスを直書きしない）
+
 SCOPES = [
     "https://www.googleapis.com/auth/youtube.upload",
     "https://www.googleapis.com/auth/youtube.force-ssl",
@@ -51,7 +53,7 @@ BASE_DIR = Path(__file__).parent
 DRIVE_BASE = (
     Path.home()
     / "Library/CloudStorage"
-    / "GoogleDrive-naru.nakajima@gmail.com"
+    / GDRIVE_DIRNAME
     / "マイドライブ"
     / "samurai-chronicles"
 )

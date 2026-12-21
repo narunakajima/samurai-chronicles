@@ -23,7 +23,10 @@ from tts_ja import tts
 
 BASE_DIR = Path(__file__).parent
 SC_EPISODES = BASE_DIR.parent / "episodes"
-DRIVE = Path.home() / "Library/CloudStorage/GoogleDrive-naru.nakajima@gmail.com/マイドライブ"
+sys.path.append(str(Path(__file__).resolve().parent.parent))  # リポジトリ直下の sc_paths を使う
+from sc_paths import GDRIVE_DIRNAME  # noqa: E402  Drive の場所（アドレスを直書きしない）
+
+DRIVE = Path.home() / f"Library/CloudStorage/{GDRIVE_DIRNAME}/マイドライブ"
 SC_DRIVE = DRIVE / "samurai-chronicles"
 SAMPLE_RATE = 24000
 WORKERS = 4

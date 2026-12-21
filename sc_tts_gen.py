@@ -32,6 +32,8 @@ from google.genai import types
 
 import sc_gemini_model as gm
 
+from sc_paths import GDRIVE_DIRNAME  # Drive の場所（アドレスを直書きしない）
+
 API_KEY = os.environ.get("GEMINI_API_KEY_SC") or os.environ.get("GEMINI_API_KEY", "")
 
 # 2026-09-28: gemini-3.1-flash-tts-preview → gemini-3.8-flash-tts（正式版）に移行。
@@ -69,7 +71,7 @@ from sc_qa_limits import qa_limit  # 上限の正本: team/qa_limits.json（2026
 DRIVE_BASE = (
     Path.home()
     / "Library/CloudStorage"
-    / "GoogleDrive-naru.nakajima@gmail.com"
+    / GDRIVE_DIRNAME
     / "マイドライブ"
     / "samurai-chronicles"
 )

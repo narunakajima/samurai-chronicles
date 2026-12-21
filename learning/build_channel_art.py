@@ -15,7 +15,10 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter
 BASE_DIR = Path(__file__).parent
 SC_DIR = BASE_DIR.parent
 OUT_DIR = BASE_DIR / "channel"
-DRIVE_OUT = (Path.home() / "Library/CloudStorage/GoogleDrive-naru.nakajima@gmail.com/マイドライブ/samurai-chronicles"
+sys.path.append(str(Path(__file__).resolve().parent.parent))  # リポジトリ直下の sc_paths を使う
+from sc_paths import GDRIVE_DIRNAME  # noqa: E402  Drive の場所（アドレスを直書きしない）
+
+DRIVE_OUT = (Path.home() / f"Library/CloudStorage/{GDRIVE_DIRNAME}/マイドライブ/samurai-chronicles"
              / "learning_channel")
 
 SIZE = 800

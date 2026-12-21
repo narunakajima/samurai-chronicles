@@ -15,10 +15,12 @@ import shutil
 import sys
 from pathlib import Path
 
+from sc_paths import GDRIVE_DIRNAME  # Drive の場所（アドレスを直書きしない）
+
 DRIVE_BASE = (
     Path.home()
     / "Library/CloudStorage"
-    / "GoogleDrive-naru.nakajima@gmail.com"
+    / GDRIVE_DIRNAME
     / "マイドライブ"
     / "samurai-chronicles"
 )

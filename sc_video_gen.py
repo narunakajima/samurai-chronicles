@@ -32,6 +32,8 @@ import sys
 import tempfile
 from pathlib import Path
 
+from sc_paths import GDRIVE_DIRNAME  # Drive の場所（アドレスを直書きしない）
+
 
 def atomic_write_json(path: Path, data) -> None:
     """同じディレクトリに一時ファイルを書いてからos.replaceでアトミックに置き換える。
@@ -60,7 +62,7 @@ BASE_DIR = Path(__file__).parent  # スクリプト・エピソードJSONの場�
 DRIVE_BASE = (
     Path.home()
     / "Library/CloudStorage"
-    / "GoogleDrive-naru.nakajima@gmail.com"
+    / GDRIVE_DIRNAME
     / "マイドライブ"
     / "samurai-chronicles"
 )

@@ -30,7 +30,9 @@ BASE_DIR = Path(__file__).parent
 SC_DIR = BASE_DIR.parent
 sys.path.insert(0, str(SC_DIR))
 
-DRIVE = (Path.home() / "Library/CloudStorage/GoogleDrive-naru.nakajima@gmail.com/マイドライブ/samurai-chronicles")
+from sc_paths import GDRIVE_DIRNAME  # noqa: E402  Drive の場所（アドレスを直書きしない）
+
+DRIVE = (Path.home() / f"Library/CloudStorage/{GDRIVE_DIRNAME}/マイドライブ/samurai-chronicles")
 CHANNEL_ID = "UCWOFhTRNmbVeVWgwF9DfoNA"   # 英語で聴く日本史（@eigo-de-nihonshi）
 SECRETS_DIR = Path.home() / ".claude" / "secrets"
 CLIENT_SECRETS = SECRETS_DIR / "yt_client_secrets_learn.json"

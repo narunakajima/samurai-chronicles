@@ -32,9 +32,9 @@ import os
 import sys
 import time
 
-DRIVE_ROOT = os.path.expanduser(
-    "~/Library/CloudStorage/GoogleDrive-naru.nakajima@gmail.com/マイドライブ"
-)
+from sc_paths import MY_DRIVE  # Drive の場所（アドレスを直書きしない）
+
+DRIVE_ROOT = str(MY_DRIVE)
 SC_DIR = os.path.join(DRIVE_ROOT, "samurai-chronicles")
 ROLES = ("main", "shorts")
 PARTIAL_GRACE_SEC = 120   # 片方が落ち着いてから、もう片方を待つ猶予（ほぼ同時に届く通常の回で exit 2 にしないため）

@@ -21,12 +21,14 @@ import re
 import sys
 from pathlib import Path
 
+from sc_paths import GDRIVE_DIRNAME  # Drive の場所（アドレスを直書きしない）
+
 BASE_DIR = Path(__file__).parent
 LIBRARY_JSON = BASE_DIR / "bgm_library.json"
 DRIVE_BASE = (
     Path.home()
     / "Library/CloudStorage"
-    / "GoogleDrive-naru.nakajima@gmail.com"
+    / GDRIVE_DIRNAME
     / "マイドライブ"
     / "samurai-chronicles"
 )

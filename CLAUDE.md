@@ -46,7 +46,7 @@ samurai-chronicles/
 
 素材（音声・画像・出力動画）は Google Drive に保存:
 ```
-~/Library/CloudStorage/GoogleDrive-naru.nakajima@gmail.com/マイドライブ/samurai-chronicles/
+~/Library/CloudStorage/GoogleDrive-<アカウント>/マイドライブ/samurai-chronicles/
 ├── BGM/              BGM集中管理フォルダ（{episode_id}-BGM.mp3。2026-06-01〜統一）
 │                     複数エピソードで使い回し可能。bgm_library.json で台帳管理。
 └── ep{NNN}/

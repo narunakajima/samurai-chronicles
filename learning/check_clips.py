@@ -12,7 +12,10 @@ import hashlib
 from clips import _clip_path, split_sentences, whisper_tail_ok
 from words import CACHE_DIR, MODEL_NAME
 
-DRIVE = Path.home() / "Library/CloudStorage/GoogleDrive-naru.nakajima@gmail.com/マイドライブ/samurai-chronicles"
+sys.path.append(str(Path(__file__).resolve().parent.parent))  # リポジトリ直下の sc_paths を使う
+from sc_paths import GDRIVE_DIRNAME  # noqa: E402  Drive の場所（アドレスを直書きしない）
+
+DRIVE = Path.home() / f"Library/CloudStorage/{GDRIVE_DIRNAME}/マイドライブ/samurai-chronicles"
 SC_EPISODES = Path(__file__).parent.parent / "episodes"
 
 

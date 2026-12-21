@@ -31,6 +31,10 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+# Drive の同期フォルダ名（GoogleDrive-<アカウント>）。アドレスを直書きせず探す（2026-12-21〜。3リポジトリ共通のため sc_paths には頼らない）
+GDRIVE_DIRNAME = next((d.name for d in sorted((Path.home() / "Library" / "CloudStorage").glob("GoogleDrive-*"))
+                       if (d / "マイドライブ").is_dir()), "GoogleDrive-NOT-FOUND")
+
 ROOT = Path(__file__).resolve().parent
 REPO = ROOT.name
 TEAM_DIR = ROOT / "team"
@@ -53,11 +57,11 @@ SLACK_WEBHOOK_FILES = [f"~/.claude/secrets/slack_webhook_team_reports_{REPO}.txt
 NEEDS = {  # check で存在を確かめるファイル（無くても run は止めない）
     "samurai-chronicles": ["~/.claude/secrets/yt_token_sc_reporting.json", "~/.claude/secrets/yt_token_sc.json",
                            "~/.claude/secrets/yt_token_learn_reporting.json", "~/.claude/secrets/yt_token_learn.json",
-                           "~/Library/CloudStorage/GoogleDrive-naru.nakajima@gmail.com/マイドライブ/samurai-chronicles/analytics/raw"],
+                           f"~/Library/CloudStorage/{GDRIVE_DIRNAME}/マイドライブ/samurai-chronicles/analytics/raw"],
     "kagaku-life": ["~/.claude/secrets/yt_token_kl_reporting.json", "~/.claude/secrets/yt_token_kl.json",
-                    "~/Library/CloudStorage/GoogleDrive-naru.nakajima@gmail.com/マイドライブ/Kagaku-Life/analytics/raw"],
+                    f"~/Library/CloudStorage/{GDRIVE_DIRNAME}/マイドライブ/Kagaku-Life/analytics/raw"],
     "lamp-whisper": ["~/.claude/secrets/yt_token_lw_reporting.json", "~/.claude/secrets/yt_comment_token.json",
-                     "~/Library/CloudStorage/GoogleDrive-naru.nakajima@gmail.com/マイドライブ/Lanps-Whisper/analytics/raw"],
+                     f"~/Library/CloudStorage/{GDRIVE_DIRNAME}/マイドライブ/Lanps-Whisper/analytics/raw"],
 }
 
 PROMPT = """あなたは {team} の進行担当です。今日は{name}の月次評価の日で、これは自動実行です（ユーザーはその場にいません）。
@@ -340,7 +344,7 @@ def weekly_proxy_metrics() -> bool:
         problems.append(f"レポート取得（sc_yt_download_reports.py）に失敗:\n{out}")
     # 取得の健全性: 日次レポートの最新日が遅れていないか（10月の取得停止を1週で検知するため）
     try:
-        raw = Path.home() / "Library/CloudStorage/GoogleDrive-naru.nakajima@gmail.com/マイドライブ/samurai-chronicles/analytics/raw/channel_reach_basic_a1"
+        raw = Path.home() / f"Library/CloudStorage/{GDRIVE_DIRNAME}/マイドライブ/samurai-chronicles/analytics/raw/channel_reach_basic_a1"
         newest = max(p.stem for p in raw.glob("*.csv"))
         lag = (now().date() - datetime.strptime(newest, "%Y-%m-%d").date()).days
         if lag > 4:

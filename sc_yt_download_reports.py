@@ -21,6 +21,8 @@ from google.auth.transport.requests import Request
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 
+from sc_paths import GDRIVE_DIRNAME  # Drive の場所（アドレスを直書きしない）
+
 SECRETS_DIR = Path.home() / ".claude" / "secrets"
 YT_TOKEN_REPORTING = SECRETS_DIR / "yt_token_sc_reporting.json"
 
@@ -37,7 +39,7 @@ GDRIVE_ROOT = (
     Path.home()
     / "Library"
     / "CloudStorage"
-    / "GoogleDrive-naru.nakajima@gmail.com"
+    / GDRIVE_DIRNAME
     / "マイドライブ"
     / "samurai-chronicles"
 )

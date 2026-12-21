@@ -37,7 +37,7 @@ Lamps Whisper と同じ認証ファイルを使用:
 `rm -rf "$HOME/Desktop/SC"` を実行する**前に必ず**、Google Drive側に該当エピソードの
 必要ファイルが揃っていることを確認する（削除後に不足が発覚すると復旧できないため）：
 ```bash
-DRIVE="$HOME/Library/CloudStorage/GoogleDrive-naru.nakajima@gmail.com/マイドライブ/samurai-chronicles/ep{NNN}"
+DRIVE="$(echo $HOME/Library/CloudStorage/GoogleDrive-*/マイドライブ/samurai-chronicles)/ep{NNN}"
 ls "$DRIVE/images" | wc -l          # 本編シーン画像（通常20枚）
 ls "$DRIVE/images_shorts" | wc -l   # Shorts画像
 ls "$DRIVE/audio" | wc -l           # 音声（シーン数+teaser+shorts）
