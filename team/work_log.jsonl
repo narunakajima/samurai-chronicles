@@ -831,3 +831,4 @@
 {"ts": "2026-12-21T10:49:25+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep139", "step": "5D", "result": "ok", "retries": 0, "note": "zoom_anchor: S04・S09 は自動判定、Tokio シーン10枚は画像を見て手で記入。Tokio の側を一覧で確認済み"}
 {"ts": "2026-12-21T10:54:53+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep139", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05: 10:54 に ps で見張り2本の稼働を確認（sc_wait_opening.py pid 37689、approval-watch pid 37832）"}
 {"ts": "2026-12-21T10:54:53+09:00", "kind": "applied", "agent": "sc-coordinator", "episode": "ep139", "ids": ["SC2612-05"], "skipped": [], "reason": ""}
+{"ts": "2026-12-21T11:03:33+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep139", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05: 冒頭動画 到着 11:01、気づき 11:02（sc_wait_opening.py の通知）。中身確認（10秒・1280x720/720x1280・全体デコード正常）。needs_decision は『到着を待つ』で解決"}
