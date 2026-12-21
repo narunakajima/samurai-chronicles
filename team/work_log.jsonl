@@ -854,3 +854,12 @@
 {"ts": "2026-12-21T17:12:23+09:00", "kind": "applied", "agent": "sc-coordinator", "episode": "ep139", "ids": ["SC2612-06"], "skipped": [], "reason": ""}
 {"ts": "2026-12-21T17:12:42+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep139", "step": "shared_context", "result": "ok", "retries": 0, "note": "読んだが使わなかった（該当する決定・事情なし）"}
 {"ts": "2026-12-21T17:12:42+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep139", "step": "進行", "result": "retry", "retries": 0, "note": "農民の月代をチームで見落とし、ユーザー指摘で画像11シーン・冒頭動画2本・動画4本を作り直し。学習版ショートの博物館背景も差し替え。呼び出し数と記録数は一致。audit ⚠0"}
+{"ts": "2026-12-21T17:19:11+09:00", "kind": "call", "agent": "sc-planner", "session": "12180542-02c2-4b1e-845b-bfa491a8a542"}
+{"ts": "2026-12-21T17:19:14+09:00", "kind": "work", "agent": "sc-planner", "episode": "ep140", "step": "1", "result": "ok", "retries": 0, "note": "トピック補充 ep145〜149 の5件提案"}
+{"ts": "2026-12-21T17:19:14+09:00", "kind": "applied", "agent": "sc-planner", "episode": "ep140", "ids": ["SC2611-04"], "skipped": [], "reason": ""}
+{"ts": "2026-12-21T17:21:23+09:00", "kind": "applied", "agent": "sc-planner", "episode": "ep140", "ids": [], "skipped": ["SC2611-04"], "reason": "STEP 1（補充）向けのアクションで、今回は STEP 1.5 の問いゲートのみのため。参考として英語圏の根拠と期待の1行は②に記載"}
+{"ts": "2026-12-21T17:21:45+09:00", "kind": "call", "agent": "sc-planner", "session": "12180542-02c2-4b1e-845b-bfa491a8a542"}
+{"ts": "2026-12-21T17:21:53+09:00", "kind": "work", "agent": "sc-planner", "episode": "ep140", "step": "1.5", "result": "ok", "retries": 0, "note": "問い3案"}
+{"ts": "2026-12-21T17:22:14+09:00", "kind": "call", "agent": "sc-community", "session": "12180542-02c2-4b1e-845b-bfa491a8a542"}
+{"ts": "2026-12-21T17:22:29+09:00", "kind": "work", "agent": "sc-community", "episode": "ep140", "step": "1.5", "result": "ok", "retries": 0, "note": "初見判定: C>A>B"}
+{"ts": "2026-12-21T17:23:51+09:00", "kind": "applied", "agent": "sc-manager", "episode": "ep140", "ids": ["SC2612-07"], "skipped": ["SC2611-07"], "reason": "問いゲートとトピック採否では作り直し・差し戻しが無く対象外。統合確認・最終判定で発生すれば適用する"}
