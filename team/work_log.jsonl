@@ -878,3 +878,10 @@
 {"ts": "2026-12-21T18:05:07+09:00", "kind": "applied", "agent": "sc-art-director", "episode": "ep140", "ids": ["SC2612-04"], "skipped": [], "reason": ""}
 {"ts": "2026-12-21T18:06:32+09:00", "kind": "call", "agent": "sc-art-director", "session": "12180542-02c2-4b1e-845b-bfa491a8a542"}
 {"ts": "2026-12-21T18:06:43+09:00", "kind": "work", "agent": "sc-art-director", "episode": "ep140", "step": "5C", "result": "ok", "retries": 0, "note": "CRITICAL 7件（S01 S02 S03 S06 S07 S14 S20）を部分編集で修正、縦S01を作成"}
+{"ts": "2026-12-21T18:08:20+09:00", "kind": "applied", "agent": "sc-manager", "episode": "ep140", "ids": ["SC2611-07"], "skipped": ["SC2612-07"], "reason": "統合確認。SC2612-07 は問いゲート向けで、STEP 1.5 で適用済み"}
+{"ts": "2026-12-21T18:08:59+09:00", "kind": "call", "agent": "sc-manager", "session": "12180542-02c2-4b1e-845b-bfa491a8a542"}
+{"ts": "2026-12-21T18:09:23+09:00", "kind": "feedback", "agent": "sc-coordinator", "episode": "ep140", "source": "manager", "severity": "minor", "text": "ep140 teaser: 3A の後に書き直した際、最後を疑問形にする決まりを外し、3A で直した『首を落とした主体』も頼光一人に戻した。書き直したら、TTS の前に手順書の teaser の条件と確認書の❌一覧に照らせば防げた"}
+{"ts": "2026-12-21T18:09:40+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep140", "source": "manager", "severity": "minor", "text": "ep140 S06・S14: S06 は公家装束の頼光が刀を持たないこと、S14 は供え物の果物の種類を画像プロンプトに書かず、刀と赤いリンゴが描かれた。2A で持ち物と供え物を具体名で指定すれば防げた"}
+{"ts": "2026-12-21T18:09:40+09:00", "kind": "feedback", "agent": "sc-historian", "episode": "ep140", "source": "manager", "severity": "minor", "text": "ep140 S01・S02・S07: 門の中の人数（S01・S02）と、平安の家に白い紙の窓を描かないこと（S07）の指定漏れが 3A を通り、門内の人だかりと格子の紙窓が描かれた。3A で背景の人数と建具を確かめれば防げた"}
+{"ts": "2026-12-21T18:09:40+09:00", "kind": "feedback", "agent": "sc-coordinator", "episode": "ep140", "source": "manager", "severity": "minor", "text": "ep140 S03・S20: 琴の上の文字のような白い印と、提灯の黒い文字が自動QAを通り、5C まで残った。プロンプトには文字なしの指定があったので、5B の直後に琴・提灯・布を拡大して見れば防げた"}
+{"ts": "2026-12-21T18:09:40+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep140", "step": "5C", "result": "ok", "retries": 0, "note": "進行可（teaser 差し替えの条件つき）。SC2611-07 適用"}
