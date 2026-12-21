@@ -901,3 +901,11 @@
 {"ts": "2026-12-21T21:03:45+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep140", "step": "学習版 3.5/3.6", "result": "retry", "retries": 0, "note": "動画・ショート完成。確認用の ffmpeg に *.mp4 を渡し、Drive のショートを上書き。手元の控えから復元（sha一致）。確認コマンドは入力を1ファイルずつ指定する"}
 {"ts": "2026-12-21T21:41:06+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep140", "step": "学習版 確認", "result": "ok", "retries": 0, "note": "Muse 経由で② OK、続けてアップロードまで（ts 1797856735.685209、upload=yes、video_sha 一致）"}
 {"ts": "2026-12-21T21:43:51+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep140", "step": "進行", "result": "retry", "retries": 0, "note": "本編の画角切れ（S04・S11）で動画を1回作り直し。学習版ショートを確認コマンドで上書きし控えから復元。担当の呼び出し9件すべて記録あり。audit ⚠0"}
+{"ts": "2026-12-21T22:28:23+09:00", "kind": "applied", "agent": "sc-planner", "episode": "ep141", "ids": [], "skipped": ["SC2611-04"], "reason": "STEP 1（補充）向けのアクションで、今回は STEP 1.5 の問いゲートのみのため。参考として英語圏の根拠と、この名前で来る人の期待を question file の②に記載"}
+{"ts": "2026-12-21T22:28:39+09:00", "kind": "call", "agent": "sc-planner", "session": "eebe091c-8f9e-417c-99b9-e73310f7ce8f"}
+{"ts": "2026-12-21T22:28:49+09:00", "kind": "work", "agent": "sc-planner", "episode": "ep141", "step": "1.5", "result": "ok", "retries": 0, "note": "問い3案。『信長公記』首巻などの原文の該当段を確認。推奨は案A"}
+{"ts": "2026-12-21T22:29:12+09:00", "kind": "call", "agent": "sc-community", "session": "eebe091c-8f9e-417c-99b9-e73310f7ce8f"}
+{"ts": "2026-12-21T22:29:25+09:00", "kind": "work", "agent": "sc-community", "episode": "ep141", "step": "1.5", "result": "ok", "retries": 0, "note": "初見判定 B>A>C。A は兵力差がフックになく、驚きが敗因の答えになっていない"}
+{"ts": "2026-12-21T22:30:48+09:00", "kind": "applied", "agent": "sc-manager", "episode": "ep141", "ids": ["SC2612-07"], "skipped": ["SC2611-07"], "reason": "問いゲートで作り直し・差し戻しが無く対象外。統合確認・最終判定で発生すれば適用する"}
+{"ts": "2026-12-21T22:31:05+09:00", "kind": "call", "agent": "sc-manager", "session": "eebe091c-8f9e-417c-99b9-e73310f7ce8f"}
+{"ts": "2026-12-21T22:31:27+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep141", "step": "1.5", "result": "ok", "retries": 0, "note": "案A推奨（兵力差と信長の名前を入れてフック・問い・驚きを書き直し。Bの『敵は疲れている』はS11へ）。次点B。3Aで『信長公記』の山の上・北西・晴れてからの読みを最優先確認。予想: CTRはい／インプレはい"}
