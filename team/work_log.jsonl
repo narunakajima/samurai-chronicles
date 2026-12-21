@@ -956,3 +956,4 @@
 {"ts": "2026-12-22T07:31:30+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep141", "step": "学習版3.6", "result": "ok", "retries": 0, "note": "サムネイル・ショート完成。ショートは並行生成で290秒の上限に当たり、バックグラウンドで作り直し（41.3秒）。7コマで流れと字幕位置を確認"}
 {"ts": "2026-12-22T07:53:18+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep141", "step": "学習版3.5", "result": "ok", "retries": 0, "note": "学習版動画 3485.3秒（音声3468.1+冒頭9.2+ロゴ8）。冒頭つなぎ・Tokio・字幕の漢字・ハイライト・S02まとまり・学習版ロゴをコマで確認"}
 {"ts": "2026-12-22T07:53:46+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep141", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05 学習版の確認待ち needs_decision ts=1797893612.925699。approval-watch PID 92901 開始 07:53、5分後に ps 確認。連絡待ちモードの見張りは承認を mismatch で拾うため停止"}
+{"ts": "2026-12-22T07:58:41+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep141", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05 学習版の確認待ちの見張り、5分後の ps 確認 07:58、稼働中 PID 92901"}
