@@ -890,3 +890,6 @@
 {"ts": "2026-12-21T18:15:53+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep140", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05 5分後の ps 確認を実施 18:15"}
 {"ts": "2026-12-21T18:25:18+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep140", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05 冒頭動画 到着 18:23、検知 18:24。2本とも尺10秒・画と音を確認"}
 {"ts": "2026-12-21T18:53:38+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep140", "step": "6", "result": "retry", "retries": 0, "note": "1回目の動画で S11 の角・S04 の烏帽子が画面上端で切れた。5D でズーム終わりの画角（1.4倍）を静止画で試していれば防げた。zoom_anchor を直して再生成"}
+{"ts": "2026-12-21T19:22:44+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep140", "step": "6", "result": "ok", "retries": 0, "note": "作り直し後の動画を確認。S04・S11の頭切れ解消、BGM切り替わりの語りも書き起こしで確認"}
+{"ts": "2026-12-21T19:22:44+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep140", "step": "shared_context", "result": "ok", "retries": 0, "note": "D-2612-01 試行: STEP 0 で読んだが、この回で使う項目はなかった"}
+{"ts": "2026-12-21T19:22:44+09:00", "kind": "applied", "agent": "sc-coordinator", "episode": "ep140", "ids": ["SC2612-05", "SC2612-06"], "skipped": [], "reason": ""}
