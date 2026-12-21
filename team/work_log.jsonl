@@ -929,3 +929,5 @@
 {"ts": "2026-12-21T23:24:34+09:00", "kind": "feedback", "agent": "sc-art-director", "episode": "ep141", "source": "manager", "severity": "major", "text": "S14（本編・Shorts）の輿の左奥に、倒れた人の頭と肩に見える塊が残っていた。5C で暗い部分を拡大して見れば防げた"}
 {"ts": "2026-12-21T23:24:34+09:00", "kind": "feedback", "agent": "sc-coordinator", "episode": "ep141", "source": "manager", "severity": "major", "text": "本編用の冒頭動画の依頼文で、雨の当たる時刻（4秒）がティーザー音声の the sky clears（2.2秒〜）と逆になっていた。下書きの時に音声の単語時刻と並べれば防げた"}
 {"ts": "2026-12-21T23:27:20+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep141", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05 冒頭動画待ち開始 23:27。sc_wait_opening.py PID 94192、approval-watch PID 94443。5分後に ps で確認"}
+{"ts": "2026-12-21T23:32:39+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep141", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05 5分後の ps 確認を実施。冒頭動画 到着・検知 23:31 ごろ。2本とも尺10秒・画と音を確認"}
+{"ts": "2026-12-21T23:33:08+09:00", "kind": "call", "agent": "sc-manager", "session": "eebe091c-8f9e-417c-99b9-e73310f7ce8f"}
