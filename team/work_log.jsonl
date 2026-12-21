@@ -827,3 +827,5 @@
 {"ts": "2026-12-21T10:47:53+09:00", "kind": "call", "agent": "sc-manager", "session": "e29c8873-2f97-4ca9-9204-a140dd204c80"}
 {"ts": "2026-12-21T10:47:58+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep139", "step": "5C", "result": "ok", "retries": 0, "note": "統合確認: 進行可。S11 稲の季節は案1許容。S09・S00_face のずれは参照画像なしの生成が原因、5C で検出・解決済み"}
 {"ts": "2026-12-21T10:48:24+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep139", "step": "4", "result": "ok", "retries": 0, "note": "Drive移動・BGMは3曲ともライブラリ流用（CC0、クレジットなし）・確認書BGM欄更新"}
+{"ts": "2026-12-21T10:48:45+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep139", "step": "wait", "result": "ok", "retries": 0, "note": "冒頭動画の待ち開始 10:49 JST。見張り: sc_wait_opening.py --episode ep139（run_in_background で起動、通知あり）"}
+{"ts": "2026-12-21T10:49:25+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep139", "step": "5D", "result": "ok", "retries": 0, "note": "zoom_anchor: S04・S09 は自動判定、Tokio シーン10枚は画像を見て手で記入。Tokio の側を一覧で確認済み"}

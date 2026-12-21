@@ -58,7 +58,11 @@
       "character_ref": null,
       "tokio_expression": "neutral",
       "tokio_place": "Village near Kyoto 1588",
-      "shorts_image_prompt": "Vertical 9:16 composition, the packed-earth courtyard of a village temple near Kyoto on a late-summer afternoon in 1588, low golden sun through tall old pines, a weathered wooden temple hall with a dark tiled roof at the top of the frame, dust and a thread of incense smoke in the air. In the LOWER foreground, laid on straw mats, a row of swords and short swords in plain scabbards; just above them the hands and forearms of a farmer in a faded blue-grey cotton kimono holding a sheathed sword flat across both palms, extended toward a kneeling clerk in a dark hakama at the edge of the frame. Behind them a slow line of farmers in plain cotton kimono (men with shaved crowns and small topknots), each carrying a sword in both hands, winds back toward the temple gate. Hushed, heavy, long shadows. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, sail, curtain or flag. No blood, no injured or dead people or animals in view."
+      "shorts_image_prompt": "Vertical 9:16 composition, the packed-earth courtyard of a village temple near Kyoto on a late-summer afternoon in 1588, low golden sun through tall old pines, a weathered wooden temple hall with a dark tiled roof at the top of the frame, dust and a thread of incense smoke in the air. In the LOWER foreground, laid on straw mats, a row of swords and short swords in plain scabbards; just above them the hands and forearms of a farmer in a faded blue-grey cotton kimono holding a sheathed sword flat across both palms, extended toward a kneeling clerk in a dark hakama at the edge of the frame. Behind them a slow line of farmers in plain cotton kimono (men with shaved crowns and small topknots), each carrying a sword in both hands, winds back toward the temple gate. Hushed, heavy, long shadows. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, sail, curtain or flag. No blood, no injured or dead people or animals in view.",
+      "zoom_anchor": {
+        "x": 0.35,
+        "y": 0.45
+      }
     },
     {
       "scene_id": 2,
@@ -69,7 +73,11 @@
       "ken_burns": "pan_right",
       "character_ref": null,
       "tokio_expression": "neutral",
-      "tokio_place": "Village near Kyoto 1588"
+      "tokio_place": "Village near Kyoto 1588",
+      "zoom_anchor": {
+        "x": 0.4,
+        "y": 0.45
+      }
     },
     {
       "scene_id": 3,
@@ -87,7 +95,11 @@
       "narration": "The man behind the order was born in a farming village himself, to a family with no samurai name. Now, in his early fifties, Hideyoshi rules most of Japan. I am told he is not the first to disarm farmers. Shibata Katsuie did it in Echizen in the 1570s, and in 1585 Hideyoshi ordered it at Negoro, Saika and Mount Kōya. What is new is the reach. This time the order covers every province, and I can see it working in this courtyard.",
       "image_prompt": "A tall wooden veranda of a grand mansion in Kyoto at dusk in 1588, the polished boards glowing in the last light. In the CENTRE, standing at the edge of the veranda with his hands folded behind his back, Toyotomi Hideyoshi in his early fifties (a short, slight, wiry man, a narrow fox-like face, lined but not gaunt, with large slightly protruding restless eyes, a sparse thin moustache and a small wispy goatee, his thin hair and sparse beard still mostly dark with a few grey streaks (NOT white-haired, NOT frail), the front and top of his scalp shaved bare (sakayaki); his thin remaining hair at the sides and back oiled flat and gathered into a SMALL, slim topknot that is folded FORWARD and lies flat along the top of the shaved crown, tied with a dark cord — the topknot does NOT stand up and is NOT a loop, brush, plume or stump, and nothing rises above the outline of his head, dark formal robe with a small paulownia (kiri) crest at the chest), looking out thoughtfully with his sharp, restless gaze. Far below and beyond him, small and blurred, rice paddies stretch away to the hills with a few tiny farmers working in the fields. The RIGHT third of the frame is the open evening sky and a pine branch. Quiet, watchful, the stillness of a man who has come a long way. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, sail, curtain or flag. No blood, no injured or dead people or animals in view.",
       "ken_burns": "zoom_out",
-      "character_ref": "hideyoshi"
+      "character_ref": "hideyoshi",
+      "zoom_anchor": {
+        "x": 0.52,
+        "y": 0.3
+      }
     },
     {
       "scene_id": 5,
@@ -116,7 +128,11 @@
       "ken_burns": "zoom_in",
       "character_ref": null,
       "tokio_expression": "surprised",
-      "tokio_place": "Village near Kyoto 1588"
+      "tokio_place": "Village near Kyoto 1588",
+      "zoom_anchor": {
+        "x": 0.45,
+        "y": 0.5
+      }
     },
     {
       "scene_id": 8,
@@ -134,7 +150,11 @@
       "narration": "I am told a second order went out the same day. It forbids piracy on Japan's seas. A historian of later centuries, Fujiki Hisashi, reads such orders as one program, a peace of Hideyoshi's own making. In his peace, nobody settles a quarrel by force. Only the ruler's court does. The sword hunt is one piece of it. I picture the man who signed these papers, in a hall in Kyoto, with scribes bent over their brushes, and I wonder whether he knew what he was taking.",
       "image_prompt": "A grand audience hall in Kyoto in 1588, tatami floor, gold-leaf screens painted with pine trees on the walls, bright light from an open veranda. In the CENTRE of the frame, seated on a raised dais, Toyotomi Hideyoshi in his early fifties (a short, slight, wiry man, a narrow fox-like face, lined but not gaunt, with large slightly protruding restless eyes, a sparse thin moustache and a small wispy goatee, his thin hair and sparse beard still mostly dark with a few grey streaks (NOT white-haired, NOT frail), wearing a small plain black lacquered folded court cap (ori-eboshi) set on top of his head over his topknot, the shaved front of his scalp just visible below its front edge — the cap is plain black with no crest, like the black court caps of his surviving portraits; the other men in the hall are bare-headed, dark formal court robe with a small paulownia (kiri) crest at the chest), speaking with a sharp, restless gaze toward two scribes who kneel in the LEFT foreground with brushes over blank paper. In the RIGHT third, two senior retainers in dark formal robes sit bowed at a distance (men with shaved crowns; each small, thin topknot is folded FORWARD and lies flat along the top of the shaved crown, pointing toward the forehead — NOT standing upright, NOT a tall loop or bulb sticking up from the head). Ordered, tense, the quiet power of a man who dictates the age. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no logos, crests or patterns on any banner, sail, curtain or flag. No blood, no injured or dead people or animals in view.",
       "ken_burns": "zoom_in",
-      "character_ref": "hideyoshi"
+      "character_ref": "hideyoshi",
+      "zoom_anchor": {
+        "x": 0.49,
+        "y": 0.4
+      }
     },
     {
       "scene_id": 10,
@@ -145,7 +165,11 @@
       "ken_burns": "zoom_in",
       "character_ref": null,
       "tokio_expression": "thinking",
-      "tokio_place": "Village near Kyoto 1588"
+      "tokio_place": "Village near Kyoto 1588",
+      "zoom_anchor": {
+        "x": 0.7,
+        "y": 0.45
+      }
     },
     {
       "scene_id": 11,
@@ -165,7 +189,11 @@
       "ken_burns": "pan_right",
       "character_ref": null,
       "tokio_expression": "moved",
-      "tokio_place": "Village near Kyoto 1588"
+      "tokio_place": "Village near Kyoto 1588",
+      "zoom_anchor": {
+        "x": 0.45,
+        "y": 0.45
+      }
     },
     {
       "scene_id": 13,
@@ -203,7 +231,11 @@
       "ken_burns": "pan_right",
       "character_ref": null,
       "tokio_expression": "thinking",
-      "tokio_place": "Village near Kyoto 1588"
+      "tokio_place": "Village near Kyoto 1588",
+      "zoom_anchor": {
+        "x": 0.6,
+        "y": 0.55
+      }
     },
     {
       "scene_id": 17,
@@ -214,7 +246,11 @@
       "ken_burns": "zoom_in",
       "character_ref": null,
       "tokio_expression": "thinking",
-      "tokio_place": "Present"
+      "tokio_place": "Present",
+      "zoom_anchor": {
+        "x": 0.65,
+        "y": 0.5
+      }
     },
     {
       "scene_id": 18,
@@ -225,7 +261,11 @@
       "ken_burns": "zoom_out",
       "character_ref": null,
       "tokio_expression": "writing",
-      "tokio_place": "Present"
+      "tokio_place": "Present",
+      "zoom_anchor": {
+        "x": 0.4,
+        "y": 0.5
+      }
     },
     {
       "scene_id": 19,
@@ -236,7 +276,11 @@
       "ken_burns": "pan_right",
       "character_ref": null,
       "tokio_expression": "writing",
-      "tokio_place": "Present"
+      "tokio_place": "Present",
+      "zoom_anchor": {
+        "x": 0.35,
+        "y": 0.45
+      }
     },
     {
       "scene_id": 20,
@@ -247,7 +291,11 @@
       "ken_burns": "zoom_out",
       "character_ref": null,
       "tokio_expression": "neutral",
-      "tokio_place": "Present"
+      "tokio_place": "Present",
+      "zoom_anchor": {
+        "x": 0.4,
+        "y": 0.6
+      }
     }
   ],
   "bgm_sources": {
