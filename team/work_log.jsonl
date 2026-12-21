@@ -920,3 +920,4 @@
 {"ts": "2026-12-21T22:52:45+09:00", "kind": "call", "agent": "sc-historian", "session": "eebe091c-8f9e-417c-99b9-e73310f7ce8f"}
 {"ts": "2026-12-21T22:52:54+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep141", "step": "5-0", "result": "ok", "retries": 0, "note": "義元=黒い引立烏帽子＋深紅の陣羽織＋白糸威、信長=兜なし茶筅髷＋黒い具足。総髪の目印の不備も発見"}
 {"ts": "2026-12-21T22:52:54+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep141", "source": "qa", "severity": "minor", "text": "足軽・農民の総髪の目印を COMMON-MAN HAIR RULE と書いたため、sc_image_gen.py が認識せず（認識するのは FARMER HAIR RULE のみ）。17シーンを5-0で修正"}
+{"ts": "2026-12-21T22:58:50+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep141", "step": "5A", "result": "retry", "retries": 0, "note": "S15 の人名 Shinsuke が Shinosuke と読まれ1回録り直し。ほか21本は一発合格"}
