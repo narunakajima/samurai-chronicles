@@ -924,3 +924,7 @@
 {"ts": "2026-12-21T23:20:29+09:00", "kind": "applied", "agent": "sc-art-director", "episode": "ep141", "ids": ["SC2612-04"], "skipped": [], "reason": ""}
 {"ts": "2026-12-21T23:20:54+09:00", "kind": "call", "agent": "sc-art-director", "session": "eebe091c-8f9e-417c-99b9-e73310f7ce8f"}
 {"ts": "2026-12-21T23:21:07+09:00", "kind": "work", "agent": "sc-art-director", "episode": "ep141", "step": "5C", "result": "ok", "retries": 0, "note": "CRITICAL 13件（足軽の月代・輿の形・僧の人数など）を修正。自動QAは足軽の月代をほぼ素通り"}
+{"ts": "2026-12-21T23:23:31+09:00", "kind": "call", "agent": "sc-manager", "session": "eebe091c-8f9e-417c-99b9-e73310f7ce8f"}
+{"ts": "2026-12-21T23:24:26+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep141", "step": "5C", "result": "ok", "retries": 0, "note": "条件つき進行可。S14の影と冒頭動画の時刻を修正させて通した"}
+{"ts": "2026-12-21T23:24:34+09:00", "kind": "feedback", "agent": "sc-art-director", "episode": "ep141", "source": "manager", "severity": "major", "text": "S14（本編・Shorts）の輿の左奥に、倒れた人の頭と肩に見える塊が残っていた。5C で暗い部分を拡大して見れば防げた"}
+{"ts": "2026-12-21T23:24:34+09:00", "kind": "feedback", "agent": "sc-coordinator", "episode": "ep141", "source": "manager", "severity": "major", "text": "本編用の冒頭動画の依頼文で、雨の当たる時刻（4秒）がティーザー音声の the sky clears（2.2秒〜）と逆になっていた。下書きの時に音声の単語時刻と並べれば防げた"}

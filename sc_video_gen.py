@@ -129,6 +129,7 @@ CHAR_DISPLAY_NAMES = {
     "musashi":         "MIYAMOTO MUSASHI",
     "kojiro":          "SASAKI KOJIRO",
     "nobunaga":        "ODA NOBUNAGA",
+    "nobunaga_young":  "ODA NOBUNAGA",   # ep141（1560年・満25歳の姿）
     "hideyoshi":       "TOYOTOMI HIDEYOSHI",
     "ieyasu":          "TOKUGAWA IEYASU",
     "mitsuhide":       "AKECHI MITSUHIDE",
@@ -377,7 +378,10 @@ def infer_zoom_anchor(image_prompt: str, character_ref: str = None,
             px, py = 0.5, 0.5
         return (px, py, "zoom_in")
 
-    # 人物なし・3人以上 → 中央からズームアウト
+    # 人物なし・3人以上 → ズームアウト（座標があればそこから、無ければ中央から。
+    # ep141 S08・S16: 中央固定だと、最初のコマで匿名の人物の頭の上端が切れた）
+    if has_coord:
+        return (float(zoom_anchor["x"]), float(zoom_anchor["y"]), "zoom_out")
     return (0.5, 0.5, "zoom_out")
 
 
