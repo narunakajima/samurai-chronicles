@@ -917,3 +917,6 @@
 {"ts": "2026-12-21T22:49:06+09:00", "kind": "call", "agent": "sc-historian", "session": "eebe091c-8f9e-417c-99b9-e73310f7ce8f"}
 {"ts": "2026-12-21T22:49:12+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep141", "step": "3A", "result": "ok", "retries": 0, "note": "❌7件・要修正を自動修正。最優先2点は原文で成立"}
 {"ts": "2026-12-21T22:49:12+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep141", "source": "qa", "severity": "minor", "text": "3Aの❌7件: S03 敦盛を『確認できない』と書いた（この日の記事に明記）、S03 信長26歳→満25歳、S09 Chiaki→Senshu、S11 演説の場所（山のふもと→中島砦）、S05 兵糧入れの別年説の言い方、S02 暦の言い方、S14 教科書が輿を笑うと書いた（該当段に輿なし）。留保表現が15か所と多すぎた"}
+{"ts": "2026-12-21T22:52:45+09:00", "kind": "call", "agent": "sc-historian", "session": "eebe091c-8f9e-417c-99b9-e73310f7ce8f"}
+{"ts": "2026-12-21T22:52:54+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep141", "step": "5-0", "result": "ok", "retries": 0, "note": "義元=黒い引立烏帽子＋深紅の陣羽織＋白糸威、信長=兜なし茶筅髷＋黒い具足。総髪の目印の不備も発見"}
+{"ts": "2026-12-21T22:52:54+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep141", "source": "qa", "severity": "minor", "text": "足軽・農民の総髪の目印を COMMON-MAN HAIR RULE と書いたため、sc_image_gen.py が認識せず（認識するのは FARMER HAIR RULE のみ）。17シーンを5-0で修正"}
