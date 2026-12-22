@@ -5305,3 +5305,8 @@
 {"ts": "2026-12-22T19:15:32+09:00", "model": "gemini-3.8-flash", "in_tokens": 2972, "out_tokens": 63, "usd": 0.002465, "estimated": false, "episode": "", "step": "", "script": "sc_banana3_realism.py", "note": ""}
 {"ts": "2026-12-22T19:15:49+09:00", "model": "gemini-3.8-flash", "in_tokens": 2943, "out_tokens": 38, "usd": 0.00235, "estimated": false, "episode": "", "step": "", "script": "sc_banana3_realism.py", "note": ""}
 {"ts": "2026-12-22T19:16:00+09:00", "model": "gemini-3.8-flash", "in_tokens": 2522, "out_tokens": 15, "usd": 0.001948, "estimated": false, "episode": "", "step": "", "script": "sc_banana3_realism.py", "note": ""}
+{"ts": "2026-12-22T19:20:55+09:00", "model": "gemini-3.8-flash", "in_tokens": 3099, "out_tokens": 15, "usd": 0.00238, "estimated": false, "episode": "", "step": "", "script": "sc_banana_realism.py", "note": ""}
+{"ts": "2026-12-22T19:21:16+09:00", "model": "gemini-3.8-flash", "in_tokens": 2720, "out_tokens": 10, "usd": 0.002078, "estimated": false, "episode": "", "step": "", "script": "sc_banana_realism.py", "note": ""}
+{"ts": "2026-12-22T19:21:39+09:00", "model": "gemini-3.8-flash", "in_tokens": 2972, "out_tokens": 46, "usd": 0.002401, "estimated": false, "episode": "", "step": "", "script": "sc_banana_realism.py", "note": ""}
+{"ts": "2026-12-22T19:22:07+09:00", "model": "gemini-3.8-flash", "in_tokens": 2943, "out_tokens": 70, "usd": 0.00247, "estimated": false, "episode": "", "step": "", "script": "sc_banana_realism.py", "note": ""}
+{"ts": "2026-12-22T19:22:23+09:00", "model": "gemini-3.8-flash", "in_tokens": 2522, "out_tokens": 10, "usd": 0.001929, "estimated": false, "episode": "", "step": "", "script": "sc_banana_realism.py", "note": ""}
