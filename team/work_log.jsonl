@@ -1008,3 +1008,4 @@
 {"ts": "2026-12-28T15:30:49+09:00", "kind": "call", "agent": "sc-learn-writer", "session": "0375b661-f36c-400d-bbba-690449dba7a3"}
 {"ts": "2026-12-28T15:31:25+09:00", "kind": "work", "agent": "sc-learn-writer", "episode": "ep142", "step": "1", "result": "ok", "retries": 0, "note": "導入240字、読み点検済み、自己チェック全項目合格"}
 {"ts": "2026-12-28T15:31:25+09:00", "kind": "applied", "agent": "sc-learn-writer", "episode": "ep142", "ids": ["SC2612-08", "SC2612-09"], "skipped": [], "reason": ""}
+{"ts": "2026-12-28T15:50:22+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep142", "step": "学習版2", "result": "ok", "retries": 0, "note": "音声56分27秒。シーン1開始49秒"}
