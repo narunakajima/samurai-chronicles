@@ -1003,3 +1003,4 @@
 {"ts": "2026-12-28T14:20:11+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep142", "step": "6", "result": "retry", "retries": 0, "note": "1回目の動画を目視・測定して自分で3点を発見し作り直し: 2人構図のパンで頭切れ(S06・S15)、Shorts冒頭のアポストロフィ脱落(WOULDNT)、終盤BGMが中盤より約15LU小さい。sc_video_gen.py に縦位置・アポストロフィ・bgm_gain_db を追加"}
 {"ts": "2026-12-28T14:49:47+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep142", "step": "6", "result": "ok", "retries": 0, "note": "作り直し後の動画を目視・測定で確認。頭切れ・WOULDN'T・終盤BGMの3点とも解消"}
 {"ts": "2026-12-28T14:50:09+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep142", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05: 完成動画の確認待ち。approval-watch 開始14:50 PID 38760 （re=1798437000.157259）"}
+{"ts": "2026-12-28T14:56:31+09:00", "kind": "feedback", "agent": "sc-coordinator", "episode": "ep142", "source": "user", "severity": "minor", "text": "（Muse 経由の連絡 1798437263.196429）完成動画の確認では、サムネイルのDriveリンクも毎回必ず並べてください（本人の再確認の指示）"}
