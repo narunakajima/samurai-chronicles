@@ -965,3 +965,12 @@
 {"ts": "2026-12-22T08:12:19+09:00", "kind": "applied", "agent": "sc-coordinator", "episode": "ep141", "ids": ["SC2612-05", "SC2612-06"], "skipped": [], "reason": ""}
 {"ts": "2026-12-22T08:12:28+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep141", "step": "進行", "result": "retry", "retries": 0, "note": "やり直し: Shorts用冒頭動画の作り直し1回（突撃に見えた）、字幕の時刻ずれ49件を音声に合わせて手直し（sc_subtitle_gen.py は未改修）、学習版音声ビルド2回（Gemini聞き違い・読み2語のかな化）、ショートは並行生成で上限に当たり再実行。待ち: 承認の見張りが2回時間切れ→張り直し、承認の検知は投稿から1〜2分（06:34→06:35、08:06→08:08）。担当の呼び出し数と add の数は一致。audit ⚠0"}
 {"ts": "2026-12-28T08:23:46+09:00", "kind": "call", "agent": "sc-manager", "session": "1a6cf374-2dbe-4a11-bc60-b16032a6f961"}
+{"ts": "2026-12-28T12:53:46+09:00", "kind": "call", "agent": "sc-planner", "session": "0375b661-f36c-400d-bbba-690449dba7a3"}
+{"ts": "2026-12-28T12:53:56+09:00", "kind": "applied", "agent": "sc-planner", "episode": "ep142", "ids": [], "skipped": ["SC2611-04"], "reason": "STEP 1 の補充が対象。今回は問いゲートのみ"}
+{"ts": "2026-12-28T12:54:18+09:00", "kind": "call", "agent": "sc-community", "session": "0375b661-f36c-400d-bbba-690449dba7a3"}
+{"ts": "2026-12-28T12:54:31+09:00", "kind": "work", "agent": "sc-community", "episode": "ep142", "step": "1.5", "result": "ok", "retries": 0, "note": "初見判定 A>C>B"}
+{"ts": "2026-12-28T12:54:31+09:00", "kind": "applied", "agent": "sc-community", "episode": "ep142", "ids": [], "skipped": ["SC2612-10"], "reason": "コメント返信が対象。初見判定には対象コメントなし"}
+{"ts": "2026-12-28T12:56:03+09:00", "kind": "call", "agent": "sc-manager", "session": "0375b661-f36c-400d-bbba-690449dba7a3"}
+{"ts": "2026-12-28T12:56:11+09:00", "kind": "work", "agent": "sc-planner", "episode": "ep142", "step": "1.5", "result": "ok", "retries": 0, "note": "選ばれた案: A（誰のために戦ったのか）"}
+{"ts": "2026-12-28T12:56:11+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep142", "step": "1.5", "result": "ok", "retries": 0, "note": "案A推奨（Cの去る日を山場、Bの辞表の結末をS17に統合）。理由: なぜ残ったかに本人の手紙で答えられ、去る場面で約束が試される。次点C。驚きは皇帝宛ての文面に合わせ for France を使わない。SC2612-07予想: CTR はい／インプレ いいえ"}
+{"ts": "2026-12-28T12:56:35+09:00", "kind": "applied", "agent": "sc-manager", "episode": "ep142", "ids": ["SC2612-07"], "skipped": ["SC2611-07"], "reason": "問いゲートで作り直し・差し戻しなし"}
