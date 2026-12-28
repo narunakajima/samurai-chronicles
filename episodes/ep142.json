@@ -1,0 +1,254 @@
+{
+  "episode_id": "ep142",
+  "episode_title": "The Shogun Gave Up. His French Officer Didn't: Jules Brunet, 1868",
+  "youtube_title": "The Shogun Gave Up. His French Officer Didn't: Jules Brunet, 1868",
+  "youtube_description": "Captain Jules Brunet came to Japan to help build the shogun's army. Then the shogun gave up, France's mission was to sail home, and Brunet joined the losing side instead. Would you have taken the ship home?\n\n📰 Your reporter: Tokio Kamiya, a former Tokyo foreign correspondent. His grandfather's brass pocket watch carries him to one day of Japan's past at a time. He can watch and he can speak, but he can never change what happens. This time he files from the Yokohama waterfront in October 1868 and from Hakodate in June 1869, and reads the record for the months between. Brunet's own account is marked as his own.\n\n🎬 The film The Last Samurai is often said to draw on Brunet, but the historical man was a French artillery officer who served on the shogunate's side.\n\nAll dates are given in the Western calendar.\n\n🎌 Subscribe for new episodes 3 times a week:\nhttps://www.youtube.com/@Samurai-Chronicles-JP\n\n🌐 Official site: https://samurai-chronicles.com\n\n🇯🇵 A Japanese perspective on Japanese history — created by a Japanese history enthusiast.\n\n📚 References:\n1. François-Xavier Héon, \"Le véritable dernier Samouraï : l'épopée japonaise du capitaine Brunet\", Stratégique 99 (2010)\n2. Nakatsu Masaya, doctoral dissertation on the French military missions in Japan, 1867-1889, Université Paris 7 (2018)\n3. S. S. Naumov, \"Organization of the Defense of the Ezo Republic by French Officer Jules Brunet\" (2024)\n\n#JulesBrunet #BoshinWar #Hakodate #Bakumatsu #JapaneseHistory #SamuraiChronicles",
+  "youtube_tags": [
+    "Jules Brunet",
+    "The Last Samurai",
+    "Boshin War",
+    "Battle of Hakodate",
+    "Hakodate",
+    "Republic of Ezo",
+    "Enomoto Takeaki",
+    "Tokugawa Yoshinobu",
+    "French military mission to Japan",
+    "Bakumatsu",
+    "Japanese history",
+    "Samurai Chronicles",
+    "Japan history documentary",
+    "Japanese history channel"
+  ],
+  "series_name": null,
+  "series_number": null,
+  "narrator": "tokio",
+  "tokio_scenes": [
+    1,
+    2,
+    7,
+    9,
+    13,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "tokio_talk": true,
+  "tokio_glow": true,
+  "tokio_glow_gain": 0.4,
+  "total_scenes": 20,
+  "shorts_highlight_scene": 12,
+  "teaser_narration": "Fog on Edo Bay. A French officer looks back at the shore lights as a black warship rises from the dark. His mission is going home. He is going north. Eight months later, under enemy guns, he will leave. So who was he fighting for?",
+  "shorts_narration": "October 1868. The shogun has given up. France is sending its officers home. Captain Jules Brunet joins the losing side. Eight months later, he leaves. So who was he fighting for?",
+  "shorts_hook_lines": [
+    "HE WOULDN'T GO",
+    "THE SHOGUN GAVE UP",
+    "WHO WAS HE FIGHTING FOR?"
+  ],
+  "shorts_face_image_prompt": "Close-up of the face of Jules Brunet, a European (French) man of thirty, lean and of medium build, short dark-brown hair combed to one side, a full dark moustache, clean-shaven chin, straight nose, observant eyes, wearing a plain dark wool civilian greatcoat, dark trousers and tall leather boots, with no French uniform, no epaulettes, no insignia. Brunet's whole head is covered in natural short European hair: NOT a topknot, NOT a shaved forehead or crown (no sakayaki), NOT Japanese armor, NOT a kimono. Night on a ship's deck in fog, one side of his face lit by a warm swaying lantern, the other in cold blue shadow, his eyes looking straight at the viewer with a steady, unreadable resolve. His face sits in the middle of the frame. Vertical portrait composition. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no flags, no banners, no logos, crests or patterns on any sail or cloth, no maps with place names. No blood, no injured or dead bodies in view.",
+  "thumbnail_prompt": "Dramatic cinematic composition. Night on a fogbound deck, 1868: in the LEFT half, large in the foreground, Jules Brunet, a European (French) man of thirty, lean and of medium build, short dark-brown hair combed to one side, a full dark moustache, clean-shaven chin, straight nose, observant eyes, wearing a plain dark wool civilian greatcoat, dark trousers and tall leather boots, with no French uniform, no epaulettes, no insignia. Brunet's whole head is covered in natural short European hair: NOT a topknot, NOT a shaved forehead or crown (no sakayaki), NOT Japanese armor, NOT a kimono. He is seen head and shoulders in three-quarter view, looking back over his shoulder with a hard, conflicted expression toward warm shore lights receding in the distance, one side of his face lit by a lantern. In the right half, out of thick blue-grey fog, the huge black hull and bare masts of a warship with a few orange lanterns. The top quarter of the frame is dark fog with room for a title; the lower right third is empty dark water. High contrast, warm orange against deep blue. Photorealistic live-action cinematic film still. No text in the image itself (the title text overlay is added separately), no writing anywhere, no flags. No second face is visible. No blood.",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "type": "hook",
+      "duration_seconds": 10,
+      "narration": "This is Tokio Kamiya, with a dispatch from Yokohama, 1868. Captain Jules Brunet trained the shogun's army. The shogun has given up. France is sending its officers home. Tonight, Brunet joins the losing side. Who is he fighting for?",
+      "image_prompt": "Night on the fogbound bay off Edo, early October 1868: on the wet wooden deck of a small steam launch, in the left-centre of the frame, stands Jules Brunet, a European (French) man of thirty, lean and of medium build, short dark-brown hair combed to one side, a full dark moustache, clean-shaven chin, straight nose, observant eyes, wearing a plain dark wool civilian greatcoat, dark trousers and tall leather boots, with no French uniform, no epaulettes, no insignia. Brunet's whole head is covered in natural short European hair: NOT a topknot, NOT a shaved forehead or crown (no sakayaki), NOT Japanese armor, NOT a kimono. He is turned in three-quarter view, one gloved hand on the rail, looking back over his shoulder at a row of warm shore lights receding across the black water; his coat hem lifts in the wind. In the right half, emerging from thick drifting fog, the huge black hull of a sail-and-steam warship with bare masts and a few glowing lanterns. Behind him at the stern a Japanese boatman with his hair in a topknot, shaved forehead, in a plain dark short jacket, works a long oar, small in the frame. White wake behind the launch, fog curling, lantern light swaying on wet planks; room for a slow camera push forward. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no flags, no banners, no logos, crests or patterns on any sail or cloth, no maps with place names. No blood, no injured or dead bodies in view.",
+      "ken_burns": "zoom_in",
+      "character_ref": "jules_brunet",
+      "tokio_expression": "neutral",
+      "tokio_place": "Yokohama 1868",
+      "shorts_image_prompt": "Vertical 9:16 composition. Night on the fogbound bay off Edo, early October 1868: in the upper third, the huge black hull and bare masts of a warship loom out of thick fog with a few glowing lanterns; in the middle and lower frame, close to the camera on the wet deck of a small steam launch, stands Jules Brunet, a European (French) man of thirty, lean and of medium build, short dark-brown hair combed to one side, a full dark moustache, clean-shaven chin, straight nose, observant eyes, wearing a plain dark wool civilian greatcoat, dark trousers and tall leather boots, with no French uniform, no epaulettes, no insignia. Brunet's whole head is covered in natural short European hair: NOT a topknot, NOT a shaved forehead or crown (no sakayaki), NOT Japanese armor, NOT a kimono. He grips the rail and looks back over his shoulder toward warm shore lights receding low in the fog, coat hem lifting in the wind, white wake and swaying lantern light around him; a Japanese boatman with a topknot and shaved forehead works an oar in the background. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no flags, no banners, no logos, crests or patterns on any sail or cloth, no maps with place names. No blood, no injured or dead bodies in view."
+    },
+    {
+      "scene_id": 2,
+      "type": "setup",
+      "duration_seconds": 60,
+      "narration": "I am a former newspaper correspondent. My grandfather's brass pocket watch carries me to one day of Japan's past at a time. I may watch and speak, but I may not change anything. Today is October 4th, 1868. Here is what I know. At the shogun's request, France sent a military mission to build him a modern army, and Brunet, an artillery officer, came with it in 1867. Now the shogun has submitted to the new imperial government. That government has ended the contract, and the mission is to go home.",
+      "image_prompt": "Yokohama waterfront in the morning, early October 1868: a stone quay with low wooden warehouses and a few Western-style timber buildings, porters carrying wooden crates and leather officers' trunks toward a tender, a French steamer with bare masts anchored in the grey bay. In the right third stands Jules Brunet, a European (French) man of thirty, lean and of medium build, short dark-brown hair combed to one side, a full dark moustache, clean-shaven chin, straight nose, observant eyes, wearing an 1860s French artillery officer's dark navy-blue tunic with plain gold braid on the cuffs and dark trousers with a red side stripe. Brunet's whole head is covered in natural short European hair: NOT a topknot, NOT a shaved forehead or crown (no sakayaki), NOT Japanese armor, NOT a kimono. He stands still among the packing, holding a closed leather sketch case, looking away from the steamer toward the north. Japanese hair and dress (autumn 1868, mixed): former shogunate men in dark Western-style jackets and trousers or in plain kimono with hakama; some with hair cut short (zangiri), some with a topknot and shaved forehead and crown (sakayaki), some with full hair tied back; no armor. Porters are commoners with full hair or topknots, plain work jackets. Soft overcast light. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no flags, no banners, no logos, crests or patterns on any sail or cloth, no maps with place names. No blood, no injured or dead bodies in view.",
+      "ken_burns": "pan_right",
+      "character_ref": "jules_brunet",
+      "tokio_expression": "neutral",
+      "tokio_place": "Yokohama 1868"
+    },
+    {
+      "scene_id": 3,
+      "type": "setup",
+      "duration_seconds": 60,
+      "narration": "But I learn that not everyone has bowed. The northern lords are still fighting the new government, and they are losing. The old shogunate's fleet, under Admiral Enomoto Takeaki, has not surrendered its ships. They lie off Edo, waiting to sail north. That is the side Brunet is about to choose. My second day with him is eight months away, in Hakodate. I will find him there when, by his own account, warship guns are breaking the lines of his Japanese soldiers. So why would a man with a passage home walk toward that?",
+      "image_prompt": "A preview view of Hakodate in early summer 1869: an earthwork battery of packed soil and timber on a slope above a grey bay, black warships far out on the water with puffs of white gun smoke, dirt and splinters thrown up beyond the parapet. In the left-centre, crouched at the parapet beside a bronze field gun, Jules Brunet, a European (French) man of thirty, lean and of medium build, short dark-brown hair combed to one side, a full dark moustache, clean-shaven chin, straight nose, observant eyes, wearing a plain dark wool civilian greatcoat, dark trousers and tall leather boots, with no French uniform, no epaulettes, no insignia. Brunet's whole head is covered in natural short European hair: NOT a topknot, NOT a shaved forehead or crown (no sakayaki), NOT Japanese armor, NOT a kimono. He shouts and points, his coat whipped by the blast wind, among a knot of Japanese gunners gripping the wheel and ramrod. Japanese hair and dress (Hakodate, 1869): soldiers in dark Western-style military jackets, trousers, boots and plain greatcoats; most with short cropped Western-style hair (zangiri), a few with long hair tied back; NO shaved-forehead topknots on the soldiers, no armor, no kimono armor. Smoke, dust, hard side light; no one hurt. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no flags, no banners, no logos, crests or patterns on any sail or cloth, no maps with place names. No blood, no injured or dead bodies in view.",
+      "ken_burns": "zoom_in",
+      "character_ref": "jules_brunet"
+    },
+    {
+      "scene_id": 4,
+      "type": "setup",
+      "duration_seconds": 60,
+      "narration": "So I go back through the record to understand the man. Brunet is born in Belfort, in eastern France, in 1838. He is a gunner, promoted to captain in the summer of 1867, in Japan. I picture him as the record shows him, teaching. The shogun, Tokugawa Yoshinobu, wants a force that can fight with modern weapons, and French instructors drill it: infantry, cavalry, artillery. An officer paces a dusty field, correcting how a man holds a rifle, again and again. Men trained like this will stand with him at the end.",
+      "image_prompt": "A wide dusty drill ground near Yokohama in 1867, bright afternoon: a line of Japanese recruits practising with long muzzle-loading rifles, one bronze field gun behind them. In the right-centre, Jules Brunet, a European (French) man of thirty, lean and of medium build, short dark-brown hair combed to one side, a full dark moustache, clean-shaven chin, straight nose, observant eyes, wearing an 1860s French artillery officer's dark navy-blue tunic with plain gold braid on the cuffs and dark trousers with a red side stripe. Brunet's whole head is covered in natural short European hair: NOT a topknot, NOT a shaved forehead or crown (no sakayaki), NOT Japanese armor, NOT a kimono. He leans in close to one young recruit and adjusts the man's grip on the rifle with both hands, patient and intent. Japanese hair and dress (1867, mixed): the foot soldiers are recruits in Western-style drill in dark narrow-sleeved jackets and trousers with straw sandals or leather shoes; many keep full hair tied in a small topknot at the back with no shaved forehead, some older samurai officers have a shaved forehead and crown (sakayaki) with a small topknot; flat lacquered conical drill hats on several men; no armor. Dust hanging in warm light, low wooden barracks behind. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no flags, no banners, no logos, crests or patterns on any sail or cloth, no maps with place names. No blood, no injured or dead bodies in view.",
+      "ken_burns": "pan_left",
+      "character_ref": "jules_brunet"
+    },
+    {
+      "scene_id": 5,
+      "type": "setup",
+      "duration_seconds": 60,
+      "narration": "I notice something else about him. He draws. Wherever the mission goes, he sketches soldiers, streets, faces and ceremonies, and some of those drawings still survive. One historian writes that at an audience in 1867, the shogun himself asks Brunet to paint his portrait. Picture that: a foreign captain, pencil in hand, looking straight at the most powerful man in the country. I think a man who studies faces that closely does not see his pupils as numbers on a training list.",
+      "image_prompt": "A formal audience room in 1867: tatami floor, plain gold-toned sliding screens without pictures of writing, soft daylight. In the right half, on a raised dais, the shogun Tokugawa Yoshinobu, a slender young Japanese aristocrat with a long narrow face, forehead and crown shaved (sakayaki) with a small neat topknot folded forward, in dark layered silk court robes and hakama, sits very still. In the left foreground, seen in three-quarter view from behind, Jules Brunet, a European (French) man of thirty, lean and of medium build, short dark-brown hair combed to one side, a full dark moustache, clean-shaven chin, straight nose, observant eyes, wearing an 1860s French artillery officer's dark navy-blue tunic with plain gold braid on the cuffs and dark trousers with a red side stripe. Brunet's whole head is covered in natural short European hair: NOT a topknot, NOT a shaved forehead or crown (no sakayaki), NOT Japanese armor, NOT a kimono. He sits on a low stool with a sketch board on his knee, pencil raised; the drawing is only a faint outline of a figure, no writing. Two Japanese officials with shaved forehead and topknot in formal robes kneel at the side. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no flags, no banners, no logos, crests or patterns on any sail or cloth, no maps with place names. No blood, no injured or dead bodies in view.",
+      "ken_burns": "zoom_in",
+      "character_ref": "yoshinobu"
+    },
+    {
+      "scene_id": 6,
+      "type": "setup",
+      "duration_seconds": 60,
+      "narration": "Before I call him only a teacher, I find one more page. In January 1868, at the shogunate's request, he draws up an artillery plan for an attack on the Satsuma clan's residence in Edo. Whether he is there in person, my sources disagree. Soon the war turns. The shogun submits. In February, France and the other foreign powers declare themselves neutral. I can read the direction clearly: every door around Brunet is closing, and the one marked home is the only one his government leaves open.",
+      "image_prompt": "A dim plank-floored office at night in January 1868, a single oil lamp: Jules Brunet, a European (French) man of thirty, lean and of medium build, short dark-brown hair combed to one side, a full dark moustache, clean-shaven chin, straight nose, observant eyes, wearing an 1860s French artillery officer's dark navy-blue tunic with plain gold braid on the cuffs and dark trousers with a red side stripe. Brunet's whole head is covered in natural short European hair: NOT a topknot, NOT a shaved forehead or crown (no sakayaki), NOT Japanese armor, NOT a kimono. He leans over a wooden table spread with a hand-drawn plan of simple squares and lines with no words, a pair of brass dividers in his hand, lit from below-side by the lamp; a Japanese officer with a shaved forehead and topknot, in dark kimono and hakama, watches from across the table. Through the paper-screen window, the night is dark blue. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no flags, no banners, no logos, crests or patterns on any sail or cloth, no maps with place names. No blood, no injured or dead bodies in view.",
+      "ken_burns": "zoom_in",
+      "character_ref": "jules_brunet"
+    },
+    {
+      "scene_id": 7,
+      "type": "rising_action",
+      "duration_seconds": 60,
+      "narration": "At the waterfront, a man who says he drilled under the French talks to me. He tells me the captain counts the drill aloud until the whole line answers in one voice. I cannot check that. What I can check is this: elders of two northern domains, Yonezawa and Aizu, have written to the French legation, inviting its instructors north. And Brunet has asked the French envoy whether he has the power to accept an officer's resignation. The answer is no. So I watch to see what he does with that answer.",
+      "image_prompt": "A quiet corner of the Yokohama waterfront on an overcast afternoon, October 1868: in the foreground a former Japanese infantryman sits on an overturned boat, speaking and demonstrating a rifle drill with his hands; he wears a worn dark Western-style jacket over a kimono collar, his full hair tied back with no shaved forehead, unshaven. Behind him, blurred, fishermen with topknots and plain work clothes mend nets, and a two-storey wooden building stands up the street. No European in the frame. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no flags, no banners, no logos, crests or patterns on any sail or cloth, no maps with place names. No blood, no injured or dead bodies in view.",
+      "ken_burns": "pan_right",
+      "character_ref": null,
+      "tokio_expression": "surprised",
+      "tokio_place": "Yokohama 1868"
+    },
+    {
+      "scene_id": 8,
+      "type": "rising_action",
+      "duration_seconds": 60,
+      "narration": "He leaves three letters dated today. One resigns his captain's rank. One, to the head of his mission, says he will die or serve the French cause well in this country, and that the northern princes have all promised to obey him. The third is to the French emperor, Napoleon III, nephew of the famous Napoleon. Historians print parts of it, and I put them into English. He begs forgiveness for a breach of discipline, a very serious one. His reason: the chance to serve that same emperor was too tempting.",
+      "image_prompt": "A small lamplit room in Yokohama at night, October 1868: three folded letters sealed with plain dark red wax lie side by side on a wooden desk, their faces blank; a steel-nibbed pen and inkwell; a French officer's dark blue kepi with no insignia text set down beside them, and a folded dark navy officer's tunic over the back of the chair. A man's hand, a European's, with a dark civilian coat cuff, rests on the desk just leaving it. No face visible. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no flags, no banners, no logos, crests or patterns on any sail or cloth, no maps with place names. No blood, no injured or dead bodies in view.",
+      "ken_burns": "zoom_in",
+      "character_ref": null
+    },
+    {
+      "scene_id": 9,
+      "type": "rising_action",
+      "duration_seconds": 60,
+      "narration": "Earlier today, I follow him out of Yokohama. He asks leave to visit the naval arsenal at Yokosuka. It is a cover. With one man from the mission, Cazeneuve, and a Japanese pupil to guide them, he makes for the fleet at Shinagawa. He is leaving without permission. One recent study says the ships put out around midnight, into heavy fog. I stay on the shore and watch the lanterns fade. Nothing I say can stop him, and I am not sure I would know what to say.",
+      "image_prompt": "Night at Shinagawa on the bay, October 1868, thick fog: from a stony shore in the foreground, seen from behind, a small wooden boat pulls away across black water carrying three small figures: Jules Brunet, a European (French) man of thirty, lean and of medium build, short dark-brown hair combed to one side, a full dark moustache, clean-shaven chin, straight nose, observant eyes, wearing a plain dark wool civilian greatcoat, dark trousers and tall leather boots, with no French uniform, no epaulettes, no insignia. Brunet's whole head is covered in natural short European hair: NOT a topknot, NOT a shaved forehead or crown (no sakayaki), NOT Japanese armor, NOT a kimono. The others are a second European in a plain dark coat with short hair, and a Japanese guide in dark Western jacket with hair tied back, a rower with topknot; far off, dim lanterns on the black hulls of anchored warships fade into the fog. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no flags, no banners, no logos, crests or patterns on any sail or cloth, no maps with place names. No blood, no injured or dead bodies in view.",
+      "ken_burns": "zoom_out",
+      "character_ref": "jules_brunet",
+      "tokio_expression": "thinking",
+      "tokio_place": "Yokohama 1868"
+    },
+    {
+      "scene_id": 10,
+      "type": "rising_action",
+      "duration_seconds": 60,
+      "narration": "The watch takes me home, and for eight months I have only the record. I read that at Sendai, Brunet meets an officer he knows from the drill ground, Otori Keisuke. Otori later writes that the Frenchman takes his hand and weeps. Then, as winter begins, the fleet carries them to Ezo, the island we now call Hokkaido. This land is also home to the Ainu people, whatever armies cross it. Brunet's side takes the port of Hakodate, and I read how they set up what later writers call the Republic of Ezo.",
+      "image_prompt": "Early winter 1868 on the coast of Ezo: a column of soldiers wading ashore and trudging up a snowy beach from long boats, grey warships offshore under a heavy snow sky. In the foreground right, Jules Brunet, a European (French) man of thirty, lean and of medium build, short dark-brown hair combed to one side, a full dark moustache, clean-shaven chin, straight nose, observant eyes, wearing a plain dark wool civilian greatcoat, dark trousers and tall leather boots, with no French uniform, no epaulettes, no insignia. Brunet's whole head is covered in natural short European hair: NOT a topknot, NOT a shaved forehead or crown (no sakayaki), NOT Japanese armor, NOT a kimono. He walks beside a Japanese commander with short cropped hair and a dark Western uniform coat, both bent against the wind. Japanese hair and dress (Hakodate, 1869): soldiers in dark Western-style military jackets, trousers, boots and plain greatcoats; most with short cropped Western-style hair (zangiri), a few with long hair tied back; NO shaved-forehead topknots on the soldiers, no armor, no kimono armor. Bare trees, deep snow, blue-grey light. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no flags, no banners, no logos, crests or patterns on any sail or cloth, no maps with place names. No blood, no injured or dead bodies in view.",
+      "ken_burns": "pan_right",
+      "character_ref": "jules_brunet"
+    },
+    {
+      "scene_id": 11,
+      "type": "rising_action",
+      "duration_seconds": 60,
+      "narration": "Brunet's title is military adviser. I find he works like far more than that. He sorts the army into four brigades and places Frenchmen as commanders and instructors. By his own letter, there are about sixty forts and batteries along the coast and the mountain roads. In March he writes that Enomoto does nothing without consulting him. I hold everything, he says. I read that line twice. It sounds like a man who believes he can still win, and also like a man enjoying the weight in his hands.",
+      "image_prompt": "Hakodate in late winter 1869, snow on the ground: an earthen star-shaped fortification with low ramparts and a timber gate seen from a rampart walk, soldiers drilling in ranks in the snow below, the sea and a round mountain beyond. On the rampart in the left third, Jules Brunet, a European (French) man of thirty, lean and of medium build, short dark-brown hair combed to one side, a full dark moustache, clean-shaven chin, straight nose, observant eyes, wearing a plain dark wool civilian greatcoat, dark trousers and tall leather boots, with no French uniform, no epaulettes, no insignia. Brunet's whole head is covered in natural short European hair: NOT a topknot, NOT a shaved forehead or crown (no sakayaki), NOT Japanese armor, NOT a kimono. He stands with a brass spyglass, coat collar up, looking over the works with a confident, absorbed expression. Japanese hair and dress (Hakodate, 1869): soldiers in dark Western-style military jackets, trousers, boots and plain greatcoats; most with short cropped Western-style hair (zangiri), a few with long hair tied back; NO shaved-forehead topknots on the soldiers, no armor, no kimono armor. Cold pale sunlight. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no flags, no banners, no logos, crests or patterns on any sail or cloth, no maps with place names. No blood, no injured or dead bodies in view.",
+      "ken_burns": "pan_left",
+      "character_ref": "jules_brunet"
+    },
+    {
+      "scene_id": 12,
+      "type": "rising_action",
+      "duration_seconds": 60,
+      "narration": "Then spring brings the fighting. In May, the old shogunate's ships strike the imperial navy at Miyako Bay, hoping to seize its armored warship. One historian writes that Brunet launches the raid himself. I do not place him aboard. It fails. One Frenchman is wounded, another is taken prisoner, and the armored ship stays in enemy hands. From here, I follow the war toward Hakodate by sea and land, while the men Brunet trained wait in their forts. Does he still believe his own letter?",
+      "image_prompt": "Dawn in Miyako Bay, May 1869: a wooden paddle steamer with side paddle wheels driving hard alongside a low-hulled iron-armored ram warship, its bow rising against the enemy's side, Japanese sailors and soldiers leaping from the higher deck with swords and rifles, thick white gun smoke, spray and splinters, cold golden light on the water. Japanese hair and dress (Hakodate, 1869): soldiers in dark Western-style military jackets, trousers, boots and plain greatcoats; most with short cropped Western-style hair (zangiri), a few with long hair tied back; NO shaved-forehead topknots on the soldiers, no armor, no kimono armor. No European officer prominent in the frame, no one shown hurt. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no flags, no banners, no logos, crests or patterns on any sail or cloth, no maps with place names. No blood, no injured or dead bodies in view.",
+      "ken_burns": "zoom_in",
+      "character_ref": null
+    },
+    {
+      "scene_id": 13,
+      "type": "climax",
+      "duration_seconds": 60,
+      "narration": "I wind the watch again, and it sets me down in Hakodate in June, 1869, for my second day. The imperial army and fleet are closing in, and I see smoke along the shore. By Brunet's own account, warship guns are breaking the lines of the soldiers he trained, and men are falling back toward the walls. Eight months ago he wrote that he would die or serve his cause well. I look for him in the smoke and wonder which of those two a man chooses when the walls start to shake.",
+      "image_prompt": "Hakodate, June 1869, late afternoon: a shoreline position under bombardment, black warships firing from the bay, columns of earth and water thrown up, Japanese soldiers falling back along a dirt road toward the earthen ramparts of a fort. In the right-centre foreground, Jules Brunet, a European (French) man of thirty, lean and of medium build, short dark-brown hair combed to one side, a full dark moustache, clean-shaven chin, straight nose, observant eyes, wearing a plain dark wool civilian greatcoat, dark trousers and tall leather boots, with no French uniform, no epaulettes, no insignia. Brunet's whole head is covered in natural short European hair: NOT a topknot, NOT a shaved forehead or crown (no sakayaki), NOT Japanese armor, NOT a kimono. His face streaked with dust, he stands turned half back toward the men, one arm raised, grim. Japanese hair and dress (Hakodate, 1869): soldiers in dark Western-style military jackets, trousers, boots and plain greatcoats; most with short cropped Western-style hair (zangiri), a few with long hair tied back; NO shaved-forehead topknots on the soldiers, no armor, no kimono armor. Smoke filling the sky, orange glow; no one shown hurt. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no flags, no banners, no logos, crests or patterns on any sail or cloth, no maps with place names. No blood, no injured or dead bodies in view.",
+      "ken_burns": "zoom_in",
+      "character_ref": "jules_brunet",
+      "tokio_expression": "thinking",
+      "tokio_place": "Hakodate June 1869"
+    },
+    {
+      "scene_id": 14,
+      "type": "climax",
+      "duration_seconds": 60,
+      "narration": "On June 9th, Brunet writes to the captain of a French warship in the harbor and asks to be taken off. I know what that means. The man who promised to die or serve well is not going to die here. I want to shout the words back at him, but nothing I say can change this. So I watch him gather his staff and the wounded, while others stay. Is this a man abandoning his soldiers, or a man who sees there is nothing left to serve?",
+      "image_prompt": "A bare wooden room inside a Hakodate headquarters, evening, June 1869, window light flickering orange from distant fire: Jules Brunet, a European (French) man of thirty, lean and of medium build, short dark-brown hair combed to one side, a full dark moustache, clean-shaven chin, straight nose, observant eyes, wearing a plain dark wool civilian greatcoat, dark trousers and tall leather boots, with no French uniform, no epaulettes, no insignia. Brunet's whole head is covered in natural short European hair: NOT a topknot, NOT a shaved forehead or crown (no sakayaki), NOT Japanese armor, NOT a kimono. He sits at a plain table writing a short letter with a steel pen, the page showing no legible words, his jaw tight, a packed leather travel bag and his closed sketch case at his feet. Through the window, a three-masted steam corvette lies quiet in the harbor. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no flags, no banners, no logos, crests or patterns on any sail or cloth, no maps with place names. No blood, no injured or dead bodies in view.",
+      "ken_burns": "zoom_in",
+      "character_ref": "jules_brunet"
+    },
+    {
+      "scene_id": 15,
+      "type": "climax",
+      "duration_seconds": 60,
+      "narration": "Before he leaves, he speaks with Arai Ikunosuke, a former pupil of the mission who now commands naval troops here. I have only Brunet's account of it. By that account, Arai has tears in his eyes and says they will all be glad to know the Frenchman is somewhere safe. I want to believe him. But Brunet writes this to the army soon after leaving, when he has every reason to look honorable. I write both thoughts in my notebook, side by side, and I do not cross either one out.",
+      "image_prompt": "A wooden jetty at Hakodate at dusk, June 1869: Jules Brunet, a European (French) man of thirty, lean and of medium build, short dark-brown hair combed to one side, a full dark moustache, clean-shaven chin, straight nose, observant eyes, wearing a plain dark wool civilian greatcoat, dark trousers and tall leather boots, with no French uniform, no epaulettes, no insignia. Brunet's whole head is covered in natural short European hair: NOT a topknot, NOT a shaved forehead or crown (no sakayaki), NOT Japanese armor, NOT a kimono. He stands in the left-centre facing a Japanese naval commander in the right-centre, a man of about thirty with short cropped hair, dark Western naval coat with no insignia, eyes wet, mouth set; they grip each other's hands. A small rowing boat waits below the jetty, wounded men wrapped in blankets on stretchers being helped in quietly behind them, smoke glowing over the town. Japanese hair and dress (Hakodate, 1869): soldiers in dark Western-style military jackets, trousers, boots and plain greatcoats; most with short cropped Western-style hair (zangiri), a few with long hair tied back; NO shaved-forehead topknots on the soldiers, no armor, no kimono armor. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no flags, no banners, no logos, crests or patterns on any sail or cloth, no maps with place names. No blood, no injured or dead bodies in view.",
+      "ken_burns": "zoom_in",
+      "character_ref": "jules_brunet"
+    },
+    {
+      "scene_id": 16,
+      "type": "climax",
+      "duration_seconds": 60,
+      "narration": "Now the small boat crosses the harbor, carrying Brunet, his staff and wounded men toward the French ship. By Brunet's own account, six enemy warships watch him go and never move. I do not know why, and I cannot read his face. Behind him, Enomoto, Otori and many of the men he trained are still inside the Goryokaku fortress. Before the month ends, they surrender. So who was he fighting for? I decide neither to call this betrayal nor to call it glory.",
+      "image_prompt": "Hakodate harbor under a pale evening sky, June 1869: in the foreground a small open rowing boat crosses dark water, Jules Brunet, a European (French) man of thirty, lean and of medium build, short dark-brown hair combed to one side, a full dark moustache, clean-shaven chin, straight nose, observant eyes, wearing a plain dark wool civilian greatcoat, dark trousers and tall leather boots, with no French uniform, no epaulettes, no insignia. Brunet's whole head is covered in natural short European hair: NOT a topknot, NOT a shaved forehead or crown (no sakayaki), NOT Japanese armor, NOT a kimono. He sits in the stern, twisted round to look back at the distant town and fort under smoke; two wounded men with short cropped hair, in dark uniforms under blankets, lie in the boat. Across the middle distance, six black sail-and-steam warships sit motionless in a line, guns silent. Long reflections on still water. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no flags, no banners, no logos, crests or patterns on any sail or cloth, no maps with place names. No blood, no injured or dead bodies in view.",
+      "ken_burns": "zoom_out",
+      "character_ref": "jules_brunet",
+      "tokio_expression": "moved",
+      "tokio_place": "Hakodate June 1869"
+    },
+    {
+      "scene_id": 17,
+      "type": "falling_action",
+      "duration_seconds": 60,
+      "narration": "Back in my own century, I open the Paris files, as historians quote them. The army never accepts his resignation. In February 1869, the war minister gives him unpaid leave instead, though the notice does not reach him properly. The French envoy in Japan accuses him of desertion. An army inquiry later advises against a court martial, but calls it a serious breach of discipline. In October he is removed from active duty. He is restored the next February. The lasting cost, one historian notes, is four months and eleven days of seniority.",
+      "image_prompt": "A quiet Paris ministry office, 1869: a heavy wooden desk under a tall window with grey winter light, a tied bundle of blank-covered dossiers, a sealed official envelope with no writing, an inkstand and a brass seal; a tall-backed chair turned away, empty; rain on the glass, slate roofs beyond. No people. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no flags, no banners, no logos, crests or patterns on any sail or cloth, no maps with place names. No blood, no injured or dead bodies in view.",
+      "ken_burns": "zoom_out",
+      "character_ref": null,
+      "tokio_expression": "writing",
+      "tokio_place": "Present"
+    },
+    {
+      "scene_id": 18,
+      "type": "insight",
+      "duration_seconds": 60,
+      "narration": "Reporter's note. So who was he fighting for? My reading is this. His letters say France and its emperor, and I take that seriously. His actions say he would not let go of the army and the work he had built. And ambition is there too: he writes that the northern princes promised to obey him. The Last Samurai's American captain is often said to be modelled on him, but the real man was a French gunner who trained troops on the shogunate's side. I think all three reasons lived in one man.",
+      "image_prompt": "A modern museum study room at dusk: on a long wooden table under a soft lamp, an old blank-covered sketchbook open to a faint pencil drawing of a soldier with no writing, a sealed yellowed letter, and a pair of old brass artillery dividers; tall windows with a modern city's soft blue lights beyond. No people. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no flags, no banners, no logos, crests or patterns on any sail or cloth, no maps with place names. No blood, no injured or dead bodies in view.",
+      "ken_burns": "zoom_in",
+      "character_ref": null,
+      "tokio_expression": "writing",
+      "tokio_place": "Present"
+    },
+    {
+      "scene_id": 19,
+      "type": "insight",
+      "duration_seconds": 60,
+      "narration": "Reporter's note. What happens after matters too. Enomoto is later pardoned and serves the new government in high office. In 1873, Japan's foreign ministry writes that Brunet is pardoned as well, and he later receives Japanese decorations. He rises to general in France. By 1898, Chanoine, the captain who headed the old mission, is a general and minister of war, and Brunet serves as his chief of staff. I think of the letter he wrote to that same man, about dying or serving well. He lived, and kept serving.",
+      "image_prompt": "The star-shaped Goryokaku fort in modern Hakodate, seen from a high viewpoint in spring at golden hour: the five-pointed moat lined with blossoming cherry trees, tiny distant modern visitors in present-day clothes on the paths, the modern city and the sea beyond. Calm, warm light. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no flags, no banners, no logos, crests or patterns on any sail or cloth, no maps with place names. No blood, no injured or dead bodies in view.",
+      "ken_burns": "pan_right",
+      "character_ref": null,
+      "tokio_expression": "moved",
+      "tokio_place": "Present"
+    },
+    {
+      "scene_id": 20,
+      "type": "outro",
+      "duration_seconds": 60,
+      "narration": "So, who was Jules Brunet fighting for? Partly France, partly the soldiers and the work he had made, and partly himself. That is my reading, not the last word. Now it is your turn. Your mission is sailing home. The people you trained are sailing north, to a war they will probably lose. Would you board the ship home, or go with them? Tell me in the comments. Subscribe, and the next dispatch will find you. The watch is ticking. Until the next report. Tokio Kamiya, reporting.",
+      "image_prompt": "A quiet modern Hakodate harbor at blue hour: a stone quay with a single iron mooring post in the foreground, dark calm water reflecting amber lights of the town, a round mountain silhouetted against a deep indigo sky, one small boat far out. No people. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no flags, no banners, no logos, crests or patterns on any sail or cloth, no maps with place names. No blood, no injured or dead bodies in view.",
+      "ken_burns": "zoom_out",
+      "character_ref": null,
+      "tokio_expression": "neutral",
+      "tokio_place": "Present"
+    }
+  ]
+}

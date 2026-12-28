@@ -974,3 +974,6 @@
 {"ts": "2026-12-28T12:56:11+09:00", "kind": "work", "agent": "sc-planner", "episode": "ep142", "step": "1.5", "result": "ok", "retries": 0, "note": "選ばれた案: A（誰のために戦ったのか）"}
 {"ts": "2026-12-28T12:56:11+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep142", "step": "1.5", "result": "ok", "retries": 0, "note": "案A推奨（Cの去る日を山場、Bの辞表の結末をS17に統合）。理由: なぜ残ったかに本人の手紙で答えられ、去る場面で約束が試される。次点C。驚きは皇帝宛ての文面に合わせ for France を使わない。SC2612-07予想: CTR はい／インプレ いいえ"}
 {"ts": "2026-12-28T12:56:35+09:00", "kind": "applied", "agent": "sc-manager", "episode": "ep142", "ids": ["SC2612-07"], "skipped": ["SC2611-07"], "reason": "問いゲートで作り直し・差し戻しなし"}
+{"ts": "2026-12-28T13:00:51+09:00", "kind": "call", "agent": "sc-writer", "session": "0375b661-f36c-400d-bbba-690449dba7a3"}
+{"ts": "2026-12-28T13:01:32+09:00", "kind": "work", "agent": "sc-writer", "episode": "ep142", "step": "2A", "result": "ok", "retries": 0, "note": ""}
+{"ts": "2026-12-28T13:01:32+09:00", "kind": "applied", "agent": "sc-writer", "episode": "ep142", "ids": ["SC2611-01", "SC2612-01"], "skipped": [], "reason": ""}
