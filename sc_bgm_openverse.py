@@ -143,7 +143,8 @@ def verify_on_commons(item: dict):
     if not mime.startswith(("audio/", "application/ogg")):
         return False, f"Commons 上の mime が音声でない: {mime}"
     # ファイルURLの一致（別ファイルを指していないか）
-    if ii.get("url") and item.get("url") and ii["url"] != item["url"]:
+    # Commons は url の末尾に計測用の ?utm_… を付けて返す（2026-12-28 に確認）ので、クエリを除いて比べる
+    if ii.get("url") and item.get("url") and ii["url"].split("?")[0] != item["url"].split("?")[0]:
         return False, "Commons のファイルURLと Openverse の url が一致しない"
 
     # ライセンス種別・バージョンの一致
