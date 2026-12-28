@@ -479,7 +479,8 @@
       "ep105",
       "ep118",
       "ep125",
-      "ep135"
+      "ep135",
+      "ep142"
     ]
   },
   {
@@ -1352,7 +1353,8 @@
       "ep111",
       "ep118",
       "ep120",
-      "ep126"
+      "ep126",
+      "ep142"
     ]
   },
   {
@@ -1458,6 +1460,27 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Epic_Drone_Shots_001_by_Sascha_Ende.mp3",
       "license_version": "CC BY 4.0",
       "checked_on": "2026-12-21"
+    }
+  },
+  {
+    "id": "ep142-BGM-intro",
+    "path": "BGM/ep142-BGM-intro.mp3",
+    "duration": 0,
+    "license": "CC BY",
+    "credit": "🎵 Music: Crisis (ISRC USUAN1100277) by Kevin MacLeod (Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Crisis_(ISRC_USUAN1100277).mp3) — CC BY 3.0",
+    "tags": [
+      "orchestral",
+      "cinematic"
+    ],
+    "used_in": [
+      "ep142"
+    ],
+    "origin": {
+      "source": "wikimedia_audio",
+      "source_id": "64752115",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Crisis_(ISRC_USUAN1100277).mp3",
+      "license_version": "CC BY 3.0",
+      "checked_on": "2026-12-28"
     }
   }
 ]

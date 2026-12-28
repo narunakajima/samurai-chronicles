@@ -995,3 +995,6 @@
 {"ts": "2026-12-28T13:38:16+09:00", "kind": "applied", "agent": "sc-art-director", "episode": "ep142", "ids": ["SC2612-04"], "skipped": [], "reason": ""}
 {"ts": "2026-12-28T13:38:44+09:00", "kind": "call", "agent": "sc-art-director", "session": "0375b661-f36c-400d-bbba-690449dba7a3"}
 {"ts": "2026-12-28T13:39:09+09:00", "kind": "work", "agent": "sc-art-director", "episode": "ep142", "step": "5C", "result": "ok", "retries": 0, "note": "CRITICAL 3件（S02・S09・S18）を再生成で解消、局所補修4枚。S16は許容、S01は1フレーム目として確定可"}
+{"ts": "2026-12-28T13:41:05+09:00", "kind": "call", "agent": "sc-manager", "session": "0375b661-f36c-400d-bbba-690449dba7a3"}
+{"ts": "2026-12-28T13:41:32+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep142", "step": "5C", "result": "ok", "retries": 0, "note": "直してから進行。S11の鳥居状の門を補修、冒頭動画プロンプト2本に霧で軍艦を隠す動きを追加。サムネ・BGM・Shortsは可。S16は許容"}
+{"ts": "2026-12-28T13:41:32+09:00", "kind": "feedback", "agent": "sc-art-director", "episode": "ep142", "source": "manager", "severity": "minor", "text": "S11の五稜郭の門が、横木2段の鳥居の形のまま横断チェックを通った。門が出るシーンは拡大して、横木の段数と張り出しを確かめる"}
