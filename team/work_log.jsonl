@@ -992,3 +992,6 @@
 {"ts": "2026-12-28T13:15:52+09:00", "kind": "call", "agent": "sc-historian", "session": "0375b661-f36c-400d-bbba-690449dba7a3"}
 {"ts": "2026-12-28T13:16:03+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep142", "step": "5-0", "result": "ok", "retries": 0, "note": "写真を根拠に3段階の風体を決定。和装は出典不明で不採用"}
 {"ts": "2026-12-28T13:16:03+09:00", "kind": "applied", "agent": "sc-historian", "episode": "ep142", "ids": [], "skipped": ["SC2612-02", "SC2612-03"], "reason": "3A の確認書が対象。5-0 では使う場面なし"}
+{"ts": "2026-12-28T13:38:16+09:00", "kind": "applied", "agent": "sc-art-director", "episode": "ep142", "ids": ["SC2612-04"], "skipped": [], "reason": ""}
+{"ts": "2026-12-28T13:38:44+09:00", "kind": "call", "agent": "sc-art-director", "session": "0375b661-f36c-400d-bbba-690449dba7a3"}
+{"ts": "2026-12-28T13:39:09+09:00", "kind": "work", "agent": "sc-art-director", "episode": "ep142", "step": "5C", "result": "ok", "retries": 0, "note": "CRITICAL 3件（S02・S09・S18）を再生成で解消、局所補修4枚。S16は許容、S01は1フレーム目として確定可"}
