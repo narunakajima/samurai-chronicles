@@ -1011,3 +1011,4 @@
 {"ts": "2026-12-28T15:50:22+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep142", "step": "学習版2", "result": "ok", "retries": 0, "note": "音声56分27秒。シーン1開始49秒"}
 {"ts": "2026-12-28T16:02:03+09:00", "kind": "feedback", "agent": "sc-coordinator", "episode": "ep142", "source": "qa", "severity": "minor", "text": "学習版の日本語音声で主人公名「ブリュネ」が「ブリネ」「ブルネ」に聞こえるセリフ11本。10本を再生成、1本（S19）は語順を変えて解消。自動の読み確認は通過していた"}
 {"ts": "2026-12-28T16:02:03+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep142", "step": "学習版3", "result": "ok", "retries": 0, "note": "全区間を書き起こして読み確認。ブリュネの発音11本を直して組み直し（56分24秒）"}
+{"ts": "2026-12-28T16:35:52+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep142", "step": "学習版3.6", "result": "ok", "retries": 0, "note": "サムネイル・ショート42秒を確認"}
