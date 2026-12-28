@@ -129,7 +129,8 @@ def mix_full_bgm(narr_wav: Path, out_wav: Path, episode: dict, ep_id: str, event
     filters = [f"[0:a]aformat=sample_rates={SAMPLE_RATE}:channel_layouts=mono[n]"]
     labels = []
     for i, (p, a, b) in enumerate(segs):
-        filters.append(vg._bgm_segment_filter(1 + i, a, b, i == 0, i == len(segs) - 1, f"b{i}"))
+        filters.append(vg._bgm_segment_filter(1 + i, a, b, i == 0, i == len(segs) - 1, f"b{i}",
+                                              vg.BGM_GAINS.get(p, 0.0)))
         labels.append(f"[b{i}]")
     filters.append(f"[n]{''.join(labels)}amix=inputs={1 + len(segs)}:duration=first:normalize=0,"
                    f"aformat=sample_rates={SAMPLE_RATE}:channel_layouts=mono[out]")

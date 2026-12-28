@@ -82,6 +82,7 @@ NARR_DELAY = 0.5      # ナレーション開始前の余白（秒）
 NARR_TAIL = 1.0       # ナレーション終了後の余白（秒）
 MIN_CLIP_FLOOR = 5.0  # 音声ありシーンの最低クリップ尺（秒）
 BGM_VOLUME = 0.12     # BGM音量（0〜1）
+BGM_GAINS = {}        # {曲のPath: 補正dB}。episode JSON の bgm_gain_db（例 {"outro": 13}）から resolve_bgm_paths が入れる
 BGM_FADE_IN = 5       # BGMフェードイン秒数
 BGM_FADE_OUT = 6      # BGMフェードアウト秒数
 BGM_CROSSFADE = 4.0   # 3曲構成時の曲間クロスフェード秒数
@@ -329,7 +330,7 @@ def infer_zoom_anchor(image_prompt: str, character_ref: str = None,
 
     優先順位:
       1. zoom_anchor（Gemini Visionが画像を見て書き込んだ判定結果）がある場合はそれを使用
-         - {"multi_person": true} → 2人以上の構図として扱う
+         - {"multi_person": true} → 2人以上の構図として扱う（"y" を足すと縦の位置。省略時は中央）
          - {"x":..., "y":...} → その座標を1人構図のズーム焦点として使う
       2. なければ image_prompt のキーワードからフォールバック推測
 
@@ -362,7 +363,8 @@ def infer_zoom_anchor(image_prompt: str, character_ref: str = None,
     if (zoom_anchor and zoom_anchor.get("multi_person")) or (left_hits and right_hits):
         import random
         effect = random.choice(["pan_zoom_out_lr", "pan_zoom_out_rl"])
-        return (0.5, 0.5, effect)
+        # y があれば縦の位置に使う（ep142 S15: 中央固定だと、パンの間ずっと頭の上が切れた）
+        return (0.5, float((zoom_anchor or {}).get("y", 0.5)), effect)
 
     # 1人構図（character_ref あり）→ ズームイン
     if character_ref:
@@ -496,7 +498,7 @@ def make_ken_burns(src: Path, dst: Path, duration: float, effect: str, landscape
         vf = (
             f"{prescale},"
             f"zoompan=z='{z_expr}'"
-            f":x='{x_expr}':y='ih/2-(ih/zoom/2)'"
+            f":x='{x_expr}':y='max(0\\,min(ih-ih/zoom\\,ih*{anchor[1]}-(ih/zoom/2)))'"
             f":d={total_frames}:s={w}x{h}:fps={FPS},"
             f"setsar=1,format=yuv420p"
         )
@@ -824,7 +826,7 @@ def add_tokio_overlay(clip: Path, expression: str, side: str, name_tag: bool = F
 
 def _safe_word(w: str) -> str:
     """FFmpeg drawtext で使えるよう特殊文字を除去"""
-    return (w.replace("'", "")
+    return (w.replace("'", "\u2019")   # 消すと wouldn't が wouldnt になる（ep142 で判明）
              .replace('"', "")
              .replace(":", "")
              .replace("—", "-")
@@ -949,7 +951,7 @@ def shorts_hook_text_filter(lines: list, enable_until: float = None) -> str:
         est_width = len(text) * fs * CHAR_WIDTH_RATIO
         if est_width > MAX_WIDTH:
             fs = max(int(MAX_WIDTH / max(len(text), 1) / CHAR_WIDTH_RATIO), 40)
-        safe = text.replace("'", "").replace('"', "").replace(":", "\\:")
+        safe = text.replace("'", "\u2019").replace('"', "").replace(":", "\\:")
         bw = 9 if i == 0 else (7 if i == 1 else 4)
         sh = 6 if i == 0 else (5 if i == 1 else 3)
         part = (
@@ -1403,8 +1405,11 @@ def resolve_bgm_paths(ep: dict, episode_id: str) -> dict:
         paths = {r: DRIVE_BASE / sources[r] for r in BGM_ROLES}
         if all(p.exists() for p in paths.values()):
             print(f"  BGM: 3曲構成（bgm_sources）")
+            gains = ep.get("bgm_gain_db") or {}
+            BGM_GAINS.clear()
             for r in BGM_ROLES:
-                print(f"    {r:6}: {sources[r]}")
+                BGM_GAINS[paths[r]] = float(gains.get(r, 0))
+                print(f"    {r:6}: {sources[r]}" + (f"（{gains[r]:+} dB）" if gains.get(r) else ""))
             return paths
         for r, p in paths.items():
             if not p.exists():
@@ -1462,7 +1467,7 @@ def compute_bgm_segments(bgm_paths: dict, scenes: list, scene_offsets: list,
 
 
 def _bgm_segment_filter(in_idx: int, start: float, end: float, is_first: bool,
-                        is_last: bool, out_label: str) -> str:
+                        is_last: bool, out_label: str, gain_db: float = 0.0) -> str:
     """1BGMセグメント分のフィルター文字列を返す（ループ・トリム・音量・フェード・遅延）。"""
     seg_dur = end - start
     fade_in = BGM_FADE_IN if is_first else BGM_CROSSFADE
@@ -1472,7 +1477,7 @@ def _bgm_segment_filter(in_idx: int, start: float, end: float, is_first: bool,
     return (
         f"[{in_idx}:a]aloop=loop=-1:size=2000000000,"
         f"atrim=duration={seg_dur:.3f},"
-        f"volume={BGM_VOLUME},"
+        f"volume={BGM_VOLUME * 10 ** (gain_db / 20):.5g},"
         f"afade=t=in:st=0:d={fade_in},"
         f"afade=t=out:st={fade_out_start:.3f}:d={fade_out},"
         f"adelay={delay_ms}:all=1[{out_label}]"
@@ -1532,7 +1537,7 @@ def build_audio_track(scenes: list, audio_dir: Path, total_video_dur: float,
         narr_filters.append(
             _bgm_segment_filter(n_narr + si, start, end,
                                 is_first=(si == 0), is_last=(si == n_bgm - 1),
-                                out_label=lbl)
+                                out_label=lbl, gain_db=BGM_GAINS.get(bgm_path, 0.0))
         )
         bgm_labels.append(f"[{lbl}]")
 
