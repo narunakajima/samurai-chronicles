@@ -977,3 +977,4 @@
 {"ts": "2026-12-28T13:00:51+09:00", "kind": "call", "agent": "sc-writer", "session": "0375b661-f36c-400d-bbba-690449dba7a3"}
 {"ts": "2026-12-28T13:01:32+09:00", "kind": "work", "agent": "sc-writer", "episode": "ep142", "step": "2A", "result": "ok", "retries": 0, "note": ""}
 {"ts": "2026-12-28T13:01:32+09:00", "kind": "applied", "agent": "sc-writer", "episode": "ep142", "ids": ["SC2611-01", "SC2612-01"], "skipped": [], "reason": ""}
+{"ts": "2026-12-28T13:02:55+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep142", "step": "openverse", "result": "ok", "retries": 0, "note": "3役割とも0件。多くが『Commons のファイルURLと Openverse の url が一致しない』で不合格"}
