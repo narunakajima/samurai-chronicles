@@ -979,3 +979,12 @@
 {"ts": "2026-12-28T13:01:32+09:00", "kind": "applied", "agent": "sc-writer", "episode": "ep142", "ids": ["SC2611-01", "SC2612-01"], "skipped": [], "reason": ""}
 {"ts": "2026-12-28T13:02:55+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep142", "step": "openverse", "result": "ok", "retries": 0, "note": "3役割とも0件。多くが『Commons のファイルURLと Openverse の url が一致しない』で不合格"}
 {"ts": "2026-12-28T13:03:30+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep142", "step": "openverse", "result": "ok", "retries": 0, "note": "訂正: URL照合の不具合（Commons の url に ?utm が付く）を直して再検索。intro=Crisis（Kevin MacLeod, CC BY 3.0）採用・QA合格。main/outro は Suno AI 製の曲で、クレジットに AI が入るため不採用"}
+{"ts": "2026-12-28T13:09:22+09:00", "kind": "call", "agent": "sc-historian", "session": "0375b661-f36c-400d-bbba-690449dba7a3"}
+{"ts": "2026-12-28T13:09:52+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep142", "step": "3A", "result": "ok", "retries": 0, "note": "❌3シーン（S05・S14・S16）＋説明欄を修正、⚠️9件対応、image_era=meiji を追加"}
+{"ts": "2026-12-28T13:09:53+09:00", "kind": "applied", "agent": "sc-historian", "episode": "ep142", "ids": ["SC2612-02", "SC2612-03"], "skipped": [], "reason": ""}
+{"ts": "2026-12-28T13:10:18+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep142", "source": "qa", "severity": "major", "text": "3A ❌ S05: 1867年春の謁見の時点では中尉なのに a foreign captain と書いた。出来事の時点の階級を確かめる"}
+{"ts": "2026-12-28T13:10:18+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep142", "source": "qa", "severity": "major", "text": "3A ❌ S14・S16: staff・others と書き、誰が去り誰が残ったかをぼかした（去ったのはフランス人、日本兵は残った）"}
+{"ts": "2026-12-28T13:10:18+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep142", "source": "qa", "severity": "minor", "text": "3A ⚠️ S17: 公使の言葉を accuses him of desertion と原文より強く書いた。引用原文の強さに合わせる"}
+{"ts": "2026-12-28T13:10:18+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep142", "source": "qa", "severity": "minor", "text": "3A ⚠️ S04: 砲兵教官なのに小銃の持ち方を直す場面にした。兵科に合う動作を書く"}
+{"ts": "2026-12-28T13:10:18+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep142", "source": "qa", "severity": "minor", "text": "3A: 箱館の散髪・洋装の兵が出る回なのに image_era の指定がなかった（依頼文で省略と指示したのは進行担当）"}
+{"ts": "2026-12-28T13:10:18+09:00", "kind": "feedback", "agent": "sc-coordinator", "episode": "ep142", "source": "qa", "severity": "minor", "text": "STEP 2A の依頼文で『image_era は省略（Bakumatsu）』と指示したが、箱館の散髪・洋装の兵には meiji が要ると 3A で判明。同じ箱館・戊辰の過去回（ep132）の設定を先に見るべきだった"}
