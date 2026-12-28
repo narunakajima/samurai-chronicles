@@ -1014,3 +1014,5 @@
 {"ts": "2026-12-28T16:35:52+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep142", "step": "学習版3.6", "result": "ok", "retries": 0, "note": "サムネイル・ショート42秒を確認"}
 {"ts": "2026-12-28T17:03:31+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep142", "step": "学習版3.5", "result": "ok", "retries": 0, "note": "動画56分42秒。36か所のコマと音量を確認"}
 {"ts": "2026-12-28T17:03:31+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep142", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05: 学習版の確認待ち。approval-watch 開始17:03 PID 82437 （re=1798445002.172939）"}
+{"ts": "2026-12-28T17:08:42+09:00", "kind": "applied", "agent": "sc-coordinator", "episode": "ep142", "ids": ["SC2612-05"], "skipped": [], "reason": ""}
+{"ts": "2026-12-28T17:08:42+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep142", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05: 本編の承認は15:24:42到着、見張りの検知で取り込み（15:26に受領を投稿、遅れ約2分）。学習版の見張りは開始5分後に動作を確認（PID 82437）"}
