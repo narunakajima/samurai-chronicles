@@ -989,3 +989,6 @@
 {"ts": "2026-12-28T13:10:18+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep142", "source": "qa", "severity": "minor", "text": "3A: 箱館の散髪・洋装の兵が出る回なのに image_era の指定がなかった（依頼文で省略と指示したのは進行担当）"}
 {"ts": "2026-12-28T13:10:18+09:00", "kind": "feedback", "agent": "sc-coordinator", "episode": "ep142", "source": "qa", "severity": "minor", "text": "STEP 2A の依頼文で『image_era は省略（Bakumatsu）』と指示したが、箱館の散髪・洋装の兵には meiji が要ると 3A で判明。同じ箱館・戊辰の過去回（ep132）の設定を先に見るべきだった"}
 {"ts": "2026-12-28T13:13:55+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep142", "step": "5A", "result": "retry", "retries": 1, "note": "音声22本。書き起こし照合で S09（for the→with a）・S19（冒頭の調子、Enomoto）を録り直し、解消"}
+{"ts": "2026-12-28T13:15:52+09:00", "kind": "call", "agent": "sc-historian", "session": "0375b661-f36c-400d-bbba-690449dba7a3"}
+{"ts": "2026-12-28T13:16:03+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep142", "step": "5-0", "result": "ok", "retries": 0, "note": "写真を根拠に3段階の風体を決定。和装は出典不明で不採用"}
+{"ts": "2026-12-28T13:16:03+09:00", "kind": "applied", "agent": "sc-historian", "episode": "ep142", "ids": [], "skipped": ["SC2612-02", "SC2612-03"], "reason": "3A の確認書が対象。5-0 では使う場面なし"}
