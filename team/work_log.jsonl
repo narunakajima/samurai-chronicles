@@ -1005,3 +1005,6 @@
 {"ts": "2026-12-28T14:50:09+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep142", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05: 完成動画の確認待ち。approval-watch 開始14:50 PID 38760 （re=1798437000.157259）"}
 {"ts": "2026-12-28T14:56:31+09:00", "kind": "feedback", "agent": "sc-coordinator", "episode": "ep142", "source": "user", "severity": "minor", "text": "（Muse 経由の連絡 1798437263.196429）完成動画の確認では、サムネイルのDriveリンクも毎回必ず並べてください（本人の再確認の指示）"}
 {"ts": "2026-12-28T15:26:37+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep142", "step": "approval", "result": "ok", "retries": 0, "note": "本編の完成動画 OK（Muse経由 1798439082.314029、15:24）。upload=yes なし。/sc-learn を起動"}
+{"ts": "2026-12-28T15:30:49+09:00", "kind": "call", "agent": "sc-learn-writer", "session": "0375b661-f36c-400d-bbba-690449dba7a3"}
+{"ts": "2026-12-28T15:31:25+09:00", "kind": "work", "agent": "sc-learn-writer", "episode": "ep142", "step": "1", "result": "ok", "retries": 0, "note": "導入240字、読み点検済み、自己チェック全項目合格"}
+{"ts": "2026-12-28T15:31:25+09:00", "kind": "applied", "agent": "sc-learn-writer", "episode": "ep142", "ids": ["SC2612-08", "SC2612-09"], "skipped": [], "reason": ""}
