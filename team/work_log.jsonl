@@ -1021,3 +1021,8 @@
 {"ts": "2026-12-28T18:33:23+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep142", "step": "shared_context", "result": "ok", "retries": 0, "note": "D-2612-01 の試行記録: STEP 0 と upload 前に読んだ。有効な項目は D-2612-01 だけで、防げた判断待ち・手戻りはなし（読んだが使わなかった回）"}
 {"ts": "2026-12-28T18:33:23+09:00", "kind": "applied", "agent": "sc-coordinator", "episode": "ep142", "ids": ["SC2612-06"], "skipped": [], "reason": ""}
 {"ts": "2026-12-28T18:33:32+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep142", "step": "進行", "result": "retry", "retries": 0, "note": "STEP 6 を1回作り直し（頭切れ・Shorts のアポストロフィ・終盤BGMの音量）、学習版の音声を1回組み直し（ブリュネの発音11本）、本編の確認投稿にサムネイルのリンクが抜けユーザー指摘1件。担当の呼び出し9回＝記録9件。audit ⚠0"}
+{"ts": "2026-12-30T08:54:32+09:00", "kind": "applied", "agent": "sc-planner", "episode": "ep143", "ids": [], "skipped": ["SC2611-04"], "reason": "STEP 1 の候補補充が対象。今回は問いゲートのみで補充なし（英語圏の根拠と、その名前で来る人の期待は②に参考として記載）"}
+{"ts": "2026-12-30T08:54:54+09:00", "kind": "call", "agent": "sc-planner", "session": "e2461562-25f9-44e5-9f66-c195980f3c0c"}
+{"ts": "2026-12-30T08:55:03+09:00", "kind": "work", "agent": "sc-planner", "episode": "ep143", "step": "1.5", "result": "ok", "retries": 0, "note": "問い3案。推しは案A（茶釜は爆発したのか）"}
+{"ts": "2026-12-30T08:55:23+09:00", "kind": "call", "agent": "sc-community", "session": "e2461562-25f9-44e5-9f66-c195980f3c0c"}
+{"ts": "2026-12-30T08:55:36+09:00", "kind": "work", "agent": "sc-community", "episode": "ep143", "step": "1.5", "result": "ok", "retries": 0, "note": "初見判定 A>C>B"}
