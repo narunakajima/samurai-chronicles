@@ -1056,3 +1056,4 @@
 {"ts": "2026-12-30T09:42:49+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep143", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05: 冒頭動画2本 到着 09:41（main 09:41:38・shorts 09:41:26）、気づいた時刻 09:42:15。中身を確認して採用（釜の変化・髪・2人目・室内の火なし）"}
 {"ts": "2026-12-30T10:16:04+09:00", "kind": "call", "agent": "sc-manager", "session": "e2461562-25f9-44e5-9f66-c195980f3c0c"}
 {"ts": "2026-12-30T10:16:16+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep143", "step": "6", "result": "ok", "retries": 0, "note": "冒頭動画は版A（09:41着）を採用、本編の作り直しなし。版B（09:56着）は約6秒から奥にガラスの火屋のランプが写り、時代に合わず不採用。学習版は版Aの再送を待ち、組み立てまでに届かなければ冒頭動画なし。適用: なし"}
+{"ts": "2026-12-30T10:16:38+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep143", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05: 完成動画の確認待ち。approval-watch.py PID 2318、開始 2026-12-30 10:16:38、re=1798593389.303539"}
