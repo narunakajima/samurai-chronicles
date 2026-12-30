@@ -1034,3 +1034,10 @@
 {"ts": "2026-12-30T09:00:13+09:00", "kind": "call", "agent": "sc-writer", "session": "e2461562-25f9-44e5-9f66-c195980f3c0c"}
 {"ts": "2026-12-30T09:00:47+09:00", "kind": "work", "agent": "sc-writer", "episode": "ep143", "step": "2A", "result": "ok", "retries": 0, "note": "20シーン。時間帯の逆戻り（S03夜→S06午後）とS04の年齢は3Aで修正依頼"}
 {"ts": "2026-12-30T09:01:32+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep143", "step": "openverse", "result": "ok", "retries": 0, "note": "3役割を各1回検索: intro 0件・outro 0件・main 1件合格したが Suno AI 生成曲で、クレジットに AI の文言が入るため不採用。Freesound も3役割0件。ライブラリ9曲から選定（出典確認の手間は小）"}
+{"ts": "2026-12-30T09:07:19+09:00", "kind": "applied", "agent": "sc-historian", "episode": "ep143", "ids": ["SC2612-02", "SC2612-03"], "skipped": [], "reason": ""}
+{"ts": "2026-12-30T09:08:39+09:00", "kind": "call", "agent": "sc-historian", "session": "e2461562-25f9-44e5-9f66-c195980f3c0c"}
+{"ts": "2026-12-30T09:09:23+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep143", "step": "3A", "result": "ok", "retries": 0, "note": "土台OK。多聞院日記は刊本の画像で直接確認、兼見卿記は引用まで。編集長に戻す条件なし。15シーン前後を修正"}
+{"ts": "2026-12-30T09:09:23+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep143", "source": "qa", "severity": "minor", "text": "時刻が夜→夕→夜と逆戻りし、S04 の1568年の場面に1577年の年齢の外見を使い回していた"}
+{"ts": "2026-12-30T09:09:23+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep143", "source": "qa", "severity": "major", "text": "S15 は、1573年に手放した多聞山城を1576年時点の久秀の城と読める書き方だった"}
+{"ts": "2026-12-30T09:09:23+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep143", "source": "qa", "severity": "minor", "text": "S17 は三つの事件で his/he が続き、誰のことか聞き取れなかった"}
+{"ts": "2026-12-30T09:09:23+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep143", "step": "3C", "result": "ok", "retries": 0, "note": "BGM 3曲（ep071-intro / ep122-main / ep083-outro）。最終音声確認 GO"}
