@@ -138,7 +138,8 @@ def cmd_thumb(ep_id: str):
     # thumb_flip: 主役が画像の左寄りでコピーに隠れるとき、左右反転して右寄りにする（画に文字がない前提。既定はオフ）
     if promo.get("thumb_flip"):
         src, ax = src.transpose(Image.FLIP_LEFT_RIGHT), 1 - ax
-    bg = cover(src, TW, TH, anchor=(ax, ay), place=(0.60, 0.45), zoom=1.15)
+    # thumb_place_x: 主役の横位置（既定 0.60）。コピーが顔にかかる回だけ、台本の promo で少し右へずらす（ep143）
+    bg = cover(src, TW, TH, anchor=(ax, ay), place=(promo.get("thumb_place_x", 0.60), 0.45), zoom=1.15)
 
     # 左側を暗くして、文字を読みやすくする（右側の Tokio と主役の画像は残す）
     grad = Image.new("L", (TW, 1))
