@@ -1066,3 +1066,6 @@
 {"ts": "2026-12-30T10:52:17+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep143", "step": "6", "result": "retry", "retries": 0, "note": "冒頭動画の差し替えで本編を作り直し（最初の版で完成→端を切った版は途中で停止→第3版で完成 10:51）。video_sha=7daa0feef3cd4a26"}
 {"ts": "2026-12-30T10:52:17+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep143", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05: 完成動画の確認待ち（再依頼）。approval-watch.py PID 14554、開始 2026-12-30 10:52:17、re=1798595523.390439"}
 {"ts": "2026-12-30T11:37:30+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep143", "step": "6", "result": "ok", "retries": 0, "note": "本編・Shorts: Muse経由でユーザーOK（1798598159.322609、11:35:59着・11:37に取り込み）。upload=yes なし → 学習版へ"}
+{"ts": "2026-12-30T11:41:29+09:00", "kind": "call", "agent": "sc-learn-writer", "session": "e2461562-25f9-44e5-9f66-c195980f3c0c"}
+{"ts": "2026-12-30T11:41:47+09:00", "kind": "applied", "agent": "sc-learn-writer", "episode": "ep143", "ids": ["SC2612-08", "SC2612-09"], "skipped": [], "reason": ""}
+{"ts": "2026-12-30T11:41:47+09:00", "kind": "work", "agent": "sc-learn-writer", "episode": "ep143", "step": "1", "result": "ok", "retries": 0, "note": "導入234字、読み点検済み。適用: SC2612-08, SC2612-09"}
