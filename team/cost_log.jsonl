@@ -7089,3 +7089,6 @@
 {"ts": "2026-12-30T12:05:07+09:00", "model": "gemini-3.8-flash", "in_tokens": 468, "out_tokens": 10, "usd": 0.000388, "estimated": false, "episode": "", "step": "learn_audio_check", "script": "build_promo.py", "note": ""}
 {"ts": "2026-12-30T12:05:11+09:00", "model": "gemini-3.8-flash-tts", "in_tokens": 35, "out_tokens": 254, "usd": 0.002303, "estimated": false, "episode": "", "step": "learn_tts", "script": "build_promo.py", "note": ""}
 {"ts": "2026-12-30T12:05:15+09:00", "model": "gemini-3.8-flash", "in_tokens": 395, "out_tokens": 21, "usd": 0.000375, "estimated": false, "episode": "", "step": "learn_audio_check", "script": "build_promo.py", "note": ""}
+{"ts": "2026-12-30T12:47:50+09:00", "model": "gemini-3.8-flash", "in_tokens": 63, "out_tokens": 4, "usd": 6.2e-05, "estimated": false, "episode": "", "step": "learn_audio_check", "script": "au.py", "note": ""}
+{"ts": "2026-12-30T12:47:53+09:00", "model": "gemini-3.8-flash", "in_tokens": 72, "out_tokens": 5, "usd": 7.3e-05, "estimated": false, "episode": "", "step": "learn_audio_check", "script": "au.py", "note": ""}
+{"ts": "2026-12-30T12:47:56+09:00", "model": "gemini-3.8-flash", "in_tokens": 48, "out_tokens": 2, "usd": 4.4e-05, "estimated": false, "episode": "", "step": "learn_audio_check", "script": "au.py", "note": ""}
