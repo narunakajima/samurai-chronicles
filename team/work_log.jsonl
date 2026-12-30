@@ -1076,3 +1076,9 @@
 {"ts": "2026-12-30T12:57:08+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep143", "step": "wait", "result": "ok", "retries": 0, "note": "学習版の確認待ち。approval-watch（re=1798603019.261209）PID 53252、開始 12:57"}
 {"ts": "2026-12-30T13:01:20+09:00", "kind": "applied", "agent": "sc-art-director", "episode": "ep143", "ids": ["SC2612-04"], "skipped": [], "reason": ""}
 {"ts": "2026-12-30T13:01:20+09:00", "kind": "applied", "agent": "sc-coordinator", "episode": "ep143", "ids": ["SC2612-05"], "skipped": [], "reason": ""}
+{"ts": "2026-12-30T15:50:42+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep143", "step": "3.6", "result": "ok", "retries": 0, "note": "本編の未返信3件はep141でソフィーが見送り判定済みの同じ3件（ヘイト1・AI批判1・政治的な皮肉1）。新着0件・学習版0件のため担当の呼び出しなし"}
+{"ts": "2026-12-30T15:53:26+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep143", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05: 学習版の承認 15:46:34 着、15:48:23 に取り込み（upload=yes、video_sha 一致）"}
+{"ts": "2026-12-30T15:53:26+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep143", "step": "3.7", "result": "ok", "retries": 0, "note": "学習版を 2027-01-07 07:00 JST に公開予約。本編 T4TYBiP4sk8 / ショート LB5_oibVRI0"}
+{"ts": "2026-12-30T15:53:26+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep143", "step": "shared_context", "result": "ok", "retries": 0, "note": "D-2612-01 の試行記録: STEP 0 と upload 前に読んだ。有効な項目は D-2612-01 だけで、防げた判断待ち・手戻りはなし（読んだが使わなかった回）"}
+{"ts": "2026-12-30T15:53:26+09:00", "kind": "applied", "agent": "sc-coordinator", "episode": "ep143", "ids": ["SC2612-06"], "skipped": [], "reason": ""}
+{"ts": "2026-12-30T15:53:26+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep143", "step": "進行", "result": "retry", "retries": 0, "note": "やり直し: 冒頭動画の最初の版で障子が不自然に開閉（ユーザー指摘）→第3版で本編を作り直し。学習版は読み4か所とショートの見出しを直して作り直し。担当の呼び出し13回＝記録13件。audit ⚠0"}
