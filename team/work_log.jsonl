@@ -1045,3 +1045,4 @@
 {"ts": "2026-12-30T09:14:23+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep143", "step": "5-0", "result": "ok", "retries": 0, "note": "1577年は全剃髪＋灰色の髭（1568年のS04は月代＋髷）。視聴者イメージと食い違うため編集長に判断依頼"}
 {"ts": "2026-12-30T09:14:59+09:00", "kind": "call", "agent": "sc-manager", "session": "e2461562-25f9-44e5-9f66-c195980f3c0c"}
 {"ts": "2026-12-30T09:15:20+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep143", "step": "5-0", "result": "ok", "retries": 0, "note": "髪型の判断: 案3（剃髪の上に焦げ茶の布の頭巾＋灰色の髭）。頭巾は演出上の選択。S01 が2回で安定しなければ全剃髪に戻してよい"}
+{"ts": "2026-12-30T09:21:50+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep143", "source": "qa", "severity": "minor", "text": "image_prompt の道具・城の時代指定が足りず、S09 が西洋風の燭台、S06 が近代の小銃、S02 が姫路城のような白い大天守になり作り直した"}
