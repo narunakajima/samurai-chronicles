@@ -1046,3 +1046,9 @@
 {"ts": "2026-12-30T09:14:59+09:00", "kind": "call", "agent": "sc-manager", "session": "e2461562-25f9-44e5-9f66-c195980f3c0c"}
 {"ts": "2026-12-30T09:15:20+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep143", "step": "5-0", "result": "ok", "retries": 0, "note": "髪型の判断: 案3（剃髪の上に焦げ茶の布の頭巾＋灰色の髭）。頭巾は演出上の選択。S01 が2回で安定しなければ全剃髪に戻してよい"}
 {"ts": "2026-12-30T09:21:50+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep143", "source": "qa", "severity": "minor", "text": "image_prompt の道具・城の時代指定が足りず、S09 が西洋風の燭台、S06 が近代の小銃、S02 が姫路城のような白い大天守になり作り直した"}
+{"ts": "2026-12-30T09:34:23+09:00", "kind": "call", "agent": "sc-art-director", "session": "e2461562-25f9-44e5-9f66-c195980f3c0c"}
+{"ts": "2026-12-30T09:34:38+09:00", "kind": "work", "agent": "sc-art-director", "episode": "ep143", "step": "5C", "result": "ok", "retries": 0, "note": "CRITICAL 6件（S14・S15 の髪、S08 の城、Shorts S13 の二重の城、S18 の横顔は修正。S06 の銃床は2回で直らず引き継ぎ）。SC2612-04 適用: 全29枚の画調判定表を作成"}
+{"ts": "2026-12-30T09:34:53+09:00", "kind": "feedback", "agent": "sc-art-director", "episode": "ep143", "source": "qa", "severity": "minor", "text": "S06 の兵の銃に近代的な銃床（指定では short curved grip と書いていたが再生成4回とも直らず）。進行担当が下部を切り落として画面外に出した。S14・S15 は頭巾の下に髪が残り再生成"}
+{"ts": "2026-12-30T09:36:02+09:00", "kind": "call", "agent": "sc-manager", "session": "e2461562-25f9-44e5-9f66-c195980f3c0c"}
+{"ts": "2026-12-30T09:36:38+09:00", "kind": "feedback", "agent": "sc-art-director", "episode": "ep143", "source": "qa", "severity": "minor", "text": "S17 の大仏が立像に見える（image_prompt は seated、東大寺の大仏は坐像）。5C の報告で指摘がなく、編集長の統合確認で見つかった。シーン内の像・建物の形も、プロンプトと史実に照らして1行で判定する"}
+{"ts": "2026-12-30T09:36:38+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep143", "step": "5C", "result": "ok", "retries": 0, "note": "統合確認: 条件付き進行可。サムネイル・BGM 可。S17（大仏が立像に見える）を像なしで再生成。S06 は切り落とし版を採用。冒頭動画プロンプト2本は、暗転を弱め、室内の煙と火の粉を削除。SC2611-07 適用"}
