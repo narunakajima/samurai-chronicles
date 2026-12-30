@@ -1033,3 +1033,4 @@
 {"ts": "2026-12-30T08:59:51+09:00", "kind": "applied", "agent": "sc-writer", "episode": "ep143", "ids": ["SC2611-01", "SC2612-01"], "skipped": [], "reason": ""}
 {"ts": "2026-12-30T09:00:13+09:00", "kind": "call", "agent": "sc-writer", "session": "e2461562-25f9-44e5-9f66-c195980f3c0c"}
 {"ts": "2026-12-30T09:00:47+09:00", "kind": "work", "agent": "sc-writer", "episode": "ep143", "step": "2A", "result": "ok", "retries": 0, "note": "20シーン。時間帯の逆戻り（S03夜→S06午後）とS04の年齢は3Aで修正依頼"}
+{"ts": "2026-12-30T09:01:32+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep143", "step": "openverse", "result": "ok", "retries": 0, "note": "3役割を各1回検索: intro 0件・outro 0件・main 1件合格したが Suno AI 生成曲で、クレジットに AI の文言が入るため不採用。Freesound も3役割0件。ライブラリ9曲から選定（出典確認の手間は小）"}
