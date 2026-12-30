@@ -1069,3 +1069,5 @@
 {"ts": "2026-12-30T11:41:29+09:00", "kind": "call", "agent": "sc-learn-writer", "session": "e2461562-25f9-44e5-9f66-c195980f3c0c"}
 {"ts": "2026-12-30T11:41:47+09:00", "kind": "applied", "agent": "sc-learn-writer", "episode": "ep143", "ids": ["SC2612-08", "SC2612-09"], "skipped": [], "reason": ""}
 {"ts": "2026-12-30T11:41:47+09:00", "kind": "work", "agent": "sc-learn-writer", "episode": "ep143", "step": "1", "result": "ok", "retries": 0, "note": "導入234字、読み点検済み。適用: SC2612-08, SC2612-09"}
+{"ts": "2026-12-30T12:01:12+09:00", "kind": "feedback", "agent": "sc-learn-writer", "episode": "ep143", "source": "qa", "severity": "minor", "text": "音声の聞き直しで台本を直す4か所: S05 cue「シーン5」→しーんふぁいぶ、S06 cue「中の人々とでは」→「と」が脱落（3回作っても残る）、S17 ワンポイント「〜の罪で」→なんなんのつみで、S20 ワンポイント「ウッド・ユーは」→うっちゅうわ・「〜しますか」の〜が脱落"}
+{"ts": "2026-12-30T12:01:41+09:00", "kind": "call", "agent": "sc-learn-writer", "session": "e2461562-25f9-44e5-9f66-c195980f3c0c"}
