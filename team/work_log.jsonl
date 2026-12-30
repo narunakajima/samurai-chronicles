@@ -1057,3 +1057,8 @@
 {"ts": "2026-12-30T10:16:04+09:00", "kind": "call", "agent": "sc-manager", "session": "e2461562-25f9-44e5-9f66-c195980f3c0c"}
 {"ts": "2026-12-30T10:16:16+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep143", "step": "6", "result": "ok", "retries": 0, "note": "冒頭動画は版A（09:41着）を採用、本編の作り直しなし。版B（09:56着）は約6秒から奥にガラスの火屋のランプが写り、時代に合わず不採用。学習版は版Aの再送を待ち、組み立てまでに届かなければ冒頭動画なし。適用: なし"}
 {"ts": "2026-12-30T10:16:38+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep143", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05: 完成動画の確認待ち。approval-watch.py PID 2318、開始 2026-12-30 10:16:38、re=1798593389.303539"}
+{"ts": "2026-12-30T10:20:51+09:00", "kind": "feedback", "agent": "sc-coordinator", "episode": "ep143", "source": "user", "severity": "major", "text": "本編用の冒頭動画の最初の版で「障子が不自然に開閉している」（Muse経由の連絡 1798593424.139859）。進行担当は到着時のコマ確認で採用し、STEP 6 を始めたため本編を作り直した"}
+{"ts": "2026-12-30T10:20:51+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep143", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05: 完成動画の確認待ちは、Museの連絡（10:17:04着、10:19:37に気づく）で取り下げ。連絡待ちの見張りを --since 1798593424.139859 で張り直し"}
+{"ts": "2026-12-30T10:21:07+09:00", "kind": "call", "agent": "sc-manager", "session": "e2461562-25f9-44e5-9f66-c195980f3c0c"}
+{"ts": "2026-12-30T10:21:42+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep143", "step": "6", "result": "retry", "retries": 0, "note": "冒頭動画: 前回の版A採用を取り消し、ユーザーがOKを出した版Bの端を切った版（ガラスのランプを画面外へ）で進行可。学習版も同じ版。適用: SC2611-07（防げた工程は冒頭動画の到着時の確認）"}
+{"ts": "2026-12-30T10:21:42+09:00", "kind": "feedback", "agent": "sc-manager", "episode": "ep143", "source": "user", "severity": "minor", "text": "冒頭動画の版Aで、障子が不自然に開閉していた（ユーザーの指摘。Muse 経由）。編集長は突風の動きとして許容と判定した。指示文に無い物の動きは、許容にせず指摘する"}
