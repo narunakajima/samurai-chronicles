@@ -1062,3 +1062,4 @@
 {"ts": "2026-12-30T10:21:07+09:00", "kind": "call", "agent": "sc-manager", "session": "e2461562-25f9-44e5-9f66-c195980f3c0c"}
 {"ts": "2026-12-30T10:21:42+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep143", "step": "6", "result": "retry", "retries": 0, "note": "冒頭動画: 前回の版A採用を取り消し、ユーザーがOKを出した版Bの端を切った版（ガラスのランプを画面外へ）で進行可。学習版も同じ版。適用: SC2611-07（防げた工程は冒頭動画の到着時の確認）"}
 {"ts": "2026-12-30T10:21:42+09:00", "kind": "feedback", "agent": "sc-manager", "episode": "ep143", "source": "user", "severity": "minor", "text": "冒頭動画の版Aで、障子が不自然に開閉していた（ユーザーの指摘。Muse 経由）。編集長は突風の動きとして許容と判定した。指示文に無い物の動きは、許容にせず指摘する"}
+{"ts": "2026-12-30T10:23:47+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep143", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05: 冒頭動画の第3版 10:22着、10:23:12に気づく。連絡待ちの見張りを --since 1798593774.022539 で張り直し（10:23:47）"}
