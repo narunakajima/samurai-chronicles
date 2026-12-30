@@ -310,5 +310,16 @@
   "opening_video": {
     "main": "ep143_opening_main.mp4",
     "shorts": "ep143_opening_shorts.mp4"
+  },
+  "scheduled_at": "2027-01-07 03:00",
+  "youtube_url": "https://youtu.be/5xXq9I-uplA",
+  "shorts_url": "https://youtu.be/ZEGKwuZKzOQ",
+  "related_links": {
+    "channel": "SC",
+    "main_id": "5xXq9I-uplA",
+    "main_publish_at": "2027-01-07 03:00",
+    "short_id": "ZEGKwuZKzOQ",
+    "short_publish_at": "2027-01-07 03:00",
+    "attach_main_id_to_short": "5xXq9I-uplA"
   }
 }
