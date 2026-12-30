@@ -1523,11 +1523,12 @@
     },
     {
       "episode_id": "ep143",
-      "status": "pending",
+      "status": "in_production",
       "title": "Did He Really Blow Himself Up With a Tea Kettle? Matsunaga Hisahide, 1577",
       "era": "Sengoku",
       "priority": "B",
       "person": "matsunaga_hisahide",
+      "question": "Did Matsunaga Hisahide really blow himself up with his tea kettle? If not, where did the bomb come from?",
       "angle": "death",
       "notes": "主役では未登場（ep119 本多正信に『仕えたと伝わる主君』として1文のみ）。信長が欲しがった名物の茶釜『平蜘蛛』を渡さず、信貴山城で死んだ1577年の最期が軸。有名な『茶釜に火薬を詰めて爆死』は後世に作られた話とされるため、自害・釜を砕いた・爆死の各説を、いつの記録に現れるかで並べて検証する。あわせて『三つの悪事』（主家の三好氏を害した・将軍足利義輝を殺した・東大寺大仏殿を焼いた）を一つずつ見直し、悪人像のどこまでが本人の行いかを示す。1565年の将軍襲撃への本人の関与と、1567年の大仏殿焼失が故意か戦火かは、エドワードが確度を確かめてから断定の強さを決める（英語版Wikipediaは久秀の関与・1566年としており、そのまま使わない）。ep060（千利休）は茶と権力で近いが、別人物・別事件。ep106（信長の遺体の謎）と同じ『死の謎』型なので、タイトルの型が似すぎないよう問いゲートで調整。自害の場面は直接描かない。英語圏の根拠: 英語版Wikipedia単独記事「Matsunaga Hisahide」「Siege of Shigisan」、Nioh / Nioh 2（ボス）・Samurai Warriors（茶釜で爆死する描写）・Fate/Grand Order に登場。この名前で来る人の期待: 爆死が本当かどうかの答え。冒頭で問い、結論は必ず出す。 → 2026-12-14: 編集長の採用条件: 爆死説への答えを本編の中で必ず言い切り、サムネイルに自害や人物の爆発を描かず、ep106 と違う題名の型にする。（補充提案はヘンリー、採用は編集長マーカス。2026-11-23ルール）",
       "last_updated": "2026-12-14"
