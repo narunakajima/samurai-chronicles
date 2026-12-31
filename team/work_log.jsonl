@@ -1103,3 +1103,4 @@
 {"ts": "2026-12-31T09:50:53+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep144", "step": "5-0", "result": "ok", "retries": 0, "note": "北斎は全年代で剃髪、お栄は四角い顎。S03(1817年)の髷は編集長に判断を依頼"}
 {"ts": "2026-12-31T09:51:38+09:00", "kind": "call", "agent": "sc-manager", "session": "7209ad37-b8be-4c5c-9c75-c3de6bc718f9"}
 {"ts": "2026-12-31T09:51:58+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep144", "step": "5-0", "result": "ok", "retries": 0, "note": "S03(1817年)は北斎の頭が写らない構図にする判断（目撃記録の図は髷、回は剃髪で統一のため）"}
+{"ts": "2026-12-31T10:00:24+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep144", "step": "5B", "result": "ok", "retries": 0, "note": "本編20枚。S11を1回作り直して基準に確定（年齢・障子）。自動QA全件OK。S06の黒帯を切り取り。サムネイルは副題がTokioに重なったため位置を移動"}
