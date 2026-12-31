@@ -1097,3 +1097,4 @@
 {"ts": "2026-12-31T09:38:44+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep144", "step": "3C", "result": "ok", "retries": 0, "note": "Freesound 3クエリ0件→再試行せずライブラリ9曲をQA。intro=ep089-BGM-intro main=ep101-BGM-main outro=ep087-BGM-outro"}
 {"ts": "2026-12-31T09:43:50+09:00", "kind": "applied", "agent": "sc-historian", "episode": "ep144", "ids": ["SC2612-02", "SC2612-03"], "skipped": [], "reason": ""}
 {"ts": "2026-12-31T09:44:20+09:00", "kind": "call", "agent": "sc-historian", "session": "7209ad37-b8be-4c5c-9c75-c3de6bc718f9"}
+{"ts": "2026-12-31T09:44:42+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep144", "step": "3A", "result": "ok", "retries": 0, "note": "❌0、⚠️要修正6件を反映。手紙・跋文は原本画像で確認。TTS開始可"}
