@@ -318,5 +318,16 @@
   "opening_video": {
     "main": "ep144_opening_main.mp4",
     "shorts": "ep144_opening_shorts.mp4"
+  },
+  "scheduled_at": "2027-01-09 03:00",
+  "youtube_url": "https://youtu.be/GZxvFVkX4mw",
+  "shorts_url": "https://youtu.be/Bi4xj1fgpcw",
+  "related_links": {
+    "channel": "SC",
+    "main_id": "GZxvFVkX4mw",
+    "main_publish_at": "2027-01-09 03:00",
+    "short_id": "Bi4xj1fgpcw",
+    "short_publish_at": "2027-01-09 03:00",
+    "attach_main_id_to_short": "GZxvFVkX4mw"
   }
 }

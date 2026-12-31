@@ -1496,5 +1496,25 @@
         "video_id": "5xXq9I-uplA"
       }
     ]
+  },
+  "hokusai": {
+    "display_name": "Hokusai",
+    "playlist_id": null,
+    "episodes": [
+      {
+        "episode_id": "ep144",
+        "video_id": "GZxvFVkX4mw"
+      }
+    ]
+  },
+  "oei": {
+    "display_name": "Oei",
+    "playlist_id": null,
+    "episodes": [
+      {
+        "episode_id": "ep144",
+        "video_id": "GZxvFVkX4mw"
+      }
+    ]
   }
 }
