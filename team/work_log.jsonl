@@ -1115,3 +1115,4 @@
 {"ts": "2026-12-31T10:16:04+09:00", "kind": "applied", "agent": "sc-manager", "episode": "ep144", "ids": [], "skipped": ["SC2611-07", "SC2612-07"], "reason": "SC2611-07は作り直し・差し戻しがないため。SC2612-07は問いゲート専用でSTEP 1.5で適用済み"}
 {"ts": "2026-12-31T10:18:10+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep144", "step": "wait", "result": "ok", "retries": 0, "note": "冒頭動画待ち。見張り: sc_wait_opening.py PID 62802、approval-watch 連絡待ち PID 62803、開始 10:18。5分後に ps で確認する（SC2612-05）"}
 {"ts": "2026-12-31T10:18:10+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep144", "step": "5D", "result": "ok", "retries": 0, "note": "zoom_anchor 12枚を判定、Tokioシーンの空き4枚とS13を手で補完。左右の重なりなし"}
+{"ts": "2026-12-31T10:24:04+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep144", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05: 冒頭動画 10:23:08 着、10:23:38 に取り込み。見張りは5分後も稼働を確認"}
