@@ -2,7 +2,7 @@
   "episode_id": "ep144",
   "episode_title": "Broke at 70, Then He Drew the Great Wave. It Wasn't His First: Hokusai",
   "youtube_title": "Broke at 70, Then He Drew the Great Wave. It Wasn't His First: Hokusai",
-  "youtube_description": "In early 1830, Hokusai is about seventy and writes that he has no money and no clothes. Soon he will draw the Great Wave, and it is not the first time he has put small boats under a giant sea. If you were him, would you keep drawing, or put down the brush?\n\n📰 Your reporter: Tokio Kamiya, a former Tokyo foreign correspondent. His grandfather's brass pocket watch carries him to one day of Japan's past at a time. He can watch and he can speak, but he can never change what happens. This time he files from Edo, 1830.\n\nDates are given in the Western calendar unless stated otherwise.\n\n🎌 Subscribe for new episodes 3 times a week:\nhttps://www.youtube.com/@Samurai-Chronicles-JP\n\n🌐 Official site: https://samurai-chronicles.com\n\n🇯🇵 A Japanese perspective on Japanese history — created by a Japanese history enthusiast.\n\n📚 References:\n1. Iijima Kyoshin, Katsushika Hokusai den (1893; Iwanami Bunko, ed. Suzuki Juzo)\n2. Nagata Seiji, Katsushika Hokusai (Yoshikawa Kobunkan, 2000)\n3. Timothy Clark (ed.), Hokusai: Beyond the Great Wave (British Museum / Thames & Hudson, 2017)\n4. Roger Keyes, \"Dating Hokusai Prints of the 1830s\" (Ritsumeikan ARC)\n5. Primary sources: Hokusai's letter to Hanabusa Heikichi, first month of 1830 (printed in Iijima); afterword to One Hundred Views of Mount Fuji, vol. 1 (1834); Nishimuraya Yohachi's advertisement (1831); Masaki no Katsura (c. 1854)\n\n#Hokusai #GreatWave #UkiyoE #Edo #JapaneseHistory #SamuraiChronicles",
+  "youtube_description": "In early 1830, Hokusai is about seventy and writes that he has no money and no clothes. Soon he will draw the Great Wave, and it is not the first time he has put small boats under a giant sea. If you were him, would you keep drawing, or put down the brush?\n\n📰 Your reporter: Tokio Kamiya, a former Tokyo foreign correspondent. His grandfather's brass pocket watch carries him to one day of Japan's past at a time. He can watch and he can speak, but he can never change what happens. This time he files from Edo, 1830.\n\nDates are given in the Western calendar unless stated otherwise.\n\n🎌 Subscribe for new episodes 3 times a week:\nhttps://www.youtube.com/@Samurai-Chronicles-JP\n\n🌐 Official site: https://samurai-chronicles.com\n\n🇯🇵 A Japanese perspective on Japanese history — created by a Japanese history enthusiast.\n\n📚 References:\n1. Iijima Kyoshin, Katsushika Hokusai den (1893; Iwanami Bunko, ed. Suzuki Juzo)\n2. Nagata Seiji, Katsushika Hokusai (Yoshikawa Kobunkan, 2000)\n3. Timothy Clark (ed.), Hokusai: Beyond the Great Wave (British Museum / Thames & Hudson, 2017)\n4. Roger Keyes, \"Dating Hokusai Prints of the 1830s\" (Ritsumeikan ARC)\n5. Primary sources: Hokusai's letter to Hanabusa Heikichi, first month of 1830 (printed in Iijima); afterword to One Hundred Views of Mount Fuji, vol. 1 (1834); Nishimuraya Yohachi's advertisement (1831); Masaki no Katsura (c. 1854)\n\n🎵 Music: Michael Stutz - Battle of the Galleys.wav by Michaelp800 (freesound.org) — CC BY 4.0\n\n#Hokusai #GreatWave #UkiyoE #Edo #JapaneseHistory #SamuraiChronicles",
   "youtube_tags": [
     "Hokusai",
     "Katsushika Hokusai",
@@ -56,7 +56,11 @@
       "ken_burns": "zoom_in",
       "character_ref": "hokusai",
       "tokio_expression": "neutral",
-      "tokio_place": "Edo 1830"
+      "tokio_place": "Edo 1830",
+      "zoom_anchor": {
+        "x": 0.64,
+        "y": 0.35
+      }
     },
     {
       "scene_id": 2,
@@ -67,7 +71,11 @@
       "ken_burns": "pan_right",
       "character_ref": "hokusai",
       "tokio_expression": "neutral",
-      "tokio_place": "Edo 1830"
+      "tokio_place": "Edo 1830",
+      "zoom_anchor": {
+        "x": 0.69,
+        "y": 0.49
+      }
     },
     {
       "scene_id": 3,
@@ -85,23 +93,30 @@
       "narration": "I ask myself how he reaches this point. In the summer of 1828, his wife dies. A biography written much later says that around this time he also suffers a stroke, and treats himself with a remedy of his own. I cannot check that from his doorway. What I can say is that he is a widower, close to seventy, in a trade that pays by the job. If his hand stops, the money stops. So he keeps his hand moving. I watch the brush travel, pause, and travel again.",
       "image_prompt": "Edo period Japan, early 1830, night in the same poor rented room. Close view of the old, thin, veined hands of Hokusai, a lean Edo townsman artist about seventy years old, not a samurai, with a completely shaved, smooth bare head like a monk's (no hair or stubble on the scalp, no topknot, unlike the other townsmen), bushy grey-white eyebrows, no beard, a long bony deeply lined face, large nose, small sharp eyes, wearing a coarse, faded dark indigo striped cotton kosode under a worn persimmon-brown sleeveless padded jacket, no swords, no armor, no crests, his face partly visible above, moving a fine brush across a sheet seen at a very steep angle so nothing on it can be read. Beside him on the tatami an unused woman's wooden comb and a second folded cushion, empty. Lit only by one small paper andon lantern standing on the floor, deep shadow. No glass lamp. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no seals, no signatures, no flags or banners with marks, no logos or crests, no woodblock-print artwork, no painted or printed picture of a wave. No blood, no injured or dead bodies.",
       "ken_burns": "zoom_in",
-      "character_ref": "hokusai"
+      "character_ref": "hokusai",
+      "zoom_anchor": {
+        "x": 0.6,
+        "y": 0.28
+      }
     },
     {
       "scene_id": 5,
       "type": "setup",
       "duration_seconds": 60,
       "narration": "Then there is the grandson, the child of Hokusai's eldest daughter. He is trouble. He runs up debts, and the old man is the one who pays. As recently as 1829, I learn, Hokusai is still clearing up after the young man. Money he badly needs goes elsewhere. I do not want to turn this into a noble test that makes an artist. To me it looks like plain exhaustion. And yet the picture the whole world remembers is coming soon.",
-      "image_prompt": "Edo period Japan, 1829, a grey spring afternoon at the doorway of a plain wooden house. Hokusai, a lean Edo townsman artist about sixty-nine years old, not a samurai, with a completely shaved, smooth bare head like a monk's (no hair or stubble on the scalp, no topknot, unlike the other townsmen), bushy grey-white eyebrows, no beard, a long bony deeply lined face, large nose, small sharp eyes, wearing a coarse, faded dark indigo striped cotton kosode under a worn persimmon-brown sleeveless padded jacket, no swords, no armor, no crests, holds out a small cloth bundle of coins with a tired face to a stern moneylender, an Edo townsman with sakayaki and a small topknot in a dark kimono and haori, no swords. Behind the old man, out of focus, a young man with sakayaki and a topknot looks away. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no seals, no signatures, no flags or banners with marks, no logos or crests, no woodblock-print artwork, no painted or printed picture of a wave. No blood, no injured or dead bodies.",
+      "image_prompt": "Edo period Japan, 1829, a grey spring afternoon at the doorway of a plain wooden house. Hokusai, a lean Edo townsman artist about sixty-nine years old, not a samurai, with a completely shaved, smooth bare head like a monk's (no hair or stubble on the scalp, no topknot, unlike the other townsmen), bushy grey-white eyebrows, no beard, a long bony deeply lined face, large nose, small sharp eyes, wearing a coarse, faded dark indigo striped cotton kosode under a worn persimmon-brown sleeveless padded jacket, no swords, no armor, no crests, holds out a small plain unmarked brown cloth bundle of coins with a tired face to a stern moneylender, an Edo townsman with sakayaki and a small topknot in a dark kimono and haori, no swords. The house front is plain wooden boards and a solid board door, opaque white paper shoji above solid wood panels; no glass anywhere, no transparent panes. His padded jacket has no pockets. Behind the old man, out of focus, a young man with sakayaki and a topknot looks away. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no seals, no signatures, no flags or banners with marks, no logos or crests, no woodblock-print artwork, no painted or printed picture of a wave. No blood, no injured or dead bodies.",
       "ken_burns": "pan_left",
-      "character_ref": "hokusai"
+      "character_ref": "hokusai",
+      "zoom_anchor": {
+        "multi_person": true
+      }
     },
     {
       "scene_id": 6,
       "type": "rising_action",
       "duration_seconds": 60,
       "narration": "So I look backward. In prints from the early 1800s, I find water rising like a hill. In one, a sailing boat struggles beneath a great wave. In another, the boats are driven by oars, and the men can only hang on. These are his own pictures, made when he is in his forties. The Great Wave will not be his first. Hokusai has been putting small boats under giant waves for about twenty-five years. So what does he have now that he did not have then?",
-      "image_prompt": "Edo period Japan, around 1804, a real open sea under a heavy grey sky: seen from high behind, a small Japanese coastal sailing vessel with one square cloth sail, plain unmarked, leans as it climbs a huge dark rounded ocean swell, two sailors with sakayaki and small topknots in short cotton jackets clinging to the ropes. Real water, broad and rounded, not a curling claw-shaped crest, not a side view, no mountain on the horizon. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no seals, no signatures, no flags or banners with marks, no logos or crests, no woodblock-print artwork, no painted or printed picture of a wave. No blood, no injured or dead bodies.",
+      "image_prompt": "Edo period Japan, around 1804, a real open sea under a heavy grey sky: seen from high behind, a small Edo-period Japanese coastal cargo boat (bezaisen type): a single thick mast amidships carrying one single broad square sail made of vertical cloth strips hung from one yard, a high open stern with a very large wooden rudder, heavy unpainted cedar planks, an open hold covered with straw mats, a few thick straw ropes only. No second sail, no boom, no furled sail, no shrouds, no pulleys, no rigging blocks, not a Western sailing ship. It leans as it climbs a huge dark rounded ocean swell, two sailors with sakayaki and small topknots in short cotton jackets clinging to the ropes. Real water, broad and rounded, not a curling claw-shaped crest, not a side view, no mountain on the horizon. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no seals, no signatures, no flags or banners with marks, no logos or crests, no woodblock-print artwork, no painted or printed picture of a wave. No blood, no injured or dead bodies.",
       "ken_burns": "zoom_in",
       "character_ref": null
     },
@@ -110,7 +125,7 @@
       "type": "rising_action",
       "duration_seconds": 60,
       "narration": "It is New Year, 1831, and as I walk through Edo, I keep noticing one color. It is a foreign blue, first made in Berlin, deeper and clearer than the old plant blues. A writer looking back more than twenty years later says printers begin using it in private commissions in 1829. The next year, he says, a fan dealer sells pictures by the artist Keisai Eisen, printed in nothing but this blue, and the city cannot get enough. I find one left over from summer and hold it to the light.",
-      "image_prompt": "Edo period Japan, New Year 1831, a lively shopping street with pine-and-bamboo New Year decorations in bright winter sun. In the foreground the open front of a small print and paper shop: a few round paper fans left over from last summer hang from a bamboo rail beside sheets of decorated paper, all in shades of deep Prussian blue with only soft abstract colour washes, no pictures. Nobody is fanning themselves; everyone wears padded winter clothes. Passers-by are Edo townsmen of the period, the men with sakayaki (shaved crowns) and small topknots, plain cotton kosode or short work jackets, no swords, no armor, and women in kimono with traditional Japanese hairstyles. Shop curtains plain with no marks. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no seals, no signatures, no flags or banners with marks, no logos or crests, no woodblock-print artwork, no painted or printed picture of a wave. No blood, no injured or dead bodies.",
+      "image_prompt": "Edo period Japan, New Year 1831, a lively shopping street with pine-and-bamboo New Year decorations in bright winter sun. Large in the left foreground, sharp and sunlit, the main subject: five round Japanese uchiwa hand fans left over from last summer, each a rigid flat disc of paper on thin split-bamboo ribs with one straight bamboo handle pointing down, standing upright in a row in a bamboo rack on the counter of a small fan and paper shop. Every fan is coloured only in one deep, clear Prussian blue fading softly to white paper, no other colour, no pictures; winter sunlight glows through the paper of the nearest fan. No hanging cloth, no dyed fabric, no tie-dye. Nobody is fanning themselves; everyone wears padded winter clothes. Behind the fans, in softer focus, the street. A dense downtown Edo merchant street on flat ground: continuous rows of two-storey plastered townhouses with grey ceramic tile roofs, no thatched roofs, no hills or mountains. Passers-by are Edo townsmen of the period, the men with sakayaki (shaved crowns) and small topknots, no swords, no armor, and women in kimono with traditional Japanese hairstyles. Every man has a sakayaki shaved crown with a small topknot folded forward on it, and wears an ankle-length kosode robe with a narrow sash and straw sandals: no trousers, no jeans, no modern short hair. Everything carried in the street is a plain cloth-wrapped bundle or a woven basket; no shiny, metal or bright blue objects, no hats. Shop curtains plain with no marks. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no seals, no signatures, no flags or banners with marks, no logos or crests, no woodblock-print artwork, no painted or printed picture of a wave. No blood, no injured or dead bodies.",
       "ken_burns": "pan_right",
       "character_ref": null
     },
@@ -123,14 +138,18 @@
       "ken_burns": "zoom_in",
       "character_ref": null,
       "tokio_expression": "writing",
-      "tokio_place": "Edo New Year 1831"
+      "tokio_place": "Edo New Year 1831",
+      "zoom_anchor": {
+        "x": 0.6,
+        "y": 0.45
+      }
     },
     {
       "scene_id": 9,
       "type": "rising_action",
       "duration_seconds": 60,
       "narration": "It is around 1831, and I stand in a printer's room. A carver has cut the artist's lines into blocks of cherry wood. The printer brushes color onto a block, lays a sheet on it, and rubs hard, block after block. At last he lifts the sheet, and there is the Great Wave. I think of those earlier seas. Here the blue is deep and sharp. The view sits low. A huge crest leans over the boats, and far behind stands Mount Fuji, so small the water seems able to swallow it.",
-      "image_prompt": "Edo period Japan, around 1831, a woodblock printing workshop, sunlight through open paper shoji, no window glass. A printer with sakayaki and a small topknot, sleeves tied back, kneels and lifts a freshly printed sheet from a wooden block; only the plain back of the paper faces the camera, with a faint blue show-through of no recognisable shape. Around him bowls of deep blue pigment, brushes, a round rubbing pad, the dark side edges of carved cherry-wood blocks, stacks of damp blank paper. No picture visible anywhere. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no seals, no signatures, no flags or banners with marks, no logos or crests, no woodblock-print artwork, no painted or printed picture of a wave. No blood, no injured or dead bodies.",
+      "image_prompt": "Edo period Japan, around 1831, a woodblock printing workshop, sunlight through open paper shoji, no window glass. A printer with sakayaki and a small topknot, sleeves tied back, kneels and lifts the one single freshly printed sheet from a low cherry-wood block, with only the inked dark wood beneath it and no second sheet; only the plain back of the paper faces the camera, with a faint blue show-through of no recognisable shape. Around him bowls of deep blue pigment, brushes, the dark side edges of carved cherry-wood blocks, stacks of damp blank paper. No rubbing tool, no baren and no disc-shaped tool in the frame. No curtains, no hanging scroll, bare walls. No picture visible anywhere. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no seals, no signatures, no flags or banners with marks, no logos or crests, no woodblock-print artwork, no painted or printed picture of a wave. No blood, no injured or dead bodies.",
       "ken_burns": "zoom_in",
       "character_ref": null
     },
@@ -139,11 +158,15 @@
       "type": "rising_action",
       "duration_seconds": 60,
       "narration": "I make myself look under the wave. There are people there, crouched low in long, narrow boats. By the water, an old boatman tells me what boats like these do. They race fresh fish to the markets of Edo, he says, pulled by oars as fast as arms can manage. When the sea stands up, he says, you do not argue with it. You bend your back and hold on. I find no record that this picture shows one particular day or crew. These are working men meeting the sea.",
-      "image_prompt": "Edo period Japan, around 1831, out on a real rough sea off the coast at dawn, seen from inside the stern of a long narrow Japanese rowed fishing transport boat: a row of rowers with their backs to the camera, sakayaki and small topknots, headbands, short indigo cotton jackets, bend low together over their oars as the bow cuts through spray into a dark rolling swell ahead. Baskets of fresh fish under straw mats. No mountain, no curling claw-shaped crest, no side view. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no seals, no signatures, no flags or banners with marks, no logos or crests, no woodblock-print artwork, no painted or printed picture of a wave. No blood, no injured or dead bodies.",
+      "image_prompt": "Edo period Japan, around 1831, out on a real rough sea off the coast at dawn, seen from the stern of one long, narrow, open Japanese wooden boat (oshiokuri-bune) with a single slender hull and a sharp high pointed bow far ahead: eight rowers, four along each side, all INSIDE the hull between the two outer side planks, all facing forward toward the bow so that only their backs and the backs of their heads are seen, no faces, sakayaki and small topknots, headbands, short indigo cotton jackets, bend low together over long wooden oars that reach out over the side planks into the water, as the bow cuts through spray into a dark rolling swell ahead. Baskets of fresh fish under straw mats in the middle of the boat. Nobody sits outside the hull, no outrigger, no inner second hull, not a Western rowing boat. No mountain, no curling claw-shaped crest, no side view. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no seals, no signatures, no flags or banners with marks, no logos or crests, no woodblock-print artwork, no painted or printed picture of a wave. No blood, no injured or dead bodies.",
       "ken_burns": "zoom_in",
       "character_ref": null,
       "tokio_expression": "surprised",
-      "tokio_place": "Edo 1831"
+      "tokio_place": "Edo 1831",
+      "zoom_anchor": {
+        "x": 0.52,
+        "y": 0.45
+      }
     },
     {
       "scene_id": 11,
@@ -154,16 +177,24 @@
       "ken_burns": "zoom_in",
       "character_ref": "hokusai",
       "tokio_expression": "thinking",
-      "tokio_place": "Edo 1831"
+      "tokio_place": "Edo 1831",
+      "zoom_anchor": {
+        "x": 0.55,
+        "y": 0.35
+      }
     },
     {
       "scene_id": 12,
       "type": "climax",
       "duration_seconds": 60,
       "narration": "The prints sell. The same writer who remembers the blue fans says these blue views of Fuji become an even bigger craze. Ten more are added, making forty-six. They are made to be cheap enough for ordinary people, and I like that: you do not need to be a lord to own this sea. But I do not find a rich old man at the end of it. His money troubles seem to drag on for years. The series brings back his name, not his comfort. That, again, is my reading.",
-      "image_prompt": "Edo period Japan, about 1832, a busy print shop front in afternoon light: Edo townsmen of the period, the men with sakayaki (shaved crowns) and small topknots, plain cotton kosode or short work jackets, no swords, no armor, and women in kimono with traditional Japanese hairstyles, crowd around holding loose sheets whose plain backs face the camera. Far to one side, unnoticed, Hokusai, a lean Edo townsman artist about seventy-two years old, not a samurai, with a completely shaved, smooth bare head like a monk's (no hair or stubble on the scalp, no topknot, unlike the other townsmen), bushy grey-white eyebrows, no beard, a long bony deeply lined face, large nose, small sharp eyes, wearing a coarse, faded dark indigo striped cotton kosode under a worn persimmon-brown sleeveless padded jacket, no swords, no armor, no crests, walks past in straw sandals, leaning on a long plain wooden pole as a staff, a small bundle under his arm. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no seals, no signatures, no flags or banners with marks, no logos or crests, no woodblock-print artwork, no painted or printed picture of a wave. No blood, no injured or dead bodies.",
+      "image_prompt": "Edo period Japan, about 1832, a busy print shop front in afternoon light. A dense downtown Edo merchant street on flat ground: continuous rows of two-storey plastered townhouses with grey ceramic tile roofs, no thatched roofs, no hills or mountains. In front of the shop, Edo townsmen of the period, the men with sakayaki (shaved crowns) and small topknots, no swords, no armor, and women in kimono with traditional Japanese hairstyles, crowd around holding loose sheets whose plain backs face the camera. Every man has a sakayaki shaved crown with a small topknot folded forward on it, and wears an ankle-length kosode robe with a narrow sash and straw sandals: no trousers, no jeans, no modern short hair. Everyone is bareheaded, no hats of any kind, no large modern building in the distance. The shop walls are bare wood with nothing pinned up. Far to one side, unnoticed, Hokusai, a lean Edo townsman artist about seventy-two years old, not a samurai, with a completely shaved, smooth bare head like a monk's (no hair or stubble on the scalp, no topknot, unlike the other townsmen), bushy grey-white eyebrows, no beard, a long bony deeply lined face, large nose, small sharp eyes, wearing a coarse, faded dark indigo striped cotton kosode under a worn persimmon-brown sleeveless padded jacket, no swords, no armor, no crests, his kosode robe falling straight to his ankles, no shorts and no trousers, walks past in straw sandals, leaning on a long plain wooden pole as a staff, a small bundle under his arm. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no seals, no signatures, no flags or banners with marks, no logos or crests, no woodblock-print artwork, no painted or printed picture of a wave. No blood, no injured or dead bodies.",
       "ken_burns": "pan_left",
-      "character_ref": "hokusai"
+      "character_ref": "hokusai",
+      "zoom_anchor": {
+        "x": 0.77,
+        "y": 0.42
+      }
     },
     {
       "scene_id": 13,
@@ -174,7 +205,11 @@
       "ken_burns": "zoom_in",
       "character_ref": "hokusai",
       "tokio_expression": "surprised",
-      "tokio_place": "Edo 1834"
+      "tokio_place": "Edo 1834",
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.35
+      }
     },
     {
       "scene_id": 14,
@@ -185,16 +220,23 @@
       "ken_burns": "zoom_in",
       "character_ref": "hokusai",
       "tokio_expression": "moved",
-      "tokio_place": "Edo 1834"
+      "tokio_place": "Edo 1834",
+      "zoom_anchor": {
+        "x": 0.42,
+        "y": 0.35
+      }
     },
     {
       "scene_id": 15,
       "type": "falling_action",
       "duration_seconds": 60,
       "narration": "I do not find him alone. His daughter Oei shares his work and his clutter. She is a painter in her own right and signs herself Oi. A book from 1833 already says she paints well and works professionally, following her father. Years later, one of his pupils sketches their home. I study that drawing closely: the old man bent forward under a quilt, brush in hand, and Oei beside him, watching. Nothing about it looks grand. Two artists are simply working, and neither seems to mind the mess.",
-      "image_prompt": "Edo period Japan, around 1842, a small untidy rented room in winter. On the left, Hokusai, a lean Edo townsman artist about eighty-two years old, frail, not a samurai, with a completely shaved, smooth bare head like a monk's (no hair or stubble on the scalp, no topknot, unlike the other townsmen), long bushy white eyebrows, no beard, a long bony deeply lined face, large nose, small sharp eyes, wearing a coarse, faded dark indigo striped cotton kosode under a worn persimmon-brown sleeveless padded jacket, no swords, no armor, no crests, is bent far forward with a quilt from a low kotatsu pulled over his back, brush in hand, drawing on a sheet seen edge-on. On the right, Oei, his daughter, a sturdy townswoman painter about forty years old, with a broad square jaw, natural dark eyebrows, direct eyes and no makeup, her black hair in a plain, loose traditional chignon with a wooden comb and a few stray strands, wearing a plain muted brown striped cotton kimono with a black over-collar, kneels beside him holding a long pipe, watching his brush closely. Crumpled blank papers, food wrappers and dishes litter the floor. Soft daylight through paper shoji, no window glass. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no seals, no signatures, no flags or banners with marks, no logos or crests, no woodblock-print artwork, no painted or printed picture of a wave. No blood, no injured or dead bodies.",
+      "image_prompt": "Edo period Japan, around 1842, a small untidy rented room in winter. On the left, Hokusai, a lean Edo townsman artist about eighty-two years old, frail, not a samurai, with a completely shaved, smooth bare head like a monk's (no hair or stubble on the scalp, no topknot, unlike the other townsmen), long bushy white eyebrows, no beard, a long bony deeply lined face, large nose, small sharp eyes, wearing a coarse, faded dark indigo striped cotton kosode under a worn persimmon-brown sleeveless padded jacket, no swords, no armor, no crests, is bent far forward with a quilt from a low kotatsu pulled over his back, brush in hand, drawing on a sheet seen edge-on. On the right, Oei, his daughter, a sturdy townswoman painter about forty years old, with a broad square jaw, natural dark eyebrows, direct eyes and no makeup, her black hair in a plain, loose traditional chignon with a wooden comb and a few stray strands, wearing a plain muted brown striped cotton kimono with a black over-collar, kneels beside him holding a long pipe, watching his brush closely. The floor is untidy with crumpled plain white paper, piles of curled blank sheets, worn brushes, a few dried green-brown bamboo leaves used to wrap food, and two empty plain wooden bowls. Nothing on the floor is printed or coloured. No cups, no mugs, no teapots. The sheet he works on shows only plain blank paper. The quilt-covered kotatsu table top is bare. Soft daylight through paper shoji, no window glass. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no seals, no signatures, no flags or banners with marks, no logos or crests, no woodblock-print artwork, no painted or printed picture of a wave. No blood, no injured or dead bodies.",
       "ken_burns": "pan_right",
-      "character_ref": "oei"
+      "character_ref": "oei",
+      "zoom_anchor": {
+        "multi_person": true
+      }
     },
     {
       "scene_id": 16,
@@ -203,16 +245,24 @@
       "narration": "Then, in 1839, fire reaches him. His biography records that he is burned out of his home. By now he is close to eighty. It says he runs out gripping his brush, and a cartload of his sketches is lost. I look at the blackened beams and think about what fire means to someone whose life is made of paper. Yet what I find afterwards is not retirement. It is more drawing, more painting, and in a few years a long road into the mountains.",
       "image_prompt": "Edo period Japan, 1839, a grey dawn after a fire: blackened beams and ash of a burned wooden row house, thin smoke still rising. Hokusai, a lean Edo townsman artist about seventy-eight years old, not a samurai, with a completely shaved, smooth bare head like a monk's (no hair or stubble on the scalp, no topknot, unlike the other townsmen), long bushy white eyebrows, no beard, a long bony deeply lined face, large nose, small sharp eyes, wearing a coarse, faded dark indigo striped cotton kosode under a worn persimmon-brown sleeveless padded jacket, no swords, no armor, no crests, stands small in the ruins with soot on his clothes, clutching only a single brush in his hand, looking at the ground. In the background Edo townsmen of the period, the men with sakayaki (shaved crowns) and small topknots, plain cotton kosode or short work jackets, no swords, no armor carry buckets and fire hooks. No flames on people. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no seals, no signatures, no flags or banners with marks, no logos or crests, no woodblock-print artwork, no painted or printed picture of a wave. No blood, no injured or dead bodies.",
       "ken_burns": "zoom_out",
-      "character_ref": "hokusai"
+      "character_ref": "hokusai",
+      "zoom_anchor": {
+        "x": 0.61,
+        "y": 0.35
+      }
     },
     {
       "scene_id": 17,
       "type": "falling_action",
       "duration_seconds": 60,
       "narration": "I follow him to Obuse, a town in the mountains of Shinano, far from Edo. He is in his mid-eighties. A wealthy local scholar, Takai Kozan, welcomes him. For two festival floats, Hokusai paints ceiling panels: first a dragon and a phoenix, and then, for the second float, two great waves, called the male wave and the female wave. I tilt my head back under them. There are no boats and no mountain. There is only water, turning in toward its own center, as if the old man is still trying to see inside it.",
-      "image_prompt": "Edo period Japan, around 1845, a timber workshop in a mountain town in Shinano with forested peaks outside the wide open doors. Hokusai, a lean Edo townsman artist about eighty-five years old, not a samurai, with a completely shaved, smooth bare head like a monk's (no hair or stubble on the scalp, no topknot, unlike the other townsmen), long bushy white eyebrows, no beard, a long bony deeply lined face, large nose, small sharp eyes, wearing a coarse, faded dark indigo striped cotton kosode under a worn persimmon-brown sleeveless padded jacket, no swords, no armor, no crests, sits cross-legged on the floor mixing deep blue pigment in a dish, a large square wooden ceiling panel propped beside him turned so only its plain back faces the camera. Behind him the dark carved lacquered wood of one tall two-storey festival float, and a refined local patron with sakayaki and topknot in a good dark kimono watching respectfully. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no seals, no signatures, no flags or banners with marks, no logos or crests, no woodblock-print artwork, no painted or printed picture of a wave. No blood, no injured or dead bodies.",
+      "image_prompt": "Edo period Japan, around 1845, a timber workshop in a mountain town in Shinano with forested peaks outside the wide open doors. Hokusai, a lean Edo townsman artist about eighty-five years old, not a samurai, with a completely shaved, smooth bare head like a monk's (no hair or stubble on the scalp, no topknot, unlike the other townsmen), long bushy white eyebrows, no beard, a long bony deeply lined face, large nose, small sharp eyes, wearing a coarse, faded dark indigo striped cotton kosode under a worn persimmon-brown sleeveless padded jacket, no swords, no armor, no crests, sits cross-legged on the floor mixing deep blue pigment in one white porcelain dish, with only two small rough earthenware bowls and brushes beside him, no glass jars, no metal tins, no lidded pots, a large square wooden ceiling panel propped beside him turned so only its plain back faces the camera. Behind him the dark carved lacquered wood of one tall two-storey festival float, and a refined local patron with sakayaki and topknot in a good dark kimono watching his brush respectfully. The workshop has only plain planks and a low wooden trestle: no Western workbench, no vise, no stepladder. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no seals, no signatures, no flags or banners with marks, no logos or crests, no woodblock-print artwork, no painted or printed picture of a wave. No blood, no injured or dead bodies.",
       "ken_burns": "zoom_in",
-      "character_ref": "hokusai"
+      "character_ref": "hokusai",
+      "zoom_anchor": {
+        "x": 0.63,
+        "y": 0.46
+      }
     },
     {
       "scene_id": 18,
@@ -223,18 +273,26 @@
       "ken_burns": "zoom_in",
       "character_ref": null,
       "tokio_expression": "writing",
-      "tokio_place": "Present"
+      "tokio_place": "Present",
+      "zoom_anchor": {
+        "x": 0.5,
+        "y": 0.45
+      }
     },
     {
       "scene_id": 19,
       "type": "outro",
       "duration_seconds": 60,
       "narration": "It is May 10, 1849, and I stand outside a row house in Asakusa. Hokusai has died, after a long life that still falls short of one hundred and ten. A short note from Oei to one of his pupils survives, and I think of her writing it today. Her father has been ill, she says, and care has not saved him. The funeral is tomorrow morning. I find no speech and no grand farewell, only a daughter doing the next thing that has to be done. I bow my head.",
-      "image_prompt": "Edo period Japan, May 1849, soft pale spring light in a narrow lane of plain wooden row houses in Asakusa. In the right half, through an open sliding door, Oei, his daughter, a sturdy townswoman painter about fifty years old, grieving but composed, with a broad square jaw, natural dark eyebrows, direct eyes and no makeup, her greying black hair in a plain, loose traditional chignon with a wooden comb and a few stray strands, wearing a plain muted brown striped cotton kimono with a black over-collar, kneels alone at a low desk writing a short letter, the paper seen at a steep angle so nothing is readable; beside her a dry resting row of her father's brushes. Young green leaves by the door. The old man is not shown. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no seals, no signatures, no flags or banners with marks, no logos or crests, no woodblock-print artwork, no painted or printed picture of a wave. No blood, no injured or dead bodies.",
+      "image_prompt": "Edo period Japan, May 1849, soft pale spring light in a narrow lane of plain wooden row houses in Asakusa. In the right half, through an open sliding door, Oei, his daughter, a sturdy townswoman painter about fifty years old, grieving but composed, with a broad square jaw, natural dark eyebrows, direct eyes and no makeup, her hair clearly greying, salt-and-pepper with broad visible silver-white streaks at the temples and swept back through the front, a woman who looks fifty with lines around her eyes and mouth, in a plain, loose traditional chignon with a wooden comb and a few stray strands, wearing a plain muted brown striped cotton kimono with a black over-collar, kneels on the tatami at a very low writing desk only knee-high writing a short letter, the paper seen at a steep angle so nothing is readable; beside her a dry resting row of her father's brushes. Young green leaves of a small tree growing from the bare earth by the door: no flower pots, no terracotta pots, no planters. Bare earth lane, simple board eaves with no gutters, no downpipes and no metal. The old man is not shown. Photorealistic live-action cinematic film still, 35mm, natural film grain. No text, no signs, no legible writing anywhere, no seals, no signatures, no flags or banners with marks, no logos or crests, no woodblock-print artwork, no painted or printed picture of a wave. No blood, no injured or dead bodies.",
       "ken_burns": "zoom_in",
       "character_ref": "oei",
       "tokio_expression": "moved",
-      "tokio_place": "Edo 1849"
+      "tokio_place": "Edo 1849",
+      "zoom_anchor": {
+        "x": 0.77,
+        "y": 0.45
+      }
     },
     {
       "scene_id": 20,
@@ -245,7 +303,16 @@
       "ken_burns": "zoom_out",
       "character_ref": null,
       "tokio_expression": "neutral",
-      "tokio_place": "Present"
+      "tokio_place": "Present",
+      "zoom_anchor": {
+        "x": 0.22,
+        "y": 0.42
+      }
     }
-  ]
+  ],
+  "bgm_sources": {
+    "intro": "BGM/ep089-BGM-intro.mp3",
+    "main": "BGM/ep101-BGM-main.mp3",
+    "outro": "BGM/ep087-BGM-outro.mp3"
+  }
 }
