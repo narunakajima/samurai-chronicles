@@ -1093,3 +1093,5 @@
 {"ts": "2026-12-31T09:35:56+09:00", "kind": "applied", "agent": "sc-writer", "episode": "ep144", "ids": ["SC2611-01", "SC2612-01"], "skipped": [], "reason": ""}
 {"ts": "2026-12-31T09:36:07+09:00", "kind": "call", "agent": "sc-writer", "session": "7209ad37-b8be-4c5c-9c75-c3de6bc718f9"}
 {"ts": "2026-12-31T09:36:39+09:00", "kind": "work", "agent": "sc-writer", "episode": "ep144", "step": "2A", "result": "ok", "retries": 0, "note": "20シーン・1724語。S01は編集長の確定文(4文)"}
+{"ts": "2026-12-31T09:38:44+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep144", "step": "openverse", "result": "ok", "retries": 0, "note": "3役割で検索、ライセンス照合は1曲が合格、音声QAも合格。ただし3役割とも同じ1曲でSuno AI生成のため不採用（クレジットにAIの文言が入る）。採用0"}
+{"ts": "2026-12-31T09:38:44+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep144", "step": "3C", "result": "ok", "retries": 0, "note": "Freesound 3クエリ0件→再試行せずライブラリ9曲をQA。intro=ep089-BGM-intro main=ep101-BGM-main outro=ep087-BGM-outro"}
