@@ -1294,8 +1294,7 @@
     ],
     "used_in": [
       "ep101",
-      "ep134",
-      "ep144"
+      "ep134"
     ]
   },
   {
@@ -1488,5 +1487,20 @@
       "license_version": "CC BY 3.0",
       "checked_on": "2026-12-28"
     }
+  },
+  {
+    "id": "ep144-BGM-main",
+    "path": "BGM/ep144-BGM-main.mp3",
+    "duration": 0,
+    "license": "CC BY",
+    "credit": "🎵 Music: Michael Stutz - Battle of the Galleys.wav by Michaelp800 (freesound.org) — CC BY 4.0",
+    "tags": [
+      "orchestral",
+      "cinematic"
+    ],
+    "used_in": [
+      "ep144"
+    ],
+    "note": "ep101-BGM-main の末尾22秒（消えていく部分）を切り、曲の頭へ3秒のクロスフェードでつないだ版。4分を超える区間でも途切れない"
   }
 ]

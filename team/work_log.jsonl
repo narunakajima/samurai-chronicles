@@ -1116,3 +1116,5 @@
 {"ts": "2026-12-31T10:18:10+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep144", "step": "wait", "result": "ok", "retries": 0, "note": "冒頭動画待ち。見張り: sc_wait_opening.py PID 62802、approval-watch 連絡待ち PID 62803、開始 10:18。5分後に ps で確認する（SC2612-05）"}
 {"ts": "2026-12-31T10:18:10+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep144", "step": "5D", "result": "ok", "retries": 0, "note": "zoom_anchor 12枚を判定、Tokioシーンの空き4枚とS13を手で補完。左右の重なりなし"}
 {"ts": "2026-12-31T10:24:04+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep144", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05: 冒頭動画 10:23:08 着、10:23:38 に取り込み。見張りは5分後も稼働を確認"}
+{"ts": "2026-12-31T10:56:05+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep144", "step": "6", "result": "ok", "retries": 0, "note": "動画は1回で完成。中盤BGMの途切れ（S12-S13で無音）を音声だけ組み直して解消"}
+{"ts": "2026-12-31T10:56:23+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep144", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05: 完成動画の確認待ち。approval-watch --re 1798682173.235509、PID 73845、開始 10:56"}
