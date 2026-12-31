@@ -1090,3 +1090,6 @@
 {"ts": "2026-12-31T09:31:49+09:00", "kind": "applied", "agent": "sc-manager", "episode": "ep144", "ids": ["SC2612-07"], "skipped": ["SC2611-07"], "reason": "問いゲートで作り直し・差し戻しなし"}
 {"ts": "2026-12-31T09:32:03+09:00", "kind": "call", "agent": "sc-manager", "session": "7209ad37-b8be-4c5c-9c75-c3de6bc718f9"}
 {"ts": "2026-12-31T09:32:13+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep144", "step": "1.5", "result": "ok", "retries": 0, "note": "案A推奨（作り直しなし、次点C）。SC2612-07予想: 14日CTRが同月の自己除外中央値以上＝はい（誰でも知る絵と『70歳で一文無し』の落差が一目で伝わる。ep133 も CTR は中央値超え）／14日インプレッションが同月中央値以上＝いいえ（文化人枠の ep133 は 456 と中央値780を下回り、侍目当ての既存視聴者から遠い）"}
+{"ts": "2026-12-31T09:35:56+09:00", "kind": "applied", "agent": "sc-writer", "episode": "ep144", "ids": ["SC2611-01", "SC2612-01"], "skipped": [], "reason": ""}
+{"ts": "2026-12-31T09:36:07+09:00", "kind": "call", "agent": "sc-writer", "session": "7209ad37-b8be-4c5c-9c75-c3de6bc718f9"}
+{"ts": "2026-12-31T09:36:39+09:00", "kind": "work", "agent": "sc-writer", "episode": "ep144", "step": "2A", "result": "ok", "retries": 0, "note": "20シーン・1724語。S01は編集長の確定文(4文)"}
