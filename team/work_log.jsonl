@@ -1124,3 +1124,4 @@
 {"ts": "2026-12-31T11:34:35+09:00", "kind": "applied", "agent": "sc-learn-writer", "episode": "ep144", "ids": ["SC2612-08", "SC2612-09"], "skipped": [], "reason": ""}
 {"ts": "2026-12-31T11:58:44+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep144", "step": "学習版2-3", "result": "retry", "retries": 0, "note": "音声の読みを直して再ビルド3回: 73歳（33歳と誤読）、はんもとの、おおなみになる、いいつ。55分11秒で完成"}
 {"ts": "2026-12-31T11:58:58+09:00", "kind": "feedback", "agent": "sc-learn-writer", "episode": "ep144", "source": "qa", "severity": "minor", "text": "読みの誤り4件（台本を直して解消）: 73歳→33歳、はんもとの→はもの、おおなみになる→おのみ、いいつ、→イーツー"}
+{"ts": "2026-12-31T12:50:38+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep144", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05: 学習版の確認待ち。approval-watch（re=1798689029.630349）PID 13681、開始 12:50"}
