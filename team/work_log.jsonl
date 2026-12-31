@@ -1104,3 +1104,6 @@
 {"ts": "2026-12-31T09:51:38+09:00", "kind": "call", "agent": "sc-manager", "session": "7209ad37-b8be-4c5c-9c75-c3de6bc718f9"}
 {"ts": "2026-12-31T09:51:58+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep144", "step": "5-0", "result": "ok", "retries": 0, "note": "S03(1817年)は北斎の頭が写らない構図にする判断（目撃記録の図は髷、回は剃髪で統一のため）"}
 {"ts": "2026-12-31T10:00:24+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep144", "step": "5B", "result": "ok", "retries": 0, "note": "本編20枚。S11を1回作り直して基準に確定（年齢・障子）。自動QA全件OK。S06の黒帯を切り取り。サムネイルは副題がTokioに重なったため位置を移動"}
+{"ts": "2026-12-31T10:09:10+09:00", "kind": "applied", "agent": "sc-art-director", "episode": "ep144", "ids": ["SC2612-04"], "skipped": [], "reason": ""}
+{"ts": "2026-12-31T10:09:33+09:00", "kind": "call", "agent": "sc-art-director", "session": "7209ad37-b8be-4c5c-9c75-c3de6bc718f9"}
+{"ts": "2026-12-31T10:10:07+09:00", "kind": "work", "agent": "sc-art-director", "episode": "ep144", "step": "5C", "result": "ok", "retries": 0, "note": "CRITICAL 9件（S05,06,07,09,10,12,15,17,19）を再生成し8件解決。S15は上限2回で障子がすりガラス風に残り、進行担当が画像編集で桟を描き足して解決"}
