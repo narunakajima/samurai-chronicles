@@ -1119,3 +1119,6 @@
 {"ts": "2026-12-31T10:56:05+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep144", "step": "6", "result": "ok", "retries": 0, "note": "動画は1回で完成。中盤BGMの途切れ（S12-S13で無音）を音声だけ組み直して解消"}
 {"ts": "2026-12-31T10:56:23+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep144", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05: 完成動画の確認待ち。approval-watch --re 1798682173.235509、PID 73845、開始 10:56"}
 {"ts": "2026-12-31T11:29:30+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep144", "step": "6", "result": "ok", "retries": 0, "note": "ユーザー承認: 本編 OK（Muse 経由 11:29、upload=yes なし）。学習版へ"}
+{"ts": "2026-12-31T11:34:19+09:00", "kind": "call", "agent": "sc-learn-writer", "session": "7209ad37-b8be-4c5c-9c75-c3de6bc718f9"}
+{"ts": "2026-12-31T11:34:35+09:00", "kind": "work", "agent": "sc-learn-writer", "episode": "ep144", "step": "1", "result": "ok", "retries": 0, "note": "intro 224字。読み点検済み。サムネイルを試し合成して位置を決定"}
+{"ts": "2026-12-31T11:34:35+09:00", "kind": "applied", "agent": "sc-learn-writer", "episode": "ep144", "ids": ["SC2612-08", "SC2612-09"], "skipped": [], "reason": ""}
