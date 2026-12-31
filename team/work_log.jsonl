@@ -1082,3 +1082,5 @@
 {"ts": "2026-12-30T15:53:26+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep143", "step": "shared_context", "result": "ok", "retries": 0, "note": "D-2612-01 の試行記録: STEP 0 と upload 前に読んだ。有効な項目は D-2612-01 だけで、防げた判断待ち・手戻りはなし（読んだが使わなかった回）"}
 {"ts": "2026-12-30T15:53:26+09:00", "kind": "applied", "agent": "sc-coordinator", "episode": "ep143", "ids": ["SC2612-06"], "skipped": [], "reason": ""}
 {"ts": "2026-12-30T15:53:26+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep143", "step": "進行", "result": "retry", "retries": 0, "note": "やり直し: 冒頭動画の最初の版で障子が不自然に開閉（ユーザー指摘）→第3版で本編を作り直し。学習版は読み4か所とショートの見出しを直して作り直し。担当の呼び出し13回＝記録13件。audit ⚠0"}
+{"ts": "2026-12-31T09:28:48+09:00", "kind": "applied", "agent": "sc-planner", "episode": "ep144", "ids": [], "skipped": ["SC2611-04"], "reason": "STEP 1 の候補補充に対する改善アクションで、今回は問いゲート（STEP 1.5）のみ。英語圏の根拠と来る人の期待は question file ②に参考として記載"}
+{"ts": "2026-12-31T09:29:08+09:00", "kind": "call", "agent": "sc-planner", "session": "7209ad37-b8be-4c5c-9c75-c3de6bc718f9"}
