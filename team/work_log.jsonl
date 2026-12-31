@@ -1122,3 +1122,5 @@
 {"ts": "2026-12-31T11:34:19+09:00", "kind": "call", "agent": "sc-learn-writer", "session": "7209ad37-b8be-4c5c-9c75-c3de6bc718f9"}
 {"ts": "2026-12-31T11:34:35+09:00", "kind": "work", "agent": "sc-learn-writer", "episode": "ep144", "step": "1", "result": "ok", "retries": 0, "note": "intro 224字。読み点検済み。サムネイルを試し合成して位置を決定"}
 {"ts": "2026-12-31T11:34:35+09:00", "kind": "applied", "agent": "sc-learn-writer", "episode": "ep144", "ids": ["SC2612-08", "SC2612-09"], "skipped": [], "reason": ""}
+{"ts": "2026-12-31T11:58:44+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep144", "step": "学習版2-3", "result": "retry", "retries": 0, "note": "音声の読みを直して再ビルド3回: 73歳（33歳と誤読）、はんもとの、おおなみになる、いいつ。55分11秒で完成"}
+{"ts": "2026-12-31T11:58:58+09:00", "kind": "feedback", "agent": "sc-learn-writer", "episode": "ep144", "source": "qa", "severity": "minor", "text": "読みの誤り4件（台本を直して解消）: 73歳→33歳、はんもとの→はもの、おおなみになる→おのみ、いいつ、→イーツー"}
