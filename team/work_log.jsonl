@@ -1137,3 +1137,9 @@
 {"ts": "2027-01-01T16:09:52+09:00", "kind": "work", "agent": "sc-planner", "episode": "ep145", "step": "1", "result": "ok", "retries": 0, "note": "トピック補充 ep150〜154 を提案（SC2611-04 適用）"}
 {"ts": "2027-01-01T16:10:45+09:00", "kind": "call", "agent": "sc-manager", "session": "6c5f03f4-70c5-437b-bbc2-f70d14e495ff"}
 {"ts": "2027-01-01T16:11:02+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep145", "step": "1", "result": "ok", "retries": 0, "note": "補充5件を採用（条件付き）。石山合戦を沖田の前、長政をアテルイの前に変更。理由: 刀・剣士の3連続と、海外渡航の連続を避ける"}
+{"ts": "2027-01-01T16:11:51+09:00", "kind": "call", "agent": "sc-planner", "session": "6c5f03f4-70c5-437b-bbc2-f70d14e495ff"}
+{"ts": "2027-01-01T16:12:01+09:00", "kind": "work", "agent": "sc-planner", "episode": "ep145", "step": "1.5", "result": "ok", "retries": 0, "note": "問い3案を作成。推奨A・次点C"}
+{"ts": "2027-01-01T16:12:01+09:00", "kind": "applied", "agent": "sc-planner", "episode": "ep145", "ids": [], "skipped": ["SC2611-04"], "reason": "STEP 1 の候補補充に対する改善アクションで、今回は問いゲートのみ"}
+{"ts": "2027-01-01T16:12:21+09:00", "kind": "call", "agent": "sc-community", "session": "6c5f03f4-70c5-437b-bbc2-f70d14e495ff"}
+{"ts": "2027-01-01T16:12:32+09:00", "kind": "work", "agent": "sc-community", "episode": "ep145", "step": "1.5", "result": "ok", "retries": 0, "note": "初見判定 A>C>B"}
+{"ts": "2027-01-01T16:12:32+09:00", "kind": "applied", "agent": "sc-community", "episode": "ep145", "ids": [], "skipped": ["SC2612-10"], "reason": "コメント返信が対象で、今回は初見判定のみ"}
