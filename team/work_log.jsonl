@@ -1132,3 +1132,8 @@
 {"ts": "2026-12-31T15:27:08+09:00", "kind": "applied", "agent": "sc-community", "episode": "ep144", "ids": [], "skipped": ["SC2612-10"], "reason": "初見判定だけで、コメント返信の機会がない（新着コメントなし）"}
 {"ts": "2026-12-31T15:27:08+09:00", "kind": "applied", "agent": "sc-coordinator", "episode": "ep144", "ids": ["SC2612-05", "SC2612-06"], "skipped": [], "reason": ""}
 {"ts": "2026-12-31T15:27:09+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep144", "step": "進行", "result": "retry", "retries": 0, "note": "やり直し: 中盤BGMの途切れで音声を組み直し、学習版は読み4件を直して再ビルド3回。ユーザーの直しの指摘なし。学習版の動画とショートの同時実行で両方遅れた（動画51分・ショート28分）。担当の呼び出し10回＝記録10件。audit ⚠0"}
+{"ts": "2027-01-01T16:09:26+09:00", "kind": "applied", "agent": "sc-planner", "episode": "ep150", "ids": ["SC2611-04"], "skipped": [], "reason": ""}
+{"ts": "2027-01-01T16:09:43+09:00", "kind": "call", "agent": "sc-planner", "session": "6c5f03f4-70c5-437b-bbc2-f70d14e495ff"}
+{"ts": "2027-01-01T16:09:52+09:00", "kind": "work", "agent": "sc-planner", "episode": "ep145", "step": "1", "result": "ok", "retries": 0, "note": "トピック補充 ep150〜154 を提案（SC2611-04 適用）"}
+{"ts": "2027-01-01T16:10:45+09:00", "kind": "call", "agent": "sc-manager", "session": "6c5f03f4-70c5-437b-bbc2-f70d14e495ff"}
+{"ts": "2027-01-01T16:11:02+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep145", "step": "1", "result": "ok", "retries": 0, "note": "補充5件を採用（条件付き）。石山合戦を沖田の前、長政をアテルイの前に変更。理由: 刀・剣士の3連続と、海外渡航の連続を避ける"}
