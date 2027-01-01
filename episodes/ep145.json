@@ -306,5 +306,9 @@
   },
   "bgm_gain_db": {
     "outro": 13
+  },
+  "opening_video": {
+    "main": "ep145_opening_main.mp4",
+    "shorts": "ep145_opening_shorts.mp4"
   }
 }
