@@ -1160,3 +1160,6 @@
 {"ts": "2027-01-01T16:27:31+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep145", "step": "5-0", "result": "ok", "retries": 0, "note": "風体を決定（短髪・白鉢巻・青灰の着物・義経袴・鎧なし）。写真は本人と確認できず不使用"}
 {"ts": "2027-01-01T16:33:25+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep145", "step": "5A", "result": "retry", "retries": 1, "note": "22本生成。Bange/Kayano/Takeko の読みがずれ、8本を TTS へ渡すつづりだけ変えて作り直し（S01・S06 は候補3本から選択）。台本は不変"}
 {"ts": "2027-01-01T16:43:40+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep145", "step": "3B", "result": "ok", "retries": 0, "note": "サムネイル REFUSED. / She Fought the Next Day"}
+{"ts": "2027-01-01T16:58:18+09:00", "kind": "applied", "agent": "sc-art-director", "episode": "ep145", "ids": ["SC2612-04"], "skipped": [], "reason": ""}
+{"ts": "2027-01-01T16:58:48+09:00", "kind": "call", "agent": "sc-art-director", "session": "6c5f03f4-70c5-437b-bbc2-f70d14e495ff"}
+{"ts": "2027-01-01T16:58:56+09:00", "kind": "work", "agent": "sc-art-director", "episode": "ep145", "step": "5C", "result": "ok", "retries": 0, "note": "CRITICAL 本編11・Shorts1、すべて修正。S01 は計4回生成（上限を1回超過）"}
