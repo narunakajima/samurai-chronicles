@@ -7935,3 +7935,17 @@
 {"ts": "2026-12-31T11:59:11+09:00", "model": "gemini-3.8-flash-tts", "in_tokens": 35, "out_tokens": 291, "usd": 0.002637, "estimated": false, "episode": "", "step": "learn_tts", "script": "build_promo.py", "note": ""}
 {"ts": "2026-12-31T11:59:16+09:00", "model": "gemini-3.8-flash", "in_tokens": 432, "out_tokens": 21, "usd": 0.000403, "estimated": false, "episode": "", "step": "learn_audio_check", "script": "build_promo.py", "note": ""}
 {"ts": "2026-12-31T12:26:27+09:00", "model": "gemini-3.8-flash", "in_tokens": 1159, "out_tokens": 180, "usd": 0.001544, "estimated": false, "episode": "", "step": "learn_audio_check", "script": "audio_check.py", "note": ""}
+{"ts": "2027-01-01T16:16:19+09:00", "model": "gemini-3.8-flash", "in_tokens": 2464, "out_tokens": 44, "usd": 0.002013, "estimated": false, "episode": "", "step": "", "script": "sc_bgm_qa.py", "note": ""}
+{"ts": "2027-01-01T16:16:23+09:00", "model": "gemini-3.8-flash", "in_tokens": 2254, "out_tokens": 31, "usd": 0.001807, "estimated": false, "episode": "", "step": "", "script": "sc_bgm_qa.py", "note": ""}
+{"ts": "2027-01-01T16:16:28+09:00", "model": "gemini-3.8-flash", "in_tokens": 2314, "out_tokens": 43, "usd": 0.001897, "estimated": false, "episode": "", "step": "", "script": "sc_bgm_qa.py", "note": ""}
+{"ts": "2027-01-01T16:16:31+09:00", "model": "gemini-3.8-flash", "in_tokens": 2445, "out_tokens": 29, "usd": 0.001942, "estimated": false, "episode": "", "step": "", "script": "sc_bgm_qa.py", "note": ""}
+{"ts": "2027-01-01T16:16:36+09:00", "model": "gemini-3.8-flash", "in_tokens": 2464, "out_tokens": 35, "usd": 0.001979, "estimated": false, "episode": "", "step": "", "script": "sc_bgm_qa.py", "note": ""}
+{"ts": "2027-01-01T16:16:40+09:00", "model": "gemini-3.8-flash", "in_tokens": 2464, "out_tokens": 25, "usd": 0.001942, "estimated": false, "episode": "", "step": "", "script": "sc_bgm_qa.py", "note": ""}
+{"ts": "2027-01-01T16:16:43+09:00", "model": "gemini-3.8-flash", "in_tokens": 2711, "out_tokens": 29, "usd": 0.002142, "estimated": false, "episode": "", "step": "", "script": "sc_bgm_qa.py", "note": ""}
+{"ts": "2027-01-01T16:16:53+09:00", "model": "gemini-3.8-flash", "in_tokens": 2464, "out_tokens": 48, "usd": 0.002028, "estimated": false, "episode": "", "step": "", "script": "sc_bgm_qa.py", "note": ""}
+{"ts": "2027-01-01T16:16:57+09:00", "model": "gemini-3.8-flash", "in_tokens": 2464, "out_tokens": 32, "usd": 0.001968, "estimated": false, "episode": "", "step": "", "script": "sc_bgm_qa.py", "note": ""}
+{"ts": "2027-01-01T16:17:00+09:00", "model": "gemini-3.8-flash", "in_tokens": 1340, "out_tokens": 27, "usd": 0.001106, "estimated": false, "episode": "", "step": "", "script": "sc_bgm_qa.py", "note": ""}
+{"ts": "2027-01-01T16:17:04+09:00", "model": "gemini-3.8-flash", "in_tokens": 2547, "out_tokens": 135, "usd": 0.002416, "estimated": false, "episode": "", "step": "", "script": "sc_bgm_qa.py", "note": ""}
+{"ts": "2027-01-01T16:17:08+09:00", "model": "gemini-3.8-flash", "in_tokens": 2547, "out_tokens": 36, "usd": 0.002045, "estimated": false, "episode": "", "step": "", "script": "sc_bgm_qa.py", "note": ""}
+{"ts": "2027-01-01T16:17:13+09:00", "model": "gemini-3.8-flash", "in_tokens": 1354, "out_tokens": 39, "usd": 0.001162, "estimated": false, "episode": "", "step": "", "script": "sc_bgm_qa.py", "note": ""}
+{"ts": "2027-01-01T16:25:13+09:00", "model": "gemini-3.8-flash", "in_tokens": 22879, "out_tokens": 486, "usd": 0.018982, "estimated": false, "episode": "", "step": "", "script": "sc_bgm_final_check.py", "note": ""}

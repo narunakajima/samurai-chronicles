@@ -1150,3 +1150,9 @@
 {"ts": "2027-01-01T16:17:54+09:00", "kind": "applied", "agent": "sc-writer", "episode": "ep145", "ids": ["SC2611-01", "SC2612-01"], "skipped": [], "reason": ""}
 {"ts": "2027-01-01T16:18:08+09:00", "kind": "call", "agent": "sc-writer", "session": "6c5f03f4-70c5-437b-bbc2-f70d14e495ff"}
 {"ts": "2027-01-01T16:18:47+09:00", "kind": "work", "agent": "sc-writer", "episode": "ep145", "step": "2A", "result": "ok", "retries": 0, "note": "20シーン・1788語"}
+{"ts": "2027-01-01T16:24:32+09:00", "kind": "applied", "agent": "sc-historian", "episode": "ep145", "ids": ["SC2612-02", "SC2612-03"], "skipped": [], "reason": ""}
+{"ts": "2027-01-01T16:24:52+09:00", "kind": "call", "agent": "sc-historian", "session": "6c5f03f4-70c5-437b-bbc2-f70d14e495ff"}
+{"ts": "2027-01-01T16:25:22+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep145", "step": "3A", "result": "ok", "retries": 0, "note": "❌5・⚠️20 を修正。確認項目1〜6 結論済み、TTS可"}
+{"ts": "2027-01-01T16:25:22+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep145", "step": "3C", "result": "ok", "retries": 0, "note": "BGM ライブラリ3曲、最終確認GO"}
+{"ts": "2027-01-01T16:25:22+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep145", "source": "qa", "severity": "minor", "text": "3A の❌5件: S09・S11 で戦いを朝と言い切った（資料は暁・正午・夕方・夜に割れる）、S11 前にいた主力は会津兵でなく衝鋒隊、S13 詠んだ日を不明とした（1933年の正史に記述あり。問いゲートの記述に従ったもの）、S17 照応があいまいで『2つの本が独立でない』と読める・山川は執筆でなく談話"}
+{"ts": "2027-01-01T16:25:22+09:00", "kind": "feedback", "agent": "sc-manager", "episode": "ep145", "source": "qa", "severity": "minor", "text": "問いゲートの確定文で『詠んだ日は不明』としたが、1933年の正史に『初め竹子の軍に従ふや』詠んだとあり、3A で訂正"}
