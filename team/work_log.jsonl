@@ -1143,3 +1143,6 @@
 {"ts": "2027-01-01T16:12:21+09:00", "kind": "call", "agent": "sc-community", "session": "6c5f03f4-70c5-437b-bbc2-f70d14e495ff"}
 {"ts": "2027-01-01T16:12:32+09:00", "kind": "work", "agent": "sc-community", "episode": "ep145", "step": "1.5", "result": "ok", "retries": 0, "note": "初見判定 A>C>B"}
 {"ts": "2027-01-01T16:12:32+09:00", "kind": "applied", "agent": "sc-community", "episode": "ep145", "ids": [], "skipped": ["SC2612-10"], "reason": "コメント返信が対象で、今回は初見判定のみ"}
+{"ts": "2027-01-01T16:14:41+09:00", "kind": "call", "agent": "sc-manager", "session": "6c5f03f4-70c5-437b-bbc2-f70d14e495ff"}
+{"ts": "2027-01-01T16:15:23+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep145", "step": "1.5", "result": "ok", "retries": 0, "note": "ep145 案A推奨（作り直しなし、次点C）。SC2612-07予想: 14日CTRが同月の自己除外中央値以上＝はい（断られた翌日に戦った、が題名だけで伝わる。ep110は3.1%で中央値2.74%超、ep129は1.73%）／14日インプレッションが同月中央値以上＝はい・確信弱い（ep132は1,074、12月公開8本の中央値約745。逆風はep129の637・ep028の210）"}
+{"ts": "2027-01-01T16:15:23+09:00", "kind": "applied", "agent": "sc-manager", "episode": "ep145", "ids": ["SC2612-07"], "skipped": ["SC2611-07"], "reason": "作り直し・差し戻しがなく対象外"}
