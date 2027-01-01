@@ -1547,14 +1547,14 @@
     },
     {
       "episode_id": "ep145",
-      "status": "in_production",
+      "status": "published",
       "title": "The Samurai Army Refused Her. She Fought the Next Day: Nakano Takeko, 1868",
       "era": "Bakumatsu",
       "priority": "A",
       "person": "nakano_takeko",
       "angle": "character",
       "notes": "未登場（竹子・娘子隊・白虎隊とも、ep007（台本がJSONに残っていない）を除く全エピソードのナレーションで言及ゼロ）。1868年秋の会津戦争で、藩が女性の従軍を正式に認めないなか、薙刀を持った女性たちが自分たちの隊で新政府軍に向かい、竹子が銃弾に倒れるまでを、『なぜ認められない戦いに出たのか』という選択を軸に描く。過去回との違い: 会津は ep072（土方）・ep085（慶喜）・ep088（勝海舟）・ep132（斎藤一、S05〜S10）で扱ったが、いずれも男性の側から。ep132 の会津戦の経過は繰り返さず、城下の女性から見た数日に絞る。ep028（巴御前）は実在に疑いがある中世の人物、ep039（立花誾千代）・ep129（井伊直虎）は戦国の家督の話で、記録に残る近代戦の女性は初めて。ep142（ブリュネ、同じ戊辰戦争）とは場所も立場も別なので、開戦の経緯の説明は短くする。英語圏の根拠: 英語版Wikipedia単独記事「Nakano Takeko」、National Geographic・JSTOR Daily・War History Online の記事、Smithsonian Channel の番組『Samurai Warrior Queens』（2015）、別の入口として onna-bugeisha / onna-musha / female samurai。この名前で来る人の期待: 『本物の女侍』の戦いと最期。冒頭で薙刀と銃の対面に触れる。エドワードに確認: 没日（英語版Wikipediaは10月16日、ほかに10月10日とする資料あり。旧暦8月25日説を新暦に換算して決める）、享年（満年齢と数え年）、戦った場所の呼び名（柳橋／涙橋）、妹・優子が首を落とした話と、他の藩士が手伝った話の出所、辞世の歌、『娘子隊』が後からの呼び名であること。『最後の女侍』とは言わない。画の注意: 首を落とす場面と流血は描かない。よく出回る『竹子の写真』は本人と確かめられない限り参考にしない。新政府軍は洋装と銃、女性たちの髪型（髪を切ったという伝え）と服装はエドワードの調べに合わせ、鎧姿にしない。 （2026-12-21: 補充提案（ヘンリー）。採否は下記） → 2026-12-21: 編集長の採用条件: 「認められない戦いに出た」選択を軸にし、藩が従軍を認めなかった経緯（誰がいつ断ったか）はエドワードが確かめた範囲で言う。題名の \"They Would Not Let Her Enlist\" も、その確認に合わせて問いゲートで決める。会津戦争の経過説明は1シーンまで。（補充提案はヘンリー、採用は編集長マーカス。2026-11-23ルール）",
-      "last_updated": "2026-12-21",
+      "last_updated": "2027-01-01",
       "question": "The army refused Nakano Takeko because she was a woman. Why was she on the battlefield the next day?"
     },
     {
