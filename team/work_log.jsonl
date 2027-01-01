@@ -1148,3 +1148,5 @@
 {"ts": "2027-01-01T16:15:23+09:00", "kind": "applied", "agent": "sc-manager", "episode": "ep145", "ids": ["SC2612-07"], "skipped": ["SC2611-07"], "reason": "作り直し・差し戻しがなく対象外"}
 {"ts": "2027-01-01T16:17:21+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep145", "step": "openverse", "result": "fail", "retries": 0, "note": "Freesound 0件（1回のみ）。Openverse は3役割とも Suno AI 生成の同一曲のみで不採用。ライブラリのみで選定"}
 {"ts": "2027-01-01T16:17:54+09:00", "kind": "applied", "agent": "sc-writer", "episode": "ep145", "ids": ["SC2611-01", "SC2612-01"], "skipped": [], "reason": ""}
+{"ts": "2027-01-01T16:18:08+09:00", "kind": "call", "agent": "sc-writer", "session": "6c5f03f4-70c5-437b-bbc2-f70d14e495ff"}
+{"ts": "2027-01-01T16:18:47+09:00", "kind": "work", "agent": "sc-writer", "episode": "ep145", "step": "2A", "result": "ok", "retries": 0, "note": "20シーン・1788語"}
