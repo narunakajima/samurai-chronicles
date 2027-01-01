@@ -1516,5 +1516,25 @@
         "video_id": "GZxvFVkX4mw"
       }
     ]
+  },
+  "nakano_takeko": {
+    "display_name": "Nakano Takeko",
+    "playlist_id": null,
+    "episodes": [
+      {
+        "episode_id": "ep145",
+        "video_id": "V05Yu8CAlaQ"
+      }
+    ]
+  },
+  "nakano_yuko": {
+    "display_name": "Nakano Yuko",
+    "playlist_id": null,
+    "episodes": [
+      {
+        "episode_id": "ep145",
+        "video_id": "V05Yu8CAlaQ"
+      }
+    ]
   }
 }
