@@ -1146,3 +1146,5 @@
 {"ts": "2027-01-01T16:14:41+09:00", "kind": "call", "agent": "sc-manager", "session": "6c5f03f4-70c5-437b-bbc2-f70d14e495ff"}
 {"ts": "2027-01-01T16:15:23+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep145", "step": "1.5", "result": "ok", "retries": 0, "note": "ep145 案A推奨（作り直しなし、次点C）。SC2612-07予想: 14日CTRが同月の自己除外中央値以上＝はい（断られた翌日に戦った、が題名だけで伝わる。ep110は3.1%で中央値2.74%超、ep129は1.73%）／14日インプレッションが同月中央値以上＝はい・確信弱い（ep132は1,074、12月公開8本の中央値約745。逆風はep129の637・ep028の210）"}
 {"ts": "2027-01-01T16:15:23+09:00", "kind": "applied", "agent": "sc-manager", "episode": "ep145", "ids": ["SC2612-07"], "skipped": ["SC2611-07"], "reason": "作り直し・差し戻しがなく対象外"}
+{"ts": "2027-01-01T16:17:21+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep145", "step": "openverse", "result": "fail", "retries": 0, "note": "Freesound 0件（1回のみ）。Openverse は3役割とも Suno AI 生成の同一曲のみで不採用。ライブラリのみで選定"}
+{"ts": "2027-01-01T16:17:54+09:00", "kind": "applied", "agent": "sc-writer", "episode": "ep145", "ids": ["SC2611-01", "SC2612-01"], "skipped": [], "reason": ""}
