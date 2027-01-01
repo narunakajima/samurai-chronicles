@@ -1156,3 +1156,5 @@
 {"ts": "2027-01-01T16:25:22+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep145", "step": "3C", "result": "ok", "retries": 0, "note": "BGM ライブラリ3曲、最終確認GO"}
 {"ts": "2027-01-01T16:25:22+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep145", "source": "qa", "severity": "minor", "text": "3A の❌5件: S09・S11 で戦いを朝と言い切った（資料は暁・正午・夕方・夜に割れる）、S11 前にいた主力は会津兵でなく衝鋒隊、S13 詠んだ日を不明とした（1933年の正史に記述あり。問いゲートの記述に従ったもの）、S17 照応があいまいで『2つの本が独立でない』と読める・山川は執筆でなく談話"}
 {"ts": "2027-01-01T16:25:22+09:00", "kind": "feedback", "agent": "sc-manager", "episode": "ep145", "source": "qa", "severity": "minor", "text": "問いゲートの確定文で『詠んだ日は不明』としたが、1933年の正史に『初め竹子の軍に従ふや』詠んだとあり、3A で訂正"}
+{"ts": "2027-01-01T16:27:17+09:00", "kind": "call", "agent": "sc-historian", "session": "6c5f03f4-70c5-437b-bbc2-f70d14e495ff"}
+{"ts": "2027-01-01T16:27:31+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep145", "step": "5-0", "result": "ok", "retries": 0, "note": "風体を決定（短髪・白鉢巻・青灰の着物・義経袴・鎧なし）。写真は本人と確認できず不使用"}
