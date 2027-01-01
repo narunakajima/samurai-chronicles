@@ -1175,3 +1175,4 @@
 {"ts": "2027-01-01T17:55:31+09:00", "kind": "applied", "agent": "sc-learn-writer", "episode": "ep145", "ids": ["SC2612-08", "SC2612-09"], "skipped": [], "reason": ""}
 {"ts": "2027-01-01T17:55:46+09:00", "kind": "call", "agent": "sc-learn-writer", "session": "6c5f03f4-70c5-437b-bbc2-f70d14e495ff"}
 {"ts": "2027-01-01T17:56:04+09:00", "kind": "work", "agent": "sc-learn-writer", "episode": "ep145", "step": "1", "result": "ok", "retries": 0, "note": "台本20シーン、導入252字（SC2612-08）、読み点検済み（SC2612-09）。進行担当が全文を読み、英文との食い違いなし"}
+{"ts": "2027-01-01T18:13:55+09:00", "kind": "feedback", "agent": "sc-learn-writer", "episode": "ep145", "source": "qa", "severity": "minor", "text": "日本語の読みの誤りで台本を2か所直した: S13 の見どころ「一首の歌」（いっく と読む）→「短い歌です」、S14 ワンポイント「残していく」（残しておく と読む）→「残して去る」"}
