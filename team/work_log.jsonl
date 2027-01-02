@@ -1203,3 +1203,12 @@
 {"ts": "2027-01-02T11:19:25+09:00", "kind": "applied", "agent": "sc-writer", "episode": "ep146", "ids": ["SC2611-01", "SC2612-01"], "skipped": [], "reason": ""}
 {"ts": "2027-01-02T11:19:39+09:00", "kind": "call", "agent": "sc-writer", "session": "9a9fa639-8652-42d3-ade7-7506521e76e4"}
 {"ts": "2027-01-02T11:20:23+09:00", "kind": "work", "agent": "sc-writer", "episode": "ep146", "step": "2A", "result": "ok", "retries": 0, "note": "20シーン・1,819語。形式・確定文・申し送りとも不備なし"}
+{"ts": "2027-01-02T11:25:47+09:00", "kind": "call", "agent": "sc-historian", "session": "9a9fa639-8652-42d3-ade7-7506521e76e4"}
+{"ts": "2027-01-02T11:25:51+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep146", "step": "5-0", "result": "ok", "retries": 0, "note": "1573年の家康（29歳）: 月代・小さな髷・短い口ひげ・兜なし・黒漆の胴。反映は 3A の後"}
+{"ts": "2027-01-02T11:26:07+09:00", "kind": "applied", "agent": "sc-historian", "episode": "ep146", "ids": ["SC2612-02", "SC2612-03"], "skipped": [], "reason": ""}
+{"ts": "2027-01-02T11:26:24+09:00", "kind": "call", "agent": "sc-historian", "session": "9a9fa639-8652-42d3-ade7-7506521e76e4"}
+{"ts": "2027-01-02T11:26:37+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep146", "step": "3A", "result": "ok", "retries": 0, "note": "❌2（S14 1805年は納めた日付、S15 籠手）・⚠️要修正10シーン・許容6。確定文は変更なし"}
+{"ts": "2027-01-02T11:26:37+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep146", "source": "qa", "severity": "minor", "text": "S14: 1805年は帳面の日付ではなく、絵を長持に納めた日付（元は編集長の申し送りの『1805年の日付を持つ蔵帳』という書き方）"}
+{"ts": "2027-01-02T11:26:37+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep146", "source": "qa", "severity": "minor", "text": "S15: 左だけなのは手袋（glove）ではなく籠手（armored sleeve）"}
+{"ts": "2027-01-02T11:29:20+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep146", "step": "5B", "result": "escalated", "retries": 0, "note": "S01（基準画像）の髷が2回の実行でも直立。アイリスに部分修正を引き継ぎ"}
+{"ts": "2027-01-02T11:30:24+09:00", "kind": "call", "agent": "sc-art-director", "session": "9a9fa639-8652-42d3-ade7-7506521e76e4"}
