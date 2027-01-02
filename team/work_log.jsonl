@@ -1233,3 +1233,5 @@
 {"ts": "2027-01-02T14:19:54+09:00", "kind": "call", "agent": "sc-learn-writer", "session": "9a9fa639-8652-42d3-ade7-7506521e76e4"}
 {"ts": "2027-01-02T14:20:03+09:00", "kind": "work", "agent": "sc-learn-writer", "episode": "ep146", "step": "1", "result": "ok", "retries": 0, "note": "学習版の台本。機械検査すべて合格、intro 248字、読み点検済み"}
 {"ts": "2027-01-02T14:20:21+09:00", "kind": "applied", "agent": "sc-learn-writer", "episode": "ep146", "ids": ["SC2612-08", "SC2612-09"], "skipped": [], "reason": ""}
+{"ts": "2027-01-02T14:45:57+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep146", "step": "学習版 STEP 2-3", "result": "ok", "retries": 0, "note": "音声58分49秒。読みを全シーン、ひらがな書き起こしで照合。直し: 今よる→こんや(3か所)、絵師→絵をえがく人、30年あと→30年後、報告をお送りします"}
+{"ts": "2027-01-02T14:45:57+09:00", "kind": "feedback", "agent": "sc-learn-writer", "episode": "ep146", "source": "qa", "severity": "minor", "text": "読みの誤り・読みの割れ: 『今夜』を『今よる』と書いて『いまのよる』『けさ』と読まれた(3か所。『こんや』に修正)、『絵師』が『えいし』と読まれた(『絵をえがく人』に修正)。『夜』のかな書きは複合語(今夜)に及ぼさない"}
