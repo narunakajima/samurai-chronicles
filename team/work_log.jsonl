@@ -1195,3 +1195,10 @@
 {"ts": "2027-01-02T11:13:51+09:00", "kind": "work", "agent": "sc-community", "episode": "ep146", "step": "1.5", "result": "ok", "retries": 0, "note": "初見判定 A>B>C（A・B は見たい、C は迷う）"}
 {"ts": "2027-01-02T11:14:04+09:00", "kind": "call", "agent": "sc-historian", "session": "9a9fa639-8652-42d3-ade7-7506521e76e4"}
 {"ts": "2027-01-02T11:14:20+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep146", "step": "1.5", "result": "ok", "retries": 0, "note": "追加確認4点: 50年は可（主語は記録）、1936年の場面は1/7の展示室へ、絵の姿の説明は合う"}
+{"ts": "2027-01-02T11:15:42+09:00", "kind": "applied", "agent": "sc-manager", "episode": "ep146", "ids": ["SC2612-07"], "skipped": ["SC2611-07"], "reason": "問いゲートで作り直し・差し戻しがなく対象外"}
+{"ts": "2027-01-02T11:15:55+09:00", "kind": "call", "agent": "sc-manager", "session": "9a9fa639-8652-42d3-ade7-7506521e76e4"}
+{"ts": "2027-01-02T11:16:07+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep146", "step": "1.5", "result": "ok", "retries": 0, "note": "ep146 案A推奨（作り直しなし、次点B）。SC2612-07予想: 14日CTRが同月の自己除外中央値以上＝いいえ・確信弱い（実物の絵をサムネイルに出せず、答えを先読みされやすい問い。徳川の ep120 は CTR比0.51）／14日インプレッションが同月中央値以上＝はい（有名な戦国大名の枠。ep122 は1,163、ep116 は2,050、11月の中央値は628）"}
+{"ts": "2027-01-02T11:16:07+09:00", "kind": "work", "agent": "sc-planner", "episode": "ep146", "step": "1.5", "result": "ok", "retries": 0, "note": "選ばれた案: A（肖像は本当に描かせたのか）"}
+{"ts": "2027-01-02T11:17:57+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep146", "step": "openverse", "result": "ok", "retries": 0, "note": "3役割とも1件ずつ（同じ Suno AI 曲）で不採用。採用0・ライセンス照合の手間は1分未満。Freesound も3役割0件"}
+{"ts": "2027-01-02T11:19:25+09:00", "kind": "applied", "agent": "sc-writer", "episode": "ep146", "ids": ["SC2611-01", "SC2612-01"], "skipped": [], "reason": ""}
+{"ts": "2027-01-02T11:19:39+09:00", "kind": "call", "agent": "sc-writer", "session": "9a9fa639-8652-42d3-ade7-7506521e76e4"}
