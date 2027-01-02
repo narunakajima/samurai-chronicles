@@ -1186,3 +1186,12 @@
 {"ts": "2027-01-01T20:20:05+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep145", "step": "進行", "result": "retry", "retries": 0, "note": "本編・Shorts は 2027-01-12 03:00、学習版は 07:00 に公開予約。コメントは新着なし（見送り3件は以前から）。やり直し: TTS 8本の読み、学習版音声の読み6か所。確認依頼にサムネイルのリンクが抜けた（指摘1件）。呼び出し数と記録の数は全担当で一致。audit ⚠0"}
 {"ts": "2027-01-02T11:09:31+09:00", "kind": "applied", "agent": "sc-historian", "episode": "ep146", "ids": [], "skipped": ["SC2612-02", "SC2612-03"], "reason": "問いゲート前の前提確認で、3Aの対象となる脚本がまだ無い。仮の固有名詞表と関係の向きの注意は ep146_precheck.md 8節に前倒しで記載。正式な適用は STEP 3A で記録する"}
 {"ts": "2027-01-02T11:09:46+09:00", "kind": "call", "agent": "sc-historian", "session": "9a9fa639-8652-42d3-ade7-7506521e76e4"}
+{"ts": "2027-01-02T11:10:02+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep146", "step": "1.5", "result": "ok", "retries": 0, "note": "前提確認: 原論文を全文通読。問いゲート可。長篠の段階などの食い違いを報告"}
+{"ts": "2027-01-02T11:12:36+09:00", "kind": "applied", "agent": "sc-planner", "episode": "ep146", "ids": [], "skipped": ["SC2611-04"], "reason": "STEP 1 の候補補充が対象の改善アクションで、今回は問いゲートのみ（補充なし）。英語圏の入口と来る人の期待は question file ②に参考として記載"}
+{"ts": "2027-01-02T11:12:58+09:00", "kind": "call", "agent": "sc-planner", "session": "9a9fa639-8652-42d3-ade7-7506521e76e4"}
+{"ts": "2027-01-02T11:13:12+09:00", "kind": "work", "agent": "sc-planner", "episode": "ep146", "step": "1.5-draft", "result": "ok", "retries": 0, "note": "問い3案。推奨A・次点B"}
+{"ts": "2027-01-02T11:13:16+09:00", "kind": "applied", "agent": "sc-community", "episode": "ep146", "ids": [], "skipped": ["SC2612-10"], "reason": "問いゲートの初見判定のため対象外（コメント返信の作業がなく、誤りを指摘するコメントを扱わない）"}
+{"ts": "2027-01-02T11:13:43+09:00", "kind": "call", "agent": "sc-community", "session": "9a9fa639-8652-42d3-ade7-7506521e76e4"}
+{"ts": "2027-01-02T11:13:51+09:00", "kind": "work", "agent": "sc-community", "episode": "ep146", "step": "1.5", "result": "ok", "retries": 0, "note": "初見判定 A>B>C（A・B は見たい、C は迷う）"}
+{"ts": "2027-01-02T11:14:04+09:00", "kind": "call", "agent": "sc-historian", "session": "9a9fa639-8652-42d3-ade7-7506521e76e4"}
+{"ts": "2027-01-02T11:14:20+09:00", "kind": "work", "agent": "sc-historian", "episode": "ep146", "step": "1.5", "result": "ok", "retries": 0, "note": "追加確認4点: 50年は可（主語は記録）、1936年の場面は1/7の展示室へ、絵の姿の説明は合う"}
