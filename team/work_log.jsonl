@@ -1216,3 +1216,6 @@
 {"ts": "2027-01-02T11:39:51+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep146", "step": "5A", "result": "retry", "retries": 0, "note": "全22本を2方式の書き起こしで照合。S05(Ieyasuが短い)・S20(Kamiyaの誤読と語尾切れ。2回)を作り直し。S14は聞き違いと判断し1版目を採用"}
 {"ts": "2027-01-02T11:39:51+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep146", "step": "3B", "result": "retry", "retries": 0, "note": "サムネイル: 1版目は髷が直立し題字に重なったため、顔画像を参照に部分編集。副題は Tokio と重なるため2行で描き直し"}
 {"ts": "2027-01-02T11:39:51+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep146", "step": "5B", "result": "ok", "retries": 0, "note": "本編20枚 QA OK。自動QAが見逃した雪(S02)・畳の上の革靴(S12)・直立した髷(S13)を部分編集、黒帯(S06/S12/S13/S16)を切り取り"}
+{"ts": "2027-01-02T11:48:51+09:00", "kind": "applied", "agent": "sc-art-director", "episode": "ep146", "ids": ["SC2612-04"], "skipped": [], "reason": ""}
+{"ts": "2027-01-02T11:49:18+09:00", "kind": "call", "agent": "sc-art-director", "session": "9a9fa639-8652-42d3-ade7-7506521e76e4"}
+{"ts": "2027-01-02T11:49:26+09:00", "kind": "work", "agent": "sc-art-director", "episode": "ep146", "step": "5C", "result": "ok", "retries": 0, "note": "CRITICAL 7種(S04の敵の位置、あごの無精ひげ、掛け軸の絵、帳面の偽文字、霜)。すべてその場で修正。冒頭動画プロンプト2本"}
