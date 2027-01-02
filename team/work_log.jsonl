@@ -1212,3 +1212,4 @@
 {"ts": "2027-01-02T11:26:37+09:00", "kind": "feedback", "agent": "sc-writer", "episode": "ep146", "source": "qa", "severity": "minor", "text": "S15: 左だけなのは手袋（glove）ではなく籠手（armored sleeve）"}
 {"ts": "2027-01-02T11:29:20+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep146", "step": "5B", "result": "escalated", "retries": 0, "note": "S01（基準画像）の髷が2回の実行でも直立。アイリスに部分修正を引き継ぎ"}
 {"ts": "2027-01-02T11:30:24+09:00", "kind": "call", "agent": "sc-art-director", "session": "9a9fa639-8652-42d3-ade7-7506521e76e4"}
+{"ts": "2027-01-02T11:30:32+09:00", "kind": "work", "agent": "sc-art-director", "episode": "ep146", "step": "5B", "result": "ok", "retries": 0, "note": "S01 の髷を頭部の部分編集1回で修正。アンカー可"}
