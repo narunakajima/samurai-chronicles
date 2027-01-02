@@ -1230,3 +1230,6 @@
 {"ts": "2027-01-02T12:36:16+09:00", "kind": "feedback", "agent": "sc-coordinator", "episode": "ep146", "source": "qa", "severity": "minor", "text": "新しいキャラクター名 ieyasu_1573 を sc_video_gen.py の CHAR_DISPLAY_NAMES に足さずに動画を作り、S01 に IEYASU 1573 と表示された。STEP 2B でキャラクターを足したときに表示名も登録していれば、作り直しを防げた"}
 {"ts": "2027-01-02T13:08:32+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep146", "step": "6 動画・字幕生成", "result": "retry", "retries": 0, "note": ""}
 {"ts": "2027-01-02T14:15:14+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep146", "step": "本編の確認", "result": "ok", "retries": 0, "note": "Muse経由の承認 1798866744.120919: ① OK（学習版の制作へ進む）。upload=yes なし"}
+{"ts": "2027-01-02T14:19:54+09:00", "kind": "call", "agent": "sc-learn-writer", "session": "9a9fa639-8652-42d3-ade7-7506521e76e4"}
+{"ts": "2027-01-02T14:20:03+09:00", "kind": "work", "agent": "sc-learn-writer", "episode": "ep146", "step": "1", "result": "ok", "retries": 0, "note": "学習版の台本。機械検査すべて合格、intro 248字、読み点検済み"}
+{"ts": "2027-01-02T14:20:21+09:00", "kind": "applied", "agent": "sc-learn-writer", "episode": "ep146", "ids": ["SC2612-08", "SC2612-09"], "skipped": [], "reason": ""}
