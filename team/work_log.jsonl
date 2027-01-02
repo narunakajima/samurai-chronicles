@@ -1227,3 +1227,4 @@
 {"ts": "2027-01-02T12:02:15+09:00", "kind": "call", "agent": "sc-manager", "session": "9a9fa639-8652-42d3-ade7-7506521e76e4"}
 {"ts": "2027-01-02T12:02:19+09:00", "kind": "call", "agent": "sc-manager", "session": "9a9fa639-8652-42d3-ade7-7506521e76e4"}
 {"ts": "2027-01-02T12:02:24+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep146", "step": "6", "result": "ok", "retries": 0, "note": "ショート用冒頭動画の出だし約1.5秒は頭が画面外。そのまま使うと判断（下から顔へ上がる見せ方、文字が引きを担う、切り詰めは9秒の下限に触れる）。完成動画の確認でユーザーに伝える"}
+{"ts": "2027-01-02T12:36:16+09:00", "kind": "feedback", "agent": "sc-coordinator", "episode": "ep146", "source": "qa", "severity": "minor", "text": "新しいキャラクター名 ieyasu_1573 を sc_video_gen.py の CHAR_DISPLAY_NAMES に足さずに動画を作り、S01 に IEYASU 1573 と表示された。STEP 2B でキャラクターを足したときに表示名も登録していれば、作り直しを防げた"}
