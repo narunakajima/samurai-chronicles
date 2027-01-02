@@ -1184,3 +1184,5 @@
 {"ts": "2027-01-01T20:19:49+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep145", "step": "wait", "result": "ok", "retries": 0, "note": "SC2612-05: 学習版の承認 20:16:45 着、20:17:18 に取り込み（5分後の ps 確認も実施済み）。本編・Shorts・学習版のアップロードへ"}
 {"ts": "2027-01-01T20:19:49+09:00", "kind": "applied", "agent": "sc-coordinator", "episode": "ep145", "ids": ["SC2612-05", "SC2612-06"], "skipped": [], "reason": ""}
 {"ts": "2027-01-01T20:20:05+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep145", "step": "進行", "result": "retry", "retries": 0, "note": "本編・Shorts は 2027-01-12 03:00、学習版は 07:00 に公開予約。コメントは新着なし（見送り3件は以前から）。やり直し: TTS 8本の読み、学習版音声の読み6か所。確認依頼にサムネイルのリンクが抜けた（指摘1件）。呼び出し数と記録の数は全担当で一致。audit ⚠0"}
+{"ts": "2027-01-02T11:09:31+09:00", "kind": "applied", "agent": "sc-historian", "episode": "ep146", "ids": [], "skipped": ["SC2612-02", "SC2612-03"], "reason": "問いゲート前の前提確認で、3Aの対象となる脚本がまだ無い。仮の固有名詞表と関係の向きの注意は ep146_precheck.md 8節に前倒しで記載。正式な適用は STEP 3A で記録する"}
+{"ts": "2027-01-02T11:09:46+09:00", "kind": "call", "agent": "sc-historian", "session": "9a9fa639-8652-42d3-ade7-7506521e76e4"}
