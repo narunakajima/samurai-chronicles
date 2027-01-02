@@ -133,6 +133,7 @@ CHAR_DISPLAY_NAMES = {
     "nobunaga_young":  "ODA NOBUNAGA",   # ep141（1560年・満25歳の姿）
     "hideyoshi":       "TOYOTOMI HIDEYOSHI",
     "ieyasu":          "TOKUGAWA IEYASU",
+    "ieyasu_1573":     "TOKUGAWA IEYASU",   # ep146（1573年・29歳の姿）
     "mitsuhide":       "AKECHI MITSUHIDE",
     "katsuie":         "SHIBATA KATSUIE",
     "yoshitsune":      "MINAMOTO YOSHITSUNE",
