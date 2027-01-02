@@ -1213,3 +1213,6 @@
 {"ts": "2027-01-02T11:29:20+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep146", "step": "5B", "result": "escalated", "retries": 0, "note": "S01（基準画像）の髷が2回の実行でも直立。アイリスに部分修正を引き継ぎ"}
 {"ts": "2027-01-02T11:30:24+09:00", "kind": "call", "agent": "sc-art-director", "session": "9a9fa639-8652-42d3-ade7-7506521e76e4"}
 {"ts": "2027-01-02T11:30:32+09:00", "kind": "work", "agent": "sc-art-director", "episode": "ep146", "step": "5B", "result": "ok", "retries": 0, "note": "S01 の髷を頭部の部分編集1回で修正。アンカー可"}
+{"ts": "2027-01-02T11:39:51+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep146", "step": "5A", "result": "retry", "retries": 0, "note": "全22本を2方式の書き起こしで照合。S05(Ieyasuが短い)・S20(Kamiyaの誤読と語尾切れ。2回)を作り直し。S14は聞き違いと判断し1版目を採用"}
+{"ts": "2027-01-02T11:39:51+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep146", "step": "3B", "result": "retry", "retries": 0, "note": "サムネイル: 1版目は髷が直立し題字に重なったため、顔画像を参照に部分編集。副題は Tokio と重なるため2行で描き直し"}
+{"ts": "2027-01-02T11:39:51+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep146", "step": "5B", "result": "ok", "retries": 0, "note": "本編20枚 QA OK。自動QAが見逃した雪(S02)・畳の上の革靴(S12)・直立した髷(S13)を部分編集、黒帯(S06/S12/S13/S16)を切り取り"}
