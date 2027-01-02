@@ -53,6 +53,11 @@ CHAR_DISPLAY_NAMES = {
     "benkei":             "Musashibo Benkei",
 }
 
+# 年代別のキャラクター定義（同じ人物）を、再生リストでは元の人物にまとめる
+CHAR_ALIASES = {
+    "ieyasu_1573": "ieyasu",   # ep146（1573年・数え31歳の家康）
+}
+
 
 def _load_data() -> dict:
     if CHAR_PLAYLISTS_JSON.exists():
@@ -154,7 +159,7 @@ def update_playlists(youtube, episode_id: str, video_id: str, ep: dict):
             continue
         char = scene.get("character_ref")
         if char:
-            chars.add(char)
+            chars.add(CHAR_ALIASES.get(char, char))
 
     if not chars:
         print("  キャラクター登場なし（プレイリスト処理スキップ）")
