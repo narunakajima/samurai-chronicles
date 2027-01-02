@@ -1223,3 +1223,7 @@
 {"ts": "2027-01-02T11:52:21+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep146", "step": "5C", "result": "ok", "retries": 0, "note": "統合確認: 条件つき進行可（S02の髷を灰色に、題名にTokugawa、サムネ副題をHe Had It Painted?に、冒頭動画プロンプト1文）。S09・S12の紋はこのまま"}
 {"ts": "2027-01-02T11:52:48+09:00", "kind": "feedback", "agent": "sc-coordinator", "episode": "ep146", "source": "manager", "severity": "minor", "text": "S02 の老人の髷が、指定の灰色でなく真っ黒。5B で雪を部分編集したときに、髪の色を image_prompt と照合していれば防げた"}
 {"ts": "2027-01-02T11:54:41+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep146", "step": "wait", "result": "ok", "retries": 0, "note": "冒頭動画待ち: sc_wait_opening.py PID 32949、approval-watch(連絡待ち) PID 32951、開始 11:54（SC2612-05）"}
+{"ts": "2027-01-02T12:02:08+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep146", "step": "wait", "result": "ok", "retries": 0, "note": "冒頭動画の到着 12:00（ファイル時刻）、気づいたのは 12:01。見張りは5分後に ps で稼働を確認済み（SC2612-05）"}
+{"ts": "2027-01-02T12:02:15+09:00", "kind": "call", "agent": "sc-manager", "session": "9a9fa639-8652-42d3-ade7-7506521e76e4"}
+{"ts": "2027-01-02T12:02:19+09:00", "kind": "call", "agent": "sc-manager", "session": "9a9fa639-8652-42d3-ade7-7506521e76e4"}
+{"ts": "2027-01-02T12:02:24+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep146", "step": "6", "result": "ok", "retries": 0, "note": "ショート用冒頭動画の出だし約1.5秒は頭が画面外。そのまま使うと判断（下から顔へ上がる見せ方、文字が引きを担う、切り詰めは9秒の下限に触れる）。完成動画の確認でユーザーに伝える"}
