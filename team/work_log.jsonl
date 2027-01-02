@@ -1202,3 +1202,4 @@
 {"ts": "2027-01-02T11:17:57+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep146", "step": "openverse", "result": "ok", "retries": 0, "note": "3役割とも1件ずつ（同じ Suno AI 曲）で不採用。採用0・ライセンス照合の手間は1分未満。Freesound も3役割0件"}
 {"ts": "2027-01-02T11:19:25+09:00", "kind": "applied", "agent": "sc-writer", "episode": "ep146", "ids": ["SC2611-01", "SC2612-01"], "skipped": [], "reason": ""}
 {"ts": "2027-01-02T11:19:39+09:00", "kind": "call", "agent": "sc-writer", "session": "9a9fa639-8652-42d3-ade7-7506521e76e4"}
+{"ts": "2027-01-02T11:20:23+09:00", "kind": "work", "agent": "sc-writer", "episode": "ep146", "step": "2A", "result": "ok", "retries": 0, "note": "20シーン・1,819語。形式・確定文・申し送りとも不備なし"}
