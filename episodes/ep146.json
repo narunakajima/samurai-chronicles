@@ -305,5 +305,16 @@
   "opening_video": {
     "main": "ep146_opening_main.mp4",
     "shorts": "ep146_opening_shorts.mp4"
+  },
+  "scheduled_at": "2027-01-14 03:00",
+  "youtube_url": "https://youtu.be/gZpfbYzCiRI",
+  "shorts_url": "https://youtu.be/RRC2h_zvQSU",
+  "related_links": {
+    "channel": "SC",
+    "main_id": "gZpfbYzCiRI",
+    "main_publish_at": "2027-01-14 03:00",
+    "short_id": "RRC2h_zvQSU",
+    "short_publish_at": "2027-01-14 03:00",
+    "attach_main_id_to_short": "gZpfbYzCiRI"
   }
 }
