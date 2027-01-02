@@ -1229,3 +1229,4 @@
 {"ts": "2027-01-02T12:02:24+09:00", "kind": "work", "agent": "sc-manager", "episode": "ep146", "step": "6", "result": "ok", "retries": 0, "note": "ショート用冒頭動画の出だし約1.5秒は頭が画面外。そのまま使うと判断（下から顔へ上がる見せ方、文字が引きを担う、切り詰めは9秒の下限に触れる）。完成動画の確認でユーザーに伝える"}
 {"ts": "2027-01-02T12:36:16+09:00", "kind": "feedback", "agent": "sc-coordinator", "episode": "ep146", "source": "qa", "severity": "minor", "text": "新しいキャラクター名 ieyasu_1573 を sc_video_gen.py の CHAR_DISPLAY_NAMES に足さずに動画を作り、S01 に IEYASU 1573 と表示された。STEP 2B でキャラクターを足したときに表示名も登録していれば、作り直しを防げた"}
 {"ts": "2027-01-02T13:08:32+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep146", "step": "6 動画・字幕生成", "result": "retry", "retries": 0, "note": ""}
+{"ts": "2027-01-02T14:15:14+09:00", "kind": "work", "agent": "sc-coordinator", "episode": "ep146", "step": "本編の確認", "result": "ok", "retries": 0, "note": "Muse経由の承認 1798866744.120919: ① OK（学習版の制作へ進む）。upload=yes なし"}
